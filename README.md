@@ -7,3 +7,5 @@ The original textbook by Samuel J. Ling, Jeff Sanny, and William Moebs was publi
 The v1.0 release assets are `University-Physics-Volume-1-College-of-Alameda-Edition-v1.0.pdf` and `SHA256SUMS`. To verify a download, place both files in the same directory and run `sha256sum -c SHA256SUMS`. On Windows, run `Get-FileHash -Algorithm SHA256 <PDF filename>` and compare the result with the digest in `SHA256SUMS`.
 
 [Release notes](releases/v1.0.md) · [Change history](CHANGELOG.md)
+
+The [three v1.0 figure overrides](source/figures/README.md) include the replacement images, captions, accessible descriptions and instructions for applying them to the specified edition input.

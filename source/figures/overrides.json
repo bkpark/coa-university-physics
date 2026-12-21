@@ -1,0 +1,130 @@
+{
+  "upstreamCommit": "db44eb99e9aa1d918fd8cf182f82ccdece9c7b11",
+  "normalizedEditionInputSHA256": "6b24f49abe4e231330d14eae0c61a7dea1d19d05b79293be8cd2123f1a266122",
+  "releaseSHA256": "8682633e5bbefea8b0e965ac6dce71656f758bbcea8ab2c15432fae87476ae75",
+  "figures": [
+    {
+      "art": "Figure-12.1.png",
+      "assetSHA256": "2d7af4e123982964db3e181c390e5fde857bdf8b5c17ddf398b23543f2b3459f",
+      "alt": "Side view of a carpenter holding the rails of a ladder. The ladder rests on the ground and leans against a brick wall.",
+      "caption": "A carpenter pauses on a ladder leaning against a wall. The forces on the ladder and carpenter balance, and the net torque is zero, so the system remains in static equilibrium. (AI-generated image created with ChatGPT.)",
+      "figure": "12.1",
+      "physical": 479,
+      "printed": "465",
+      "imageResource": "/X6",
+      "figureMCID": 3,
+      "previousImageStreamSHA256": "cb8957ec8ad7f87b24065beefa10d556a9f17b5a08fa97465ca6a9d45d8ae43a",
+      "inputContentSHA256": "41851d9b4c9a29b9c3f923fbb3a332908d4b6a2b3cfb9844e017caa4ca339ae6",
+      "outputContentSHA256": "9fd0ca089da53c41cd692b9a5257fd58dce14ebf90290b3a03016cbfc5d3b170",
+      "changes": [
+        {
+          "start": 1858,
+          "length": 34,
+          "beforeSHA256": "08772613085824d85e74cc01f1eb53b12d31ef1aad40be5e02f0e461b12062a4",
+          "replacement": "1457.8125 0 0 -971.875 547.65625 1512.5 cm\n"
+        },
+        {
+          "start": 2084,
+          "length": 24,
+          "beforeSHA256": "0c4d0e7841dbd16b0548083a01301d798e9bdfb2b92f78a3062a30685e550fd0",
+          "replacement": "1 0 0 -1 .171875 451 Tm\n"
+        },
+        {
+          "start": 2428,
+          "length": 2209,
+          "beforeSHA256": "b85d3650431a2e8ca81cf47f22ed52b823aef0dcb834c3cf74f62cba3f344805",
+          "replacement": "1 0 0 -1 66 451 Tm\n<000400030085008300940092008700900096008700940003009200830097009500870095000300910090000300830003008e008300860086008700940003008e008700830090008b009000890003008300890083008b00900095009600030083000300990083008e008e01e400030017008a0087000300880091009400850087009500030091009000030096008a00870003008e0083008600860087009400030083009000860003008500830094009200870090009600870094000300840083008e008300900085008701e1000300830090008600030096008a0087000300900087009600030096009100940093009700870003008b0095> Tj\n"
+        },
+        {
+          "start": 4653,
+          "length": 3603,
+          "beforeSHA256": "96092110d666cf8ac9252967e7d87812e8c2c05c5d5808e85822457ce706cde4",
+          "replacement": "1 0 0 -1 0.171875 466 Tm\n<009c00870094009101e100030095009100030096008a008700030095009b009500960087008f000300940087008f0083008b009000950003008b009000030095009600830096008b00850003008700930097008b008e008b00840094008b0097008f01e40003020b0004000c01e60089008700900087009400830096008700860003008b008f0083008900870003008500940087008300960087008600030099008b0096008a00030006008a00830096000a0013001701e4020c> Tj\n"
+        }
+      ],
+      "provenance": "Original AI-generated image created with ChatGPT for the College of Alameda Edition. Exact model version unspecified. Full image used without cropping."
+    },
+    {
+      "art": "s134e010592.jpg",
+      "assetSHA256": "d513e303b53c8a0793ac7d6519fee1cdb9a67e9d70801b0d3ba4bcf2f554cc0a",
+      "alt": "The International Space Station and its two sets of long solar arrays are seen against Earth\u2019s blue horizon and the blackness of space.",
+      "caption": "The International Space Station in orbit above Earth, photographed from Space Shuttle Endeavour. (Credit: NASA, S134-E-010592.)",
+      "figure": "13.33",
+      "physical": 555,
+      "printed": "541",
+      "imageResource": "/X341",
+      "figureMCID": 8,
+      "previousImageStreamSHA256": "9f90cf638fcc023cfc801e2a8e982f628be51b02392c146b99844239589c7744",
+      "inputContentSHA256": "0055195f82e3d2a1a52b844054146f7ef551ae0da33e2524fd7b458d058b58f4",
+      "outputContentSHA256": "4c92f83707f5d0ff37fedd41c99a1dc701573de8bf842a2a8c55eb04adc43753",
+      "changes": [
+        {
+          "start": 2507,
+          "length": 41,
+          "beforeSHA256": "ce597cb26b3b460e209bc8523da02caf2d3c17f19b137a2c2a340c2110eddd0a",
+          "replacement": "931.25 0 0 -618.149616 293.75 1093.149616 cm\n"
+        },
+        {
+          "start": 2746,
+          "length": 28,
+          "beforeSHA256": "597f51280f25e85d469c908cf84dce92bc32adfa22d63f791a0b7d4be76542e0",
+          "replacement": "1 0 0 -1 32.171875 36618 Tm\n"
+        },
+        {
+          "start": 3112,
+          "length": 501,
+          "beforeSHA256": "45aac017c39961418be359e6ef654ff8bff8c3785025bcfb456dadb3a0945585",
+          "replacement": "1 0 0 -1 105 36618 Tm\n<0017008a00870003000c0090009600870094009000830096008b009100900083008e00030016009200830085008700030016009600830096008b009100900003008b00900003009100940084008b0096> Tj\nET\nBT\n/F9 12 Tf\n1 0 0 -1 32.171875 36633 Tm\n<0083008400910098008700030008008300940096008a01e100030092008a0091009600910089009400830092008a008700860003008800940091008f00030016009200830085008700030016008a009700960096008e0087000300080090008600870083009800910097009401e4> Tj\nET\nBT\n/F9 12 Tf\n1 0 0 -1 32.171875 36648 Tm\n<020b0006009400870086008b009601e30003001100040016000401e10003001603730375037601e6000801e60372037303720377037b037401e4020c> Tj\n"
+        }
+      ],
+      "source": "https://www.nasa.gov/image-article/international-space-station-29/",
+      "assetURL": "https://www.nasa.gov/wp-content/uploads/2023/03/s134e010592.jpg",
+      "usage": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "date": "2011-05-29",
+      "mission": "STS-134",
+      "credit": "NASA",
+      "provenance": "NASA identifies an STS-134 crew member as photographer and credits NASA alone. NASA media guidelines allow acknowledged educational use including textbooks. Entire original photograph, no crop, no color or orientation changes."
+    },
+    {
+      "art": "Figure-15.24.png",
+      "assetSHA256": "dcf902b0298d48ce6f9bc577d9dab00b0e8cc77ac037f81e2289d65fc57c1743",
+      "alt": "Side view of a rider seated on a playground swing, holding the long chains and leaning back with legs extended.",
+      "caption": "A rider pumps a playground swing to replace energy lost to damping. (AI-generated image created with ChatGPT.)",
+      "figure": "15.24",
+      "physical": 626,
+      "printed": "612",
+      "imageResource": "/X122",
+      "figureMCID": 29,
+      "previousImageStreamSHA256": "1e1c40b5f6b29665f12ac48bcd846eebdddd7b6360a9551d472539da78dadc8e",
+      "inputContentSHA256": "b29e3021dbaf0c078c1dbee64f9bb0806f3b0085bee91fe088c6ac5940e28f22",
+      "outputContentSHA256": "8cacdefb39bc93cc5c43a71190dd40ec92c387c4826a89093707bb96a69fb35a",
+      "changes": [
+        {
+          "start": 19814,
+          "length": 40,
+          "beforeSHA256": "66e123843ae3d8fe154ae790a843216a947c9709e76da66b633c878a7ff2d639",
+          "replacement": "970.3125 0 0 -646.875 1360.15625 821.875 cm\n"
+        },
+        {
+          "start": 20049,
+          "length": 24,
+          "beforeSHA256": "1d3b193ec58ad4cbe1b4381f53087fb03172acebb31f2e19efc5c66c5664b8e3",
+          "replacement": "1 0 0 -1 363.5 18375 Tm\n"
+        },
+        {
+          "start": 20411,
+          "length": 820,
+          "beforeSHA256": "a212825d7a2fa4b94fab5faeb87fd2c1e274c7945adb5ba5ca5c7a66280ad452",
+          "replacement": "1 0 0 -1 436.32813 18375 Tm\n<000400030094008b008600870094000300920097008f009200950003008300030092008e0083009b008900940091009700900086000300950099008b00900089> Tj\nET\nBT\n/F9 12 Tf\n1 0 0 -1 363.5 18390 Tm\n<009600910003009400870092008e008300850087000300870090008700940089009b0003008e009100950096000300960091000300860083008f0092008b0090008901e4> Tj\n"
+        },
+        {
+          "start": 21271,
+          "length": 164,
+          "beforeSHA256": "40ebc48d30685db8d4f11c0e8fcb9d1bbdd0ecf24a8aa8e078b1fb35fef68042",
+          "replacement": "<020b0004000c01e60089008700900087009400830096008700860003008b008f0083008900870003008500940087008300960087008600030099008b0096008a00030006008a00830096000a0013001701e4020c> Tj\n"
+        }
+      ],
+      "provenance": "Original AI-generated image created with ChatGPT for the College of Alameda Edition. Exact model version unspecified. Full image used without cropping."
+    }
+  ]
+}
