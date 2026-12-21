@@ -1,0 +1,57 @@
+[
+  {
+    "original": "https://openstax.org/l/21escapevelocit",
+    "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/",
+    "title": "NASA — Trajectories and Escape Velocity"
+  },
+  {
+    "original": "https://openstax.org/l/21sloandigskysu",
+    "url": "https://voyages.sdss.org/skyserver/basic/galaxies/galaxy-collisions/",
+    "title": "SDSS — Galaxy Collisions"
+  },
+  {
+    "original": "https://openstax.org/l/21gravityorbits",
+    "url": "https://phet.colorado.edu/en/simulations/gravity-and-orbits",
+    "title": "PhET — Gravity and Orbits"
+  },
+  {
+    "original": "https://openstax.org/l/21mysolarsys",
+    "url": "https://phet.colorado.edu/en/simulations/my-solar-system",
+    "title": "PhET — My Solar System"
+  },
+  {
+    "original": "https://openstax.org/l/21plantripmars",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/mars/marsprof.html",
+    "title": "NASA — A Crewed Mission to Mars"
+  },
+  {
+    "original": "https://openstax.org/l/21animationgrav",
+    "url": "https://www.animations.physics.unsw.edu.au/jw/gravity.htm",
+    "title": "UNSW Physclips — Gravity and Planetary Orbits"
+  },
+  {
+    "original": "https://openstax.org/l/21tidesinmot01",
+    "url": "https://www.youtube.com/watch?v=9rkfk9TJ52I",
+    "title": "The Action of the Tides"
+  },
+  {
+    "original": "https://openstax.org/l/21tidepredic",
+    "url": "https://tidesandcurrents.noaa.gov/tide_predictions.html",
+    "title": "NOAA — Tide Predictions"
+  },
+  {
+    "original": "https://openstax.org/l/21spacetelescop",
+    "url": "https://esahubble.org/videos/hst15_blackhole_grid/",
+    "title": "ESA/Hubble — Black Hole Deforms Space"
+  },
+  {
+    "original": "https://openstax.org/l/21galacenter01",
+    "url": "https://galacticcenter.astro.ucla.edu/index.html",
+    "title": "UCLA Galactic Center Group"
+  },
+  {
+    "original": "https://openstax.org/l/21galacenter02",
+    "url": "https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy",
+    "title": "Event Horizon Telescope — First Image of Sagittarius A*"
+  }
+]

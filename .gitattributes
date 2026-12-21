@@ -1,0 +1,3 @@
+# Preserve byte-pinned source inputs across checkout platforms.
+build/** -text
+source/figures/** -text

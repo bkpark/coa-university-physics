@@ -1,0 +1,398 @@
+{
+  "components": [
+    {
+      "role": "bookend-original",
+      "path": "vector-build/runs/integrated-review-20261219/bookends/book.html",
+      "sha256": "5849a6f397b254dcbacc79fe44627e0142fc0fa37ad70df7ffa3fa36fc0a999a"
+    },
+    {
+      "role": "bookend-corrected",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/bookends/book.html",
+      "sha256": "f468edb15881b19044564785394f8f9280098fd77f528cb55bf8ac6d31e6f4a1"
+    },
+    {
+      "role": "cover",
+      "path": "vector-build/runs/private-duplex-v1-cover-candidate-02/CoA-UP-Volume-1-Front-Cover-Candidate-02.svg",
+      "sha256": "30e87151dad20aaf4fe22bcaf5fb1abc686a5ee4c3dc0e6756d8565d7b746739"
+    },
+    {
+      "role": "cover-render",
+      "path": "vector-build/releases/v1.0/qa/cover.cjs",
+      "sha256": "ea6471ee4b21e41a3cc2cf066e0ad583de2c660b4fb6dfd963abdfc3ef4dad87"
+    },
+    {
+      "role": "release-cleanup",
+      "path": "vector-build/releases/v1.0/qa/build.py",
+      "sha256": "a0b653e143f123bde1067c6339ba92f500ac51185607938055500f84a2972358"
+    },
+    {
+      "role": "back-matter-data",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/qa/section-targets.json",
+      "sha256": "b4085b307d7e2bdaee2351b61c1f60b5d6a0c9c7b12af0bfacdd1967cf555e06"
+    },
+    {
+      "role": "back-matter-data",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/qa/answer-inventory.json",
+      "sha256": "6ae06b97a1b178071c97ff6f82af11c40485d019fd4bcd76085d3b39d7d41d27"
+    },
+    {
+      "role": "back-matter-data",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/qa/index-map.json",
+      "sha256": "60298128d37b0b44b6a0db53fb9dbddd68a717bd36777f7d7950426264467386"
+    },
+    {
+      "role": "back-matter-data",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/qa/key-scales.json",
+      "sha256": "1e68b16788a0102735d1283ad66e716467008b4e65c4df6ef27bcd5d77ada767"
+    },
+    {
+      "role": "back-matter-data",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/qa/math-splits.json",
+      "sha256": "c1ce08ab43a01867a96fdfed7e4deaf466a348009b0b18fe38deba349f67fc34"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/sources.py",
+      "sha256": "d852e6787b23e2a13e1f49c4a1663317838b65e2f662ce857ede4d561d5684b5"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/tags.py",
+      "sha256": "481a0ff143127cb02a7c53cf6d5ce75cd1cb6a4d3dcf9350fc4ae5d2526254c4"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/bookend_math.py",
+      "sha256": "87cc28481bfffb8fa1fec1e4a0ffb383311300df28d00881def4ddb7ff121bc4"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/assemble.py",
+      "sha256": "1afcce8267054b60c98a3bd568e46c700d593d3ec0c2291b442ee4678ad8e0a3"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/compose.py",
+      "sha256": "5312c9cd444d1969f1a1e1df1639480ddd0124260556209fdffd2c958d2760a4"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/add-cover.py",
+      "sha256": "0124aa66d6ef31f23815d9bd8ead7be5fc321bdf22d607a6b8994ecd5f3a4270"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/integrate.py",
+      "sha256": "242abf67015f05223d7c5e23faa71a4552d1a0e8725deacd807fc42438e5e6e2"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/render-back-stable.cjs",
+      "sha256": "619cccc067d4e50952a6c3b4006f4bb7ba684aaf54ac4e041a4965cb47991118"
+    },
+    {
+      "role": "assembly-code",
+      "path": "vector-build/runs/private-duplex-v1-candidate-08/tools/finish-back-stable.py",
+      "sha256": "51d5b65d2351d48865dc86ec637a1449794614f7b567df1da51642432808d041"
+    }
+  ],
+  "assemblySegments": [
+    {
+      "role": "front",
+      "sha256": "96f4df9d019835bf35c024f5e97ce4be72fee11e25f4c80a1fd9e8026cf2832c",
+      "pages": 11
+    },
+    {
+      "role": "ch01",
+      "sha256": "6ffaa6e6452adbc93ff377f8375abb3c818dfae70fdfa56ce1068291dba415e9",
+      "pages": 35
+    },
+    {
+      "role": "ch02",
+      "sha256": "ee127d2a8f25c0dff2a005dc0175f548e539ed9765c411a9bacb16ad8de54833",
+      "pages": 47
+    },
+    {
+      "role": "ch03",
+      "sha256": "104758e43fb6760fe959b8cb1647d00d2a3654075514734e56dccca7c0363354",
+      "pages": 39
+    },
+    {
+      "role": "ch04",
+      "sha256": "9d43ad2edc278f80ca787a945c1f75d37541189ef4313a56f59ea6b6632b8ea2",
+      "pages": 38
+    },
+    {
+      "role": "ch05",
+      "sha256": "bdba3017540e8f34c14a08f2108f60775cf25558e9a6b178d4ac2d6b31ae0107",
+      "pages": 47
+    },
+    {
+      "role": "ch06",
+      "sha256": "e902b6c5cb386255740fdb394eb8183271ab94009f94f77f47768778af1442b0",
+      "pages": 53
+    },
+    {
+      "role": "ch07",
+      "sha256": "cd2d439c2be8e1848ca965f5fdae8992f8e9a1ff283b3ccf3fddb4093bddf109",
+      "pages": 27
+    },
+    {
+      "role": "ch08",
+      "sha256": "09b08b521d8a6e0ac4a0d02da2826e0046430891a427a310ca858975fca58900",
+      "pages": 34
+    },
+    {
+      "role": "ch09",
+      "sha256": "36e83be20ffb138c42e77d2b591d70e4e554634ca628087cec5b0808be7d848a",
+      "pages": 54
+    },
+    {
+      "role": "ch10",
+      "sha256": "c61f70122c0b09055d68167428e1cf962a7672bf8d12c7472145c55c500bd0c3",
+      "pages": 51
+    },
+    {
+      "role": "ch11",
+      "sha256": "a1b8c569db2a2d3c9c11c212f63872cbda3e72389299a9bc60debd06e282323e",
+      "pages": 32
+    },
+    {
+      "role": "ch12",
+      "sha256": "6aa227a980e8ca56e7cc60a6a1e3b26eca68617e3070ac5a10adcd56626bd251",
+      "pages": 38
+    },
+    {
+      "role": "ch13",
+      "sha256": "f59987cbcbc280428b63744a961c4258a4788ad3b1f96d93dbb435a68c1d3894",
+      "pages": 44
+    },
+    {
+      "role": "ch14",
+      "sha256": "6e6f0e5fefd57f5089eedaf56772371c9c144f981b1470e222f0dced8e9f016e",
+      "pages": 45
+    },
+    {
+      "role": "ch15",
+      "sha256": "ddda12625a225e5bc615e303a50f92182e704f8c568eaeccdc154303226e0cff",
+      "pages": 33
+    },
+    {
+      "role": "ch16",
+      "sha256": "1433fdc94f67da2bc6995269c3c2b4c46d22b55de8f6c0269f27145c7e0b12ef",
+      "pages": 47
+    },
+    {
+      "role": "ch17",
+      "sha256": "fcde9ce184d95eb0d00d057e424740c1d68d3bf0f1920481986297a7a0bee7cf",
+      "pages": 48
+    },
+    {
+      "role": "appendix",
+      "sha256": "f0125bdfdc50718929a516b338f872a146cc62ea281fef7d4242a4e713fb5d1a",
+      "pages": 16
+    },
+    {
+      "role": "answers",
+      "sha256": "a3e9c4cc19d80bea7e116cddc7fc67cd399770fd0b680b5b5b5b034950e883d6",
+      "pages": 65
+    }
+  ],
+  "browser": {
+    "browser": "159.0.8154.112",
+    "playwright": "1.62.1",
+    "node": "v24.22.1",
+    "renderer": "MathJax 3.2.2 SVG; raw source MathML"
+  },
+  "python": "3.12.14",
+  "libraries": {
+    "pypdf": "6.21.4",
+    "pypdfium2": "5.13.0",
+    "Pillow": "13.0.0",
+    "lxml": "6.1.1",
+    "reportlab": "4.4.9"
+  },
+  "systemFontInventory": [
+    {
+      "file": "arial.ttf",
+      "sha256": "edfbd22a3d088fc2f5d7c79b8c9c732df6dc878a60f0a80be0f92a3c7a634404",
+      "size": 1045956
+    },
+    {
+      "file": "arialbd.ttf",
+      "sha256": "4d59199834e7439c67ea4949407639961060b21b173833f566eb60ac6fd8f5af",
+      "size": 990008
+    },
+    {
+      "file": "arialbi.ttf",
+      "sha256": "d68bdf8ebfe67a72e6db02b104e8062de5e75c358ba9bb7ef5d0e5c70272a1c5",
+      "size": 725204
+    },
+    {
+      "file": "ariali.ttf",
+      "sha256": "4487a06c1b8de98deb0cab2c04a876cbc8f31b7e397dc1f2b2021c0746321d7c",
+      "size": 721916
+    },
+    {
+      "file": "ARIALN.TTF",
+      "sha256": "cad552553cf2a75afca01955751aaa115e2a64fd6c6eea42e1fbd236630b7e0a",
+      "size": 175956
+    },
+    {
+      "file": "ARIALNB.TTF",
+      "sha256": "6c4a4b643461def5411e0217b74a625dcf2fb681252ef5da1db0af4eae80aa7e",
+      "size": 180740
+    },
+    {
+      "file": "ARIALNBI.TTF",
+      "sha256": "161b859efd20c69ddebb23012a49f4f2030d56a0c1b9bcfd4df753217ce3e358",
+      "size": 180084
+    },
+    {
+      "file": "ARIALNI.TTF",
+      "sha256": "faf73aa7ce40b77ad19c09507a2263fe3f3ce9fa5642e8a1cd54fb3c9f52d599",
+      "size": 181124
+    },
+    {
+      "file": "calibri.ttf",
+      "sha256": "57e93ff143572bcc092c1f56202d43ddc07bb119aa104c6d7af163470fb551f6",
+      "size": 1650632
+    },
+    {
+      "file": "calibrib.ttf",
+      "sha256": "0a8296747536ead27d5f48f67e911cc3b207742b3f704e66995251d12fd422e5",
+      "size": 1615616
+    },
+    {
+      "file": "calibrii.ttf",
+      "sha256": "7f150e9eabe5db3e1b0f9469dca5c96176bc2fbb306dc9d48b7029dc69c52763",
+      "size": 1202512
+    },
+    {
+      "file": "calibril.ttf",
+      "sha256": "2db491080305b349588b9851fb6fe960eee04cd7c1097784a987287d782f0a54",
+      "size": 1441448
+    },
+    {
+      "file": "calibrili.ttf",
+      "sha256": "64ca9b15ca79927c3c4c69094bb41f78e5f0d79e9501d9d381a8794b220eead1",
+      "size": 1065868
+    },
+    {
+      "file": "calibriz.ttf",
+      "sha256": "760539bfedbe24e7853ca8a621d9cb1f3de52036c116e81aae36b33c4ab60a7c",
+      "size": 1163904
+    },
+    {
+      "file": "cambria.ttc",
+      "sha256": "84e70ccc1664482f4a960442c7a166c91a1b2cf98ff88c33cb73f79403f66d7b",
+      "size": 1792664
+    },
+    {
+      "file": "cambriab.ttf",
+      "sha256": "6685c657a7e292083e28f19bbf1a1e90509ce3e1130dbc4ed1c62ba3f9140543",
+      "size": 841440
+    },
+    {
+      "file": "cambriai.ttf",
+      "sha256": "6905f0ac846d1ec4326cd14a46cb7379204940aa293b098ee4c1a69723bbd165",
+      "size": 892620
+    },
+    {
+      "file": "cambriaz.ttf",
+      "sha256": "fa90f376ad37f308a819b341c8185f788d30a1012829278592eab45a41818d1a",
+      "size": 856672
+    },
+    {
+      "file": "consola.ttf",
+      "sha256": "cf00b507b3286870cc5064ebd0633c303f70b491a4af25eec2d32df413db0179",
+      "size": 453088
+    },
+    {
+      "file": "consolab.ttf",
+      "sha256": "7e8de70c92a891722bd3fbd623db005caab2bfe267e5dab5be46b95a44e0c7f1",
+      "size": 391756
+    },
+    {
+      "file": "consolai.ttf",
+      "sha256": "0b5b0484cf69ae973bd39380069f141271a4c9299b8885fa2d13f42aadbefef9",
+      "size": 461496
+    },
+    {
+      "file": "consolaz.ttf",
+      "sha256": "9bc225ec52aa8f4b88b98bb735b1908bd72c9e31a12139fafcc1bd6c86bed3b4",
+      "size": 401732
+    },
+    {
+      "file": "georgia.ttf",
+      "sha256": "38dffcaf1fac89492f7c56c600a14daf36ae42f7c21985cd4134ae113124a58f",
+      "size": 219712
+    },
+    {
+      "file": "georgiab.ttf",
+      "sha256": "72a6cd94fab6c179392075d3fb361e269cdddfad41bb7ab385fa22a37e49a900",
+      "size": 207476
+    },
+    {
+      "file": "georgiai.ttf",
+      "sha256": "d3e4bad27651d120ac8f2cea42cf4b4f077264fb243f66b3caffcfd35465f49b",
+      "size": 208444
+    },
+    {
+      "file": "georgiaz.ttf",
+      "sha256": "3f9e512f82eaf6f1b7869b82013fb79f6eaf1a41e75a0e7b96f31f35b1022ae4",
+      "size": 211780
+    },
+    {
+      "file": "segoeui.ttf",
+      "sha256": "704eada12961a27fd271f7d3b09e2066520e758390c1776744eff430fee30f6e",
+      "size": 960076
+    },
+    {
+      "file": "segoeuib.ttf",
+      "sha256": "b169e636719880976a97e94e3b1cb3dbe5f4a38eabc037bf9f2a9165154c3ad2",
+      "size": 947364
+    },
+    {
+      "file": "segoeuii.ttf",
+      "sha256": "f9feaeee8b20751c15700b4fb03571b335f52e91edece7fb7aa1ceaa6eeb0db7",
+      "size": 530916
+    },
+    {
+      "file": "segoeuil.ttf",
+      "sha256": "0dbddf9e20b2dc0facd568c877aa1155b3597c09a7ca41d00ca580af25d1cc51",
+      "size": 910408
+    },
+    {
+      "file": "segoeuisl.ttf",
+      "sha256": "288a8e3fcd0f6090881dcc469b557f55e0a85864abe1cc24330bb4f08105f69b",
+      "size": 848476
+    },
+    {
+      "file": "segoeuiz.ttf",
+      "sha256": "f2ecff1a943929f07a7b872c948b1de57fe688ac7d0bab6fc9f624c95a97dbfe",
+      "size": 542460
+    },
+    {
+      "file": "times.ttf",
+      "sha256": "0bf1b21b27b370039b60eca23d532c3fe3fb308750d8f13816db70a6cb666804",
+      "size": 1190952
+    },
+    {
+      "file": "timesbd.ttf",
+      "sha256": "cb8f85dedb0ab01792baad20da28d26773485ac9c21e112bb5c511a8b2001eee",
+      "size": 1170312
+    },
+    {
+      "file": "timesbi.ttf",
+      "sha256": "5d78b5c66ac8e9c3fc94bd4ead792e1127f5f3faa29f768ff9b599339afe95bf",
+      "size": 904428
+    },
+    {
+      "file": "timesi.ttf",
+      "sha256": "11e6aae7436a5f2442eada66493d1767c78dde02acedc0afa6e7d0afeb0f3a14",
+      "size": 963084
+    }
+  ],
+  "unresolvedMarkupInputs": []
+}

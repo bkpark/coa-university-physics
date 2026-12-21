@@ -1,0 +1,22 @@
+globalThis.figureChoicesB = {
+    "10.21": {width: 239, reason: "The four-blade distance and paired photo need the example column. Keep them with the helicopter prompt."},
+    "10.22": {width: 135, reason: "The single launch angle remains distinct near half a column. Keep the boomerang with the example."},
+    "10.23": {width: 248, reason: "Both barbell axes, the masses, and the R versus 2R annotations need almost a column."},
+    "10.24": {width: 132, reason: "The mass element and radius remain distinct near half a column."},
+    "10.25": {width: 170, reason: "Use a compact column diagram while keeping the signed endpoints and differential labels legible."},
+    "10.26": {width: 170, reason: "Match the central-axis rod so the endpoint-axis comparison has the same visual scale."},
+    "10.27": {width: 246, reason: "The two projections need a column for the thin differential ring, dr and dm."},
+    "10.28": {width: 132, reason: "The compound shape, pivot and disk label read clearly at about half a column."},
+    "10.29": {width: 154, reason: "The two distance labels remain clear. Keep the merry-go-round with the worked prompt."},
+    "10.30": {width: 174, reason: "The center-of-mass subscript and stacked fraction need more than half a column. Keep the pendulum inline."},
+    "10.31": {width: 350, reason: "Keep all four door panels wide enough to distinguish the primed force and perpendicular arm. The complete side caption lets the comparison and its introductory prose share a page."},
+    "10.32": {width: 251, reason: "The right-hand construction needs the full column for vector accents, axes and the two angle markers."},
+    "10.33": {width: 234, reason: "Keep the axis callout, vector product and angular annotation distinct in one column."},
+    "10.34": {reason: "Retain the example-column width and inline sequence for reading signed directions and coordinates from the force grid."},
+    "10.35": {width: 229, reason: "The flywheel force indices, radius and angle read at example-column scale. Keep the illustration with the signed-torque problem."},
+    "10.36": {width: 205, reason: "Keep the force exponent, reference point and tilt legible inside the ship question."},
+    "10.37": {width: 160, reason: "Keep the tabletop's two callouts and perpendicular-vector relation legible."},
+    "10.38": {width: 176, reason: "The captioned vector relation and force arrows need more than half a column. Keep the picture with the worked example."},
+    "10.39": {width: 217, reason: "Retain detail in the two projected force components, differential arc and accented unit vectors."},
+    "10.40": {width: 238, reason: "The two pulley views and their force labels fit the example column. Keep the free-body diagram with its worked step."}
+};

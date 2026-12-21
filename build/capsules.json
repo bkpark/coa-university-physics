@@ -1,0 +1,3390 @@
+{
+  "ch01": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_01_00_Whirlpool.jpg",
+        "sha256": "f38b3b4274d324db6fa81d2c25262987aee3555952cb45fdc984d0549f0b5224",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_00_Whirlpool.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_01_FermiCurie.jpg",
+        "sha256": "2dfcf03606d2237fe6067fb9b50353365cc5ccdb6ce7d6486b77ef4bb45197ee",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_FermiCurie.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_01_MagnitTb.jpg",
+        "sha256": "c3fa19079b3a4549b63190f533ea556182a72962030122a0e643c572186e3f2a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_MagnitTb.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_01_Orbit.jpg",
+        "sha256": "0fe8fea407314dd7b345267e0fe835fe7be849d10ac604a4fa4529a00f01fa32",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_Orbit.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_01_Orders.jpg",
+        "sha256": "41cc824ffb2524966a2c3dfc8fc174ca114553e4d31657714cc24eccab8eb648",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_Orders.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_01_SmartPhone.jpg",
+        "sha256": "8fa5b8e5163b62f03a9073917972a606e5df4f1dc112980aa466d9d006766eed",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_SmartPhone.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_02_AtomClock.jpg",
+        "sha256": "371d6dae53818830ec29faf73324449f0c10eddc1243b0e45cf5d3bc0237f3ac",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_AtomClock.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_02_Mass.jpg",
+        "sha256": "400364951d3a6de09b9767d81a2ecce856495ca25cba00c436e6add9c12294f5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_Mass.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_02_Meter.jpg",
+        "sha256": "e920c1cf8a44a311d092426c61aa25bfa1536739464b39bdbe817f5c7716a1cd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_Meter.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_02_NoUnits.jpg",
+        "sha256": "59a728a392f945c5b2c91d18a33d2d5583db8eb6ccd6bb2cce07abbdeb0b8623",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_NoUnits.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_06_Balance.jpg",
+        "sha256": "fee240f212ea6cf12ab7e633a03fb949be411101e28664aea348b490ff1c75d0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_06_Balance.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_06_Target.jpg",
+        "sha256": "3390b7e39a221affd5cd18ea62f41e277323c3909739a1c0af555adba670cfd6",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_06_Target.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_01_07_TI83.jpg",
+        "sha256": "534652c6f9fa4d4527f727e4bfd6afc456f72b3d0b4abe52e226c7d97e068ac2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_07_TI83.jpg"
+      }
+    ],
+    "modules": [],
+    "html": "26e29d5c9f4caca2dde803a5fe783966c646f34e7c4a1759ef54368ac0487293"
+  },
+  "ch02": {
+    "media": [
+      {
+        "path": "media/02_01-CoA.svg",
+        "sha256": "7030109c684aaa36ee14bf3001bedfa5d100d91b7e6538dc2f604a58ebd8da83",
+        "local": "edition-art/02_01-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_00_opening.jpg",
+        "sha256": "31ad0aa157ac7b9ee59a66a69171a88560ab8f48ebd12ad35ae4ef3265423673",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_00_opening.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_FishTrip-CoA.svg",
+        "sha256": "d85933cb06ea7c82e867247fbcf92e0de34a8531d436987ec915dd84efd6245c",
+        "local": "edition-art/CNX_UPhysics_02_01_FishTrip-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_dog-CoA.svg",
+        "sha256": "6d776815afc379b379f230e7bc4b27a9416712a0518e59733f2a46e283189644",
+        "local": "edition-art/CNX_UPhysics_02_01_dog-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_hole.jpg",
+        "sha256": "0af63d11843897cf277770ff3c55f5360d1373ad06ab23ddee2770ac715fface",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_01_hole.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_ladybug-CoA.svg",
+        "sha256": "976a937f2e2389625a3995867040601be0a23791b04c1b3b0aa6fb78f4e762bc",
+        "local": "edition-art/CNX_UPhysics_02_01_ladybug-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_navigation.jpg",
+        "sha256": "dbff4237da5f8bce6bb6768a46e19e805ee8fb7e0e8dfb7ee163e7a857c9a7fd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_01_navigation.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_problem3_img-CoA.svg",
+        "sha256": "45b04c26cd03afa8a14ddbdec6cb3798cedd777033e7280146a3ba41d10c27f9",
+        "local": "edition-art/CNX_UPhysics_02_01_problem3_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_problems_img-CoA.svg",
+        "sha256": "846289b774f92713b18d71066664c1939083170b8cbdd4c6045c1baa988abc1f",
+        "local": "edition-art/CNX_UPhysics_02_01_problems_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_problems_img_new-CoA.svg",
+        "sha256": "980759d604186b30af00e5749249b3a3704ed161f0f6fe5ada8272b038546055",
+        "local": "edition-art/CNX_UPhysics_02_01_problems_img_new-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector01-CoA.svg",
+        "sha256": "d44dbdedaee4d0c8332c7e149b0e2551ab96178d38d60e70240a9beab814a2af",
+        "local": "edition-art/CNX_UPhysics_02_01_vector01-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector02-CoA.svg",
+        "sha256": "0b939426fee57db73e041b36be2d2348299841c59f5b922cd5d452391bb1e6a4",
+        "local": "edition-art/CNX_UPhysics_02_01_vector02-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector03-CoA.svg",
+        "sha256": "8635924491fd2bd6c7773a58bb8aa7b431dc36c066bcc9ed87e9f5cc6b4e37a0",
+        "local": "edition-art/CNX_UPhysics_02_01_vector03-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector04-CoA.svg",
+        "sha256": "c27fd8f47dd6ca94a91fb462cce0459a00b8340b658949988295f65225bba981",
+        "local": "edition-art/CNX_UPhysics_02_01_vector04-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector05.jpg",
+        "sha256": "83d3e449cae17253faf8bad074e3f3d35f52a9ac70384c0c76fb49fa58cffdbf",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_01_vector05.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector06-CoA.svg",
+        "sha256": "15278903eca5f721abd387eeb671901ec2a4a2f5d1e67392b0e0e02a7a70015a",
+        "local": "edition-art/CNX_UPhysics_02_01_vector06-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector07-CoA.svg",
+        "sha256": "5652c93dc63121ba7cc882efa2bc98a25323b129ed911dd5053b45a66513dfe8",
+        "local": "edition-art/CNX_UPhysics_02_01_vector07-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector08-CoA.svg",
+        "sha256": "334b6450f629d17ebe0a3df34e24714f8708dc82d6130ddc58ed13aed2fad283",
+        "local": "edition-art/CNX_UPhysics_02_01_vector08-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_01_vector09-CoA.svg",
+        "sha256": "67cd908844bee4559ec70c5ab9b4a9e4a79e6677e369f9224f387897ffed05e9",
+        "local": "edition-art/CNX_UPhysics_02_01_vector09-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_comp01-CoA.svg",
+        "sha256": "86c6b874807a0d0319c60df9b1bc4fdee92d70bf2db542ae4ed0c8f31a555032",
+        "local": "edition-art/CNX_UPhysics_02_02_comp01-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_comp02-CoA.svg",
+        "sha256": "b4c1d11d3a8e2e54d0629d2ee39e411f21687a389906957d109a19362e337355",
+        "local": "edition-art/CNX_UPhysics_02_02_comp02-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_comp03-CoA.svg",
+        "sha256": "648bc3f132cf37c14322db6ababf21594a4f1d195647cd1ef297460a957350df",
+        "local": "edition-art/CNX_UPhysics_02_02_comp03-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_comp04-CoA.svg",
+        "sha256": "17acf14d9b1ff0050af0677358d5c9816cdc6286c2e5124dd613e3fb7ec982fc",
+        "local": "edition-art/CNX_UPhysics_02_02_comp04-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_heron.jpg",
+        "sha256": "e6e015a6f9df8fdb1ce0a093af29731f05e8fa64b02491ca3dbaf3bfbd5a5d59",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_02_heron.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_ijknew-CoA.svg",
+        "sha256": "5bd86420c20c874e7fb6d4a7fca791af3951b4d094a07906d0f8b809137b1a50",
+        "local": "edition-art/CNX_UPhysics_02_02_ijknew-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_polar-CoA.svg",
+        "sha256": "68b92679b7c54efb97c84a607388baf16130c0ede4d6134b62a504441beb3384",
+        "local": "edition-art/CNX_UPhysics_02_02_polar-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_problems_img-CoA.svg",
+        "sha256": "231c7757a27174c54df489ab6e45604b7be37b9f5f3fb079e834d4589f12a0d8",
+        "local": "edition-art/CNX_UPhysics_02_02_problems_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_02_vector3D-CoA.svg",
+        "sha256": "345a1b814d5722b20d4237f96307ea9337e955f87c82ed08203e6b54128a5e66",
+        "local": "edition-art/CNX_UPhysics_02_02_vector3D-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_03_barge_img.jpg",
+        "sha256": "432dbd84bc59cdd93c8720c162d1624049c9b2b75b052852d108b5168213be64",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_03_barge_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_03_dogs_new.jpg",
+        "sha256": "cf8515b60d8f42fd9c889b5ca924277421ba38fcd49bdc044b1cf02945041171",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_03_dogs_new.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_03_illustr-CoA.svg",
+        "sha256": "9442cb9be994ab1a2ef1646a75318164d160af01a6bb83287dc0ffe8c538362c",
+        "local": "edition-art/CNX_UPhysics_02_03_illustr-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_03_jogger.jpg",
+        "sha256": "bf349070e94dcd0027ee6ea8ced87f0e3ad4c28f29a6a6fc912e399d23e6f58c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_03_jogger.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_challenge_img.jpg",
+        "sha256": "6ef67008ba17c8f166ea7243a8323ba739caeeff78211388f0aece36367d9fa5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_04_challenge_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_corkscrew-CoA.svg",
+        "sha256": "95c2656cf093929f9ce54aa4d2d5539f3d21c2cbb6c8a9588aa1bf863721f331",
+        "local": "edition-art/CNX_UPhysics_02_04_corkscrew-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_dogs.jpg",
+        "sha256": "9226442e8c99eec56c48ee35e182e749277b591ced6f222288d31035a182c1f7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_02_04_dogs.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_piped_img-CoA.svg",
+        "sha256": "70588b127775e18fd137b703adf493c3659431d51cf8ae1703aa7c0e1e4a1910",
+        "local": "edition-art/CNX_UPhysics_02_04_piped_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_prod-S-CoA.svg",
+        "sha256": "6fce487d94104f9b1a45c09691f5091fa762772c5dd6c1dbfaa17c991b89303b",
+        "local": "edition-art/CNX_UPhysics_02_04_prod-S-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_prod-V-CoA.svg",
+        "sha256": "11695392bf072c7cd78a3ef35adb07a97478c53bac10a8816e55d042ccf2eae3",
+        "local": "edition-art/CNX_UPhysics_02_04_prod-V-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_triangle_img-CoA.svg",
+        "sha256": "153247292105069e4e6eb4d9f1b5b473cf73d39b2854741e8815e229549fea37",
+        "local": "edition-art/CNX_UPhysics_02_04_triangle_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_uniprod-CoA.svg",
+        "sha256": "12f1b8112e20f55c4df5d43d1dd88399cd36c85113dc9d06199440306516cc6a",
+        "local": "edition-art/CNX_UPhysics_02_04_uniprod-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_02_04_wrench-CoA.svg",
+        "sha256": "fb8e65d4fc01c9add05c60d2be4653a04b5c990a618e245676b9de0161c1f3cb",
+        "local": "edition-art/CNX_UPhysics_02_04_wrench-CoA.svg"
+      },
+      {
+        "path": "media/coa-example-2-15-af.svg",
+        "sha256": "79b6d2425f9ce218025442ed8ea57b4c9dd10d27c0fe1ada1ed69ced9f32c077",
+        "local": "edition-art/coa-example-2-15-af.svg"
+      },
+      {
+        "path": "media/phet-vector-addition-1.0.0-controls.png",
+        "sha256": "d1b5acaf438282910fdf7ed249a3580cb693f181334490165c003ec33d012167",
+        "local": "edition-art/phet-vector-addition-1.0.0-controls.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/continuation-audit.js",
+        "sha256": "989d9ad9385e2eb64105fd51fce076032a14bcd52805394c9051b5c5f974e904"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print-quantities.js",
+        "local": "shared/print-quantities.js",
+        "sha256": "32b56948a814de943d435905290fd3e83b940110fcead6e5405b4eda5fa2ad42"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "bc8554b1e0c3065917e4bd334281f582d0a7a498e49d73b369b24b6f17dd45f7"
+  },
+  "ch03": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_03_00_MaglvTrain.jpg",
+        "sha256": "152eba6a94f058d0113da0604ea50f5e5389cb6998e6bff56b77e5a7afb78c1c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_00_MaglvTrain.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_01_CYU1_img.jpg",
+        "sha256": "45c840ce27dfeed64e357e575ecd92ff5712639243b802a4071811a67a3c8741",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_01_CYU1_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_01_Chalkboard.jpg",
+        "sha256": "234c878592314261facc13a65ddf9a67cc9ce2cda19d332c9c8233c390c85f86",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_01_Chalkboard.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_01_Cyclists.jpg",
+        "sha256": "af8bae7ebafe4c361c2c2196b6ca0f642d7395118e1f7bdf5d85fb5808f16293",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_01_Cyclists.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_01_Flyers.jpg",
+        "sha256": "7d4d949a0eb27a0a58d1b7fa0bd7ff470d2c0d5783720847ab8fc6fe1c166eea",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_01_Flyers.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_01_Pos.jpg",
+        "sha256": "df16d6083bc17c17b9630cb6cdddd3739fec32721356babc406e2c934994e90f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_01_Pos.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_InstVel.jpg",
+        "sha256": "bf196282fc070ae95f5fa26ac2a89eb5075dbdaeab151932258d74a3167ed408",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_InstVel.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_PosGraph.jpg",
+        "sha256": "01d6dd11cc6cc85daaea7918ead56743e834ecc2b19d34e4de4b0cf164337b7c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_PosGraph.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_PosVelSp.jpg",
+        "sha256": "7d5686bfd198e6cc75bccc4e18cb1b89957d97228c43fb7b5fdd4af85dc22ec7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_PosVelSp.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_Prob6_img.jpg",
+        "sha256": "4db28e3676fbb7dddd74afd56716a71313a42427ae77fd83c1ac60325a1bd300",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_Prob6_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_Prob7_img.jpg",
+        "sha256": "a367cb4bcffca0912523c074635c2471aefb64d53005527a0b7d20f976b10f6a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_Prob7_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_Prob8_img.jpg",
+        "sha256": "15353cf47576031621a76cf514203fd4a92f767e19d07599efe150bba35cecb8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_Prob8_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_02_VelGraph.jpg",
+        "sha256": "dce2390a7359673df62bf473832f72abc46dcae23d054b477a316d7f5e3b068d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_02_VelGraph.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_AccTime.jpg",
+        "sha256": "a37cc4e7541e5277465a52b4a2336c20feb9dcfceccb85019a8de4ebe3fcef32",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_AccTime.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_CompAcc.jpg",
+        "sha256": "1fba182c4d01667a9e95689cd685d08524957cf385b23cf3328d2d54dbcf1045",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_CompAcc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_ExGraphs.jpg",
+        "sha256": "6435a65cc0a05cdbffb5e8bdbac7b7251b95d71bd86fd029152366c12086bf82",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_ExGraphs.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_InstAcc.jpg",
+        "sha256": "7771c2ae35c332caf2b31bfd615965b955892822d5d45a4d5e47d7c8b089dd5f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_InstAcc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_NegAcc.jpg",
+        "sha256": "c32ca484750777fffb3ee266fa93e99aa647ad518abb01cb93f7cd8d2299477a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_NegAcc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_Prob8_img.jpg",
+        "sha256": "81512e83a5acb75dba5d910161e95015abd03a19b4e92d8da274b6c8a09744fc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_Prob8_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_RaceHorse.jpg",
+        "sha256": "a034e0abbd487f9047d052629d804011459e4da90a6c49233ebdfc1dc9ce9eb6",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_RaceHorse.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_SubTrain.jpg",
+        "sha256": "d6b9be789e4abcdaf62507dcaf88ad0141d8992c5b486c92c7cea37211d4bc51",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_SubTrain.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_03_VelAcc.jpg",
+        "sha256": "44293d7ccf5ebc51202ebc7908af4d2fa0c7447cde71418a02b3cbfd0a0213e2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_03_VelAcc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_AvgVel.jpg",
+        "sha256": "335e6e25e23b5486ccb18207b3ef1b740acdbc963a81aacf2391277cef6ef68e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_AvgVel.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_CarHalt.jpg",
+        "sha256": "2c4d4ca914d2a5fdbf6cd980c4443aac5b8c42db829071414c3259175b74793b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_CarHalt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_DragRace.jpg",
+        "sha256": "3f2509b434b8d90c61cbbebd00383b5bfaacbe5f1f9ad47c076116a7ce4e2b0b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_DragRace.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Ex1plane-CoA.svg",
+        "sha256": "a9432a94aa77c5724513d225305cadaee0a5da7c0ce040457cd9544accd30b37",
+        "local": "edition-art/CNX_UPhysics_03_04_Ex1plane-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Ex2Sketch-CoA.svg",
+        "sha256": "3805ce5effec1c83d727489657d09d36ef0261731ec10764ed82237044eb1029",
+        "local": "edition-art/CNX_UPhysics_03_04_Ex2Sketch-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Ex4Sketch.jpg",
+        "sha256": "962e61150192061e2a24e9f80fbf4fc7375f4c80317209954c675f2fd0779b72",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Ex4Sketch.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Ex5Sketch.jpg",
+        "sha256": "d8a4aa7d67ee7c68ac74a172e35e9e14f500542a783d3c45048080f295779aad",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Ex5Sketch.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Prob10_img.jpg",
+        "sha256": "bf163b7b6853ecb422b3ae87489035abe0bb21661f8438a1582a1328f48dad01",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Prob10_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Prob4_img.jpg",
+        "sha256": "76cc48b6526d01bb594173346926f0e66b67789e2311a0079c7ad571ababd215",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Prob4_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Prob5_img.jpg",
+        "sha256": "6bcd0930c96b16cf454f490f5ba3d179d04dbac9c8bf2589389597d08c4d3616",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Prob5_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_Prob8_img.jpg",
+        "sha256": "9f6dc95ddf6057d074a764c7aec4b914abfe2f49174c4a04c16c2c1395c4b3cc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_Prob8_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_04_TwoBody.jpg",
+        "sha256": "b94aa530261eab6e3a4b8e4a2d10aceb249f170808619f394d774c7477cbfcd2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_04_TwoBody.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_05_Batter.jpg",
+        "sha256": "63edb5229a1043d4e3a2297fd7010af8711b76e84cd31f380e394399507dcd4b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_05_Batter.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_05_Building.jpg",
+        "sha256": "fbacf3786b210775f5f2495aeddfc86b0f1dc7bdaef25f740ec40742b30717f8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_05_Building.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_05_Gravity.jpg",
+        "sha256": "6c03949e382fa4b2cb496bb341db1e6374c4f5c055e901311ee9812b00286738",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_05_Gravity.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_05_Rocket.jpg",
+        "sha256": "c7e5260126880c3f742dca0d875b6ad8a8bcef6c61fd62ee5cfd848c16a99d59",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_05_Rocket.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_03_06_Ex1.jpg",
+        "sha256": "5886db4e37db259c1bca919cafc33d8aec5065815c96fc57e3f1302d5cca6b08",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_03_06_Ex1.jpg"
+      },
+      {
+        "path": "media/PhET-Graphing-Quadratics-1.4.1-Explore.png",
+        "sha256": "6307265ffe1dc6258a13c53396096196d3572c5d80695562da5d8a7a48cfbe4f",
+        "local": "edition-art/PhET-Graphing-Quadratics-1.4.1-Explore.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/continuation-audit.js",
+        "sha256": "989d9ad9385e2eb64105fd51fce076032a14bcd52805394c9051b5c5f974e904"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print-quantities.js",
+        "local": "shared/print-quantities.js",
+        "sha256": "32b56948a814de943d435905290fd3e83b940110fcead6e5405b4eda5fa2ad42"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "102367a46011a1b71cde7bf461aaf894b0a2db8192a656b24412bb3c11c943d1"
+  },
+  "ch04": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_04_00_Redarrows.jpg",
+        "sha256": "553fce98ad2237345752e4b7b5e65a2bd7a19af834cc4061a1e830f81f81ed33",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_00_Redarrows.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Browmot-CoA.svg",
+        "sha256": "d5de4d57d883d7afe4f6dc488b8e9fdcc87667bbf63483222098c50cc619aed5",
+        "local": "edition-art/CNX_UPhysics_04_01_Browmot-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Coordsys-CoA.svg",
+        "sha256": "284f3d48e3d9631ce49bf449849b12b7b5593f10aa0c5d678564e667e2fe0b79",
+        "local": "edition-art/CNX_UPhysics_04_01_Coordsys-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Displ-CoA.svg",
+        "sha256": "2b15558bea907c49dbbfa7e71c04ad55841802ca8a1beade742f9d3dff0af172",
+        "local": "edition-art/CNX_UPhysics_04_01_Displ-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Dispvec-CoA.svg",
+        "sha256": "4c7f45dc58ce0283cd399542d3781b4ce56a69ac6426aa87e82cd4be29381cf7",
+        "local": "edition-art/CNX_UPhysics_04_01_Dispvec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Motion.jpg",
+        "sha256": "5d7e679fce59da468bb51bf652907c4ecf67ba8e241572edaeb7675ab6350bb0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_01_Motion.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Puck_img.jpg",
+        "sha256": "a4ccfd927258236fd8ce30650b52b71db20c8e95859b7db7a12b2505fde2a2e9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_01_Puck_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Satorb-CoA.svg",
+        "sha256": "e626e7ede560dc238d97b3b6a963526dfa9e97763781213bbcbde67a16d994ff",
+        "local": "edition-art/CNX_UPhysics_04_01_Satorb-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_01_Velvec-CoA.svg",
+        "sha256": "015ea12c963b47683b711078bc15fcc44f3f26953ffe43247c13613b0c644db2",
+        "local": "edition-art/CNX_UPhysics_04_01_Velvec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_02_Skier.jpg",
+        "sha256": "67ed956d18a35380e2372e83f54d06d4c2350bbf660282e08585ae82bcaee04e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_02_Skier.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_02_Trajectory.jpg",
+        "sha256": "17f440587807588a0435405cb796fb6f4ec768ae2537295d9f928dfd3310fe3f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_02_Trajectory.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_2DMotion-CoA.svg",
+        "sha256": "92bed637a14bc571f51055f7beae8c7ab39aacfcf6beac9b953d9d6ff7304577",
+        "local": "edition-art/CNX_UPhysics_04_03_2DMotion-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Ex21_img-CoA.svg",
+        "sha256": "ecdcc2a4e5caa1ef1d88116106f0679661a440ba99de1c42a070a92e937c0bee",
+        "local": "edition-art/CNX_UPhysics_04_03_Ex21_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Ex22_img.jpg",
+        "sha256": "aa2bb3f62ec36eb0c2abada50a009cd2ef6af000c5b7dbb05e2c36430d438c05",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_Ex22_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Ex23_img.jpg",
+        "sha256": "70bec21f87b6c6df8fb5d962659f597369e5a7dfd5198f1e76bac4a38964d5be",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_Ex23_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Ex6_img.jpg",
+        "sha256": "1f1d643b4e4a8386bda7d2383a32c22075d8acf204667b31722f8c3b677897f5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_Ex6_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Ex8_img.jpg",
+        "sha256": "37ea30db5431dddc74dcba7d3982930400b1807b25e19ebffa8bd9258673b337",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_Ex8_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Fireworks-CoA.svg",
+        "sha256": "1a69c3f07c6c8d6cb53357e78a7b6cbf336a88b694712baa69354539a58eb709",
+        "local": "edition-art/CNX_UPhysics_04_03_Fireworks-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_GolfShot.jpg",
+        "sha256": "3145ebb7df0fea36c3b3e28385f50079e7b720aa787c8d1a0d726acd1878064e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_GolfShot.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Satellite-CoA.svg",
+        "sha256": "6f0a59f2209180755ae523aee74efa8baa9c4ea9936755d96ce82a8b8561f67c",
+        "local": "edition-art/CNX_UPhysics_04_03_Satellite-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Soccer-CoA.svg",
+        "sha256": "0a741c28557743883b5331e5773f969b5a1f0c87fc7333426e8faa78e8d801b6",
+        "local": "edition-art/CNX_UPhysics_04_03_Soccer-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Tenplay-CoA.svg",
+        "sha256": "d53744546bc34fcdaac1f3bb55cae36a1095da087b7a6cb4fd4b8ba3731f9a7c",
+        "local": "edition-art/CNX_UPhysics_04_03_Tenplay-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_03_Trajproj.jpg",
+        "sha256": "7125f8ee3feaec0b90131a770b1a4639780049b16c2d57527ef46e50fceaf8fe",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_03_Trajproj.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Cenacc-CoA.svg",
+        "sha256": "b4b28fd0ea643245c536d4a60fdf832cff815b1b57c9440bd212a0028820838c",
+        "local": "edition-art/CNX_UPhysics_04_04_Cenacc-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Circle-CoA.svg",
+        "sha256": "d647bfc850bf426550c071238cbf59797719429ca7d4424c6db2742f3f5a059b",
+        "local": "edition-art/CNX_UPhysics_04_04_Circle-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Circleacc-CoA.svg",
+        "sha256": "55248e6b5f868fba3005c53043a534d33b37d3538954e03f8848d32f94b48599",
+        "local": "edition-art/CNX_UPhysics_04_04_Circleacc-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Pospart-CoA.svg",
+        "sha256": "3dd5957966caffae952c391d19a5797686ea4ee41d7bbb86666499bca2277b31",
+        "local": "edition-art/CNX_UPhysics_04_04_Pospart-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Posproton.jpg",
+        "sha256": "198cb234dfc6c45246341b8729e919755a9a34263e97b3f0a5002aa2ed59d324",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_04_Posproton.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_Totalacc-CoA.svg",
+        "sha256": "77cfc58ba41803764569564280d81d4d69bb08a1d1e53a051aa8399a097ce791",
+        "local": "edition-art/CNX_UPhysics_04_04_Totalacc-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_04_ex13_img.jpg",
+        "sha256": "8f4ef6d9ac16dda84b8ca792fab61919d4fdfe01567c05dac4cfa69a65f2f78e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_04_04_ex13_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Cartrrel_replace-CoA.svg",
+        "sha256": "ca198d652c4b266133d8c90d745c4ebc79237e579323b950015d641cd741f5e7",
+        "local": "edition-art/CNX_UPhysics_04_05_Cartrrel_replace-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Cartruck-CoA.svg",
+        "sha256": "5f796fe6288921ebde7205e5ec740e9f4798cb7a413e572dba9f336ef68e9239",
+        "local": "edition-art/CNX_UPhysics_04_05_Cartruck-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Planhead-CoA.svg",
+        "sha256": "c109348953b53c12ce4d81ba9b58930806854921d6c472db6c490376e784866d",
+        "local": "edition-art/CNX_UPhysics_04_05_Planhead-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Posvect-CoA.svg",
+        "sha256": "7c1d5e0279f705fadd00ee062cbb641d91b82ff1343272b6361e1fa03cd074b6",
+        "local": "edition-art/CNX_UPhysics_04_05_Posvect-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Train_replaced-CoA.svg",
+        "sha256": "db9003b7ebd2372fb27d28a8bc8c46a3ed9fbe97eae1425ee6ba8590e0593a2e",
+        "local": "edition-art/CNX_UPhysics_04_05_Train_replaced-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_04_05_Veladd-CoA.svg",
+        "sha256": "33bb10cac031dbed99892fa6d6d51332bcb70647e41bd4c412e908b4a6f59766",
+        "local": "edition-art/CNX_UPhysics_04_05_Veladd-CoA.svg"
+      },
+      {
+        "path": "media/ladybug-motion-2d-1.02-canvas.png",
+        "sha256": "8f42e438dc8eca508bd416f96b2cb112b46d09273ec91f9fcea5137e1385f5f0",
+        "local": "edition-art/ladybug-motion-2d-1.02-canvas.png"
+      },
+      {
+        "path": "media/projectile-motion-1.0.32-intro.png",
+        "sha256": "4b5524749570725061c2637ef458b6915d4fcbb4b0ae2cb8650d2034f688e013",
+        "local": "edition-art/projectile-motion-1.0.32-intro.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/continuation-audit.js",
+        "sha256": "989d9ad9385e2eb64105fd51fce076032a14bcd52805394c9051b5c5f974e904"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "37886f38a63026618cca80fb5d25821f266032fa761b1663256aa7a2596da4f2"
+  },
+  "ch05": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics05_06_Traction_img-CoA.svg",
+        "sha256": "3d47978547097ba3df4c933f849ef2e12b76a61b4c1a5f7b441e0b935102df22",
+        "local": "edition-art/CNX_UPhysics05_06_Traction_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_00_GoldenGate.jpg",
+        "sha256": "cda0149f2c09a032ff79f7ed88c0ac7e22e54b7449f92bcf4b8c27b717d3753f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_00_GoldenGate.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_IceSkaters-CoA.svg",
+        "sha256": "ec8ec3cb09225fb2dca21bb282f93d266189fa8157487c60d573d9ace2374de8",
+        "local": "edition-art/CNX_UPhysics_05_01_IceSkaters-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_Newton.jpg",
+        "sha256": "176dbb2ffe9b1fb5e9b46929d5340dd22efd9c1efa6ec17b4855b23261a4dca9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_01_Newton.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_SampleFBDs-CoA.svg",
+        "sha256": "fa27c5250dfbc4871d80415fbd40b836af0e15a1d5fef3e5856f67822299975d",
+        "local": "edition-art/CNX_UPhysics_05_01_SampleFBDs-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_Spring-CoA.svg",
+        "sha256": "318c2352c4c4ec0275da45f10122028703a1b69efb62083bb7fa59f3f06572c6",
+        "local": "edition-art/CNX_UPhysics_05_01_Spring-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_Student-CoA.svg",
+        "sha256": "df1c484c9845940ab9a600c330eef02cfcc364ac6f2e983f438b46def71dd830",
+        "local": "edition-art/CNX_UPhysics_05_01_Student-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_01_TelPole-CoA.svg",
+        "sha256": "e47ff60de20538eb680f57a909a5ad73119019e3f327e9e5cdb3254bb3d7c3b2",
+        "local": "edition-art/CNX_UPhysics_05_01_TelPole-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_02_AirHockTbl.jpg",
+        "sha256": "7da6f38cd9656dec8a4fa92db163439accf2d02a7a84114e8206a57386d7a3e8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_02_AirHockTbl.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_02_HockeyPuck.jpg",
+        "sha256": "d61734a8e36a95122421cadddd0b9e95ccc799898cacc11d2368367ecd4ddbec",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_02_HockeyPuck.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_02_RedSprtCar-CoA.svg",
+        "sha256": "9696c129be79e53212f8cdf886dab7e890746a9086e9283e3b17f90a78e6f7d0",
+        "local": "edition-art/CNX_UPhysics_05_02_RedSprtCar-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_Basketball.jpg",
+        "sha256": "fdc8e93042cd0979b4528b58e2bd8084b2d171a88100d1118818179bd3d8616c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_03_Basketball.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_BodyMass1_img-CoA.svg",
+        "sha256": "31cc3fea09fb5d6aa36c73d4c8e2bfa44fe64f935a8dd31da385a79be68a91f9",
+        "local": "edition-art/CNX_UPhysics_05_03_BodyMass1_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_BodyMass2_img-CoA.svg",
+        "sha256": "024a6c6a466c7b9d68e21f9cac23fda29352d2276fe41282d464f9c0671a13e4",
+        "local": "edition-art/CNX_UPhysics_05_03_BodyMass2_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_BodyMass3_img-CoA.svg",
+        "sha256": "af0978bb50e5b7d2095025547b955c1eeba2ad21015d8fc2325a0dd9d61d084b",
+        "local": "edition-art/CNX_UPhysics_05_03_BodyMass3_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_BodyMass4_img-CoA.svg",
+        "sha256": "5d8e8daad1fed249748c3c861b1c4e28f6e4de2375b49707a029b63ff2b351eb",
+        "local": "edition-art/CNX_UPhysics_05_03_BodyMass4_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_BodyMass5_img-CoA.svg",
+        "sha256": "43dfe1c326c1ff94fa9df24dd80b72505618e597e6de97b64a6dd8b196a5e2b0",
+        "local": "edition-art/CNX_UPhysics_05_03_BodyMass5_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_ExtForce.jpg",
+        "sha256": "2e85fe08f168953b0d077b3d4482245db33bd6932728c10f407d1b1740fcb271",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_03_ExtForce.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_FBDwagon_img-CoA.svg",
+        "sha256": "da14391376b274b4599c9403e19979d8bc78f179554f6c4328129a6ecd19de58",
+        "local": "edition-art/CNX_UPhysics_05_03_FBDwagon_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_FourForces-CoA.svg",
+        "sha256": "bbd1045c2ee302b4762485afd38bb05f60b08ebd754a49519df280295b8404ed",
+        "local": "edition-art/CNX_UPhysics_05_03_FourForces-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_Mower-CoA.svg",
+        "sha256": "69fc2b4c4fc0e39889195da4163cd4918e3ff0b60100c9a7fbad5e4dda30f7f5",
+        "local": "edition-art/CNX_UPhysics_05_03_Mower-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_Prob5-12_img-CoA.svg",
+        "sha256": "9a536cff99c445a9cdc860f5a7fb16cb3c6dfe6f9a7b56ef0f1882e967bd8cdd",
+        "local": "edition-art/CNX_UPhysics_05_03_Prob5-12_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_RedCar3_img.jpg",
+        "sha256": "2d88788b5987f85cd74c8d4ef0473fa139fee365fe860cc40b2e2fe8d25456e1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_03_RedCar3_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_RedCar_new-CoA.svg",
+        "sha256": "be848f7ca527958fdf15e792c9f7ee7603ec5b9c2a4d26d0b44c129a3f6dd725",
+        "local": "edition-art/CNX_UPhysics_05_03_RedCar_new-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_03_RocketSld1-CoA.svg",
+        "sha256": "89691e822c482288f260137ca457413dfc2f42ef26c2c566459138563b699e13",
+        "local": "edition-art/CNX_UPhysics_05_03_RocketSld1-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_04_MoonSun_img-CoA.svg",
+        "sha256": "2bae74f62daff7c7a988e07961ba44c1b6c23b39e6f19001b7946b1296a6176d",
+        "local": "edition-art/CNX_UPhysics_05_04_MoonSun_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_04_RockLift_img.jpg",
+        "sha256": "4a33a420e25b2363ee238a06c8c5024a4e7640c48071bd896d591be861a32dbc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_04_RockLift_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_BooksA.jpg",
+        "sha256": "527bcb5f8c91b67fb23f2f97b60916f4779ee9effe1e5a1d678e5dd65c8569f1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_05_BooksA.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_BooksB-CoA.svg",
+        "sha256": "3d4c959eceeffc7c751a7464a7e45b08b1efa717cb506c1f102c5ffd41ba3f91",
+        "local": "edition-art/CNX_UPhysics_05_05_BooksB-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_Climber.jpg",
+        "sha256": "b0e2044a5f6036fcf76ca99be158e197b706b52938a7907c297d3bc3292b8cd0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_05_Climber.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_ProfCart-CoA.svg",
+        "sha256": "9382c2462c18561978e47be82f692f19d60234c97d4276f0826b5026a5dec714",
+        "local": "edition-art/CNX_UPhysics_05_05_ProfCart-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_Runner-CoA.svg",
+        "sha256": "cb936c51b34c4f65ef3855fd26b4e329804a088178d79feb88fdbba8b11bf8de",
+        "local": "edition-art/CNX_UPhysics_05_05_Runner-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_05_Swimmer.jpg",
+        "sha256": "decbfe84b9bd5047737e2566b42c7afaddc74439ba8d9b9c5419fbeec637f3f0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_05_Swimmer.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_BabyWeight_img-CoA.svg",
+        "sha256": "44eaa0c68f71e019abbe464fc74b71faba0e58c53b3bcf6dc622b05cb5f8ea64",
+        "local": "edition-art/CNX_UPhysics_05_06_BabyWeight_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_Bird_img.jpg",
+        "sha256": "91f5b9f71f4ae6d811e9c3b4106a249aedcf3d5b3d61d8c83b86233ffb0c2c9a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_06_Bird_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_BlkOnInc_img.jpg",
+        "sha256": "3984fb477afd0d128f148528ee0ffbc1f6cc05c14e9f2635ce7e30be19b7abb1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_06_BlkOnInc_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_Connector-CoA.svg",
+        "sha256": "e9b252be3ea955a832a7ae4de9008ec189a6109c99a6c660ed71e4b3ef3db329",
+        "local": "edition-art/CNX_UPhysics_05_06_Connector-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_CrtOnInc_img-CoA.svg",
+        "sha256": "1e8535c00d77c8d475fb65700af096625f2bcc632827d779deb33bed7cc83183",
+        "local": "edition-art/CNX_UPhysics_05_06_CrtOnInc_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_DogChow-CoA.svg",
+        "sha256": "3c533752b5bff7bd74440aa40d88e162f31aec67811c52d3cc5721e2048198d1",
+        "local": "edition-art/CNX_UPhysics_05_06_DogChow-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_FBDincline-CoA.svg",
+        "sha256": "ff73a65831cbd62b95da8857b7d2c71b9ab5b3e571070b6d790592f93f7860ad",
+        "local": "edition-art/CNX_UPhysics_05_06_FBDincline-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_Hurricane.jpg",
+        "sha256": "0f6c0fc634f7b19fde3f79d261ec6dca5a23a6f467e7b1f99b2bc0bba2bcc901",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_06_Hurricane.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_MassOnRope-CoA-crop.svg",
+        "sha256": "bdadf08d086e3e9761308999213c3764723a56ca8a44f06cea93ef74cc49cea0",
+        "local": "edition-art/CNX_UPhysics_05_06_MassOnRope-CoA-crop.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_SkiSlope-CoA.svg",
+        "sha256": "e094f0fcab4e4dc7539b1c9aaa2a9f3e9c45361a05635f84a2dbcc1025d3ffd0",
+        "local": "edition-art/CNX_UPhysics_05_06_SkiSlope-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_SprInc_img.jpg",
+        "sha256": "3f4cef1d8dbdbd46046ffb6cbc8b07fc5feb19f1844fc572d6c7674a65cfd83d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_06_SprInc_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_Spring-CoA.svg",
+        "sha256": "a357220b01a0958392d3c8e3eba9f05a17b504759310b397783ae13e2ca8bb96",
+        "local": "edition-art/CNX_UPhysics_05_06_Spring-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_StuckCar-CoA.svg",
+        "sha256": "e3a004073912a5870c1e77a645a3f55c977ccb5c3682c27b5c5b9f7e4081cb64",
+        "local": "edition-art/CNX_UPhysics_05_06_StuckCar-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_Tightrope-CoA.svg",
+        "sha256": "8dada0b59dab5779f05524d12df164952995c3050bda3bbcdc7410aaea7287a3",
+        "local": "edition-art/CNX_UPhysics_05_06_Tightrope-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_TropeFBD-CoA.svg",
+        "sha256": "a18cd628b5abad29627704aeb74462de3a1759e71748b857b153be0ef9d64a18",
+        "local": "edition-art/CNX_UPhysics_05_06_TropeFBD-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_06_TwoSprings_img.jpg",
+        "sha256": "bcd672c8e49cab3e600ea4d3807a7c8f7c48b34d33249020fb1c2ea7c2756c87",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_06_TwoSprings_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_2Carts_img.jpg",
+        "sha256": "d840775cf84c2964b77ee29eb417b8e1f5bb2344488e3923d7946e0908fb55ce",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_07_2Carts_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Atwood_img.jpg",
+        "sha256": "847989ebf1304a8c6b042d14740f9c3d4e9f8b3e36f601597a6e388a8f737b11",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_07_Atwood_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_BabyShapes_img.jpg",
+        "sha256": "ffdf90c73e4f031345fa4a666a6187f5b0f7c69ebe846e6d0c3683cb367c96d8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_07_BabyShapes_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_BlockAB-CoA.svg",
+        "sha256": "df01fac94685a87164d991b69bf806173c74b7faeb1ba515e30d4f8b5cac7a7b",
+        "local": "edition-art/CNX_UPhysics_05_07_BlockAB-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Blocks1_img-CoA.svg",
+        "sha256": "edf69233dc67464814966e2c70c79d398e1896272d4b5cb1dc9191f0dfa01f6e",
+        "local": "edition-art/CNX_UPhysics_05_07_Blocks1_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Blocks2_img-CoA.svg",
+        "sha256": "b440599ef539c505b029670499805d253c398e43913fb31a4092dc052c2cb420",
+        "local": "edition-art/CNX_UPhysics_05_07_Blocks2_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_CoupldBlkA_img-CoA.svg",
+        "sha256": "c24ef54ec04320fe4034eee1f8520fe84a761334ca1d499d8897a109b4fbdaab",
+        "local": "edition-art/CNX_UPhysics_05_07_CoupldBlkA_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_CoupldBlkB_img.jpg",
+        "sha256": "296b34b85c1c241e3d42e2a2c954ff171eefd19eb7fb6fef9e38c1b1cf465c28",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_07_CoupldBlkB_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_FBDSled-CoA.svg",
+        "sha256": "f0a6c26fe616a8ee88ec4e37beb22cb32697f00ba9811fe897d4273aea3663ad",
+        "local": "edition-art/CNX_UPhysics_05_07_FBDSled-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Lights_img.jpg",
+        "sha256": "4817b910180cbcfdb7aaf5368295f883afa3ce963ce2d37fbe780a05e25045e2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_05_07_Lights_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Runner_img-CoA.svg",
+        "sha256": "2bb6b19f4f4dc5d33bc54483824b1cb2ded1aaf2aabacb06e068faa7140c56ed",
+        "local": "edition-art/CNX_UPhysics_05_07_Runner_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_05_07_Tugboats_img-CoA.svg",
+        "sha256": "50ff804b7e4efccf5e050233f015215348b17c2791572882f654b118e46ce622",
+        "local": "edition-art/CNX_UPhysics_05_07_Tugboats_img-CoA.svg"
+      },
+      {
+        "path": "media/Figure-5.14-one-column.svg",
+        "sha256": "1edaa7fac8a66c69409d337c371b49ba54d00fde85e3d2e6122ab82c47823855",
+        "local": "edition-art/Figure-5.14-one-column.svg"
+      },
+      {
+        "path": "media/Figure-5.19-one-column.svg",
+        "sha256": "bf1015f5dc3a29caa6c6b72c3add453eeb0c94450fe133f937daba2be6142f23",
+        "local": "edition-art/Figure-5.19-one-column.svg"
+      },
+      {
+        "path": "media/phet-hookes-law-1.2.2.png",
+        "sha256": "d937c32154a29c56b07c4d81b1b402b2fec359bcd1ba20f8357cbeca0adaeb64",
+        "local": "edition-art/phet-hookes-law-1.2.2.png"
+      },
+      {
+        "path": "media/phet-motion-2.6.2.png",
+        "sha256": "28d702ee2311bdb07e694e39a3b85f785cd221676b040802a24e03b2660f951e",
+        "local": "edition-art/phet-motion-2.6.2.png"
+      },
+      {
+        "path": "media/phet-net-force-2.6.2.png",
+        "sha256": "0760a0d8b65232614bbce0affbefa12ed83d878e58356dc3458243fa3ffa1d12",
+        "local": "edition-art/phet-net-force-2.6.2.png"
+      },
+      {
+        "path": "media/phet-the-ramp-1.07.png",
+        "sha256": "cd4c2d5f9fd2e1c6676ae5f4cabbd23469484541f31aa927bf1a2e2ea5a5734b",
+        "local": "edition-art/phet-the-ramp-1.07.png"
+      },
+      {
+        "path": "media/phet-vector-addition-1.0.0.png",
+        "sha256": "b8f6d5fb494b6608d24f20ebbee00f7d8fa1d03fe2d2803cb0f1334582b90156",
+        "local": "edition-art/phet-vector-addition-1.0.0.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/continuation-audit.js",
+        "sha256": "989d9ad9385e2eb64105fd51fce076032a14bcd52805394c9051b5c5f974e904"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/198bfb9500e5-inline-square-bracket-seams.js",
+        "sha256": "198bfb9500e5851f41354381c0983319567f15caf0bcf547b45269eb6b5634c1"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "bcfd3bff6698cc04e45f32c74a7b4f7be51abf3ba92d6c7de5c1e9dee0007b9c"
+  },
+  "ch10": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_10_00_WindFarm.jpg",
+        "sha256": "b5c45d82a4125c32e1a17321dc881e5eba92b861d770bf035ac51fc99cc2dc51",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_00_WindFarm.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_AngAccVec-CoA.svg",
+        "sha256": "99fd9bdc340fd3d3f9674559bff8d0ef7fe9a21fa36a44a4c12cd167f7ba6e2a",
+        "local": "edition-art/CNX_UPhysics_10_01_AngAccVec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_AngTanVec-CoA.svg",
+        "sha256": "0136e23c022cf1d34775912bac52e4ecdbc654bfc1e2c5f973bb41fbd38b58e7",
+        "local": "edition-art/CNX_UPhysics_10_01_AngTanVec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_AngVec-CoA.svg",
+        "sha256": "668b106cfc26aad7e6d56c9a145bb75257dd38b479de3e28b1dcdc9e8e799c4e",
+        "local": "edition-art/CNX_UPhysics_10_01_AngVec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_AngVelVec-CoA.svg",
+        "sha256": "5ab703a7475dbf43c6e5e403586a049d83a10ac29f2a0440af2551a7c0bce60f",
+        "local": "edition-art/CNX_UPhysics_10_01_AngVelVec-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_Circle-CoA.svg",
+        "sha256": "d80bd6dcc0218dd22752e7609c702819111d69ecd9c060143c0f317d7738f974",
+        "local": "edition-art/CNX_UPhysics_10_01_Circle-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_Prob15_img.jpg",
+        "sha256": "a359b034cf09e74a7c1cb9b65072cf3378adf1493d00b633872d93cd748fd804",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_01_Prob15_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_RHR.jpg",
+        "sha256": "084835ebfcc8417ff50d536ea8d843a9d5039dd9d67af3d5e0bacca4c2c9bce1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_01_RHR.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_RotDisk.jpg",
+        "sha256": "3fa9e49156703d58476a09b6e266a8413cd7b6985e78571cbdefb9d374c3b44e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_01_RotDisk.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_TurboFan.jpg",
+        "sha256": "5caa697bd43f6ef9aa843d975dcfaec08117b1c7642edf17142e657ed440b8ea",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_01_TurboFan.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_01_WindTurb.jpg",
+        "sha256": "d7ba466ebba7507f5d9cc63fe995e473917786e900e138043282363c14c3518a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_01_WindTurb.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_02_Prob15_img.jpg",
+        "sha256": "c8dc91481b128982be638852c2f1bcbd7dfa1434487fdbb821d521e5dca4b11f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_02_Prob15_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_02_Prop.jpg",
+        "sha256": "839cb24e5e5750e500c6d61dd95c1d4bd0bf03ec651debd606ad261ff9959f3e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_02_Prop.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_02_PropSol.jpg",
+        "sha256": "08724a74bb154507c7eda546695bd74925a9d9abbe820de59fbff9351939e26d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_02_PropSol.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_02_Reel.jpg",
+        "sha256": "367cf4debda4bf2b629dee08c50c2b078a4ffd664367c8fb192608b5c31fa1ab",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_02_Reel.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_03_Cent-CoA.svg",
+        "sha256": "759f074c83e2605ba411e2cfbd10065ec120785af62ccfede0bafc05dc60a571",
+        "local": "edition-art/CNX_UPhysics_10_03_Cent-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_03_Centrif-CoA.svg",
+        "sha256": "417c3d2903b90c065ae2944070c4d240d15947a946ad94007ca4766f6becd643",
+        "local": "edition-art/CNX_UPhysics_10_03_Centrif-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_03_TotAcc-CoA.svg",
+        "sha256": "5f6eea403fa7506db43758cf0e4c3ca49767d7013564fbde1c9cfc2bffbecfcc",
+        "local": "edition-art/CNX_UPhysics_10_03_TotAcc-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_AnnCyl_img.jpg",
+        "sha256": "26d6676776387e8e6aa94167a301397c691530f7f81b7b7a2c2b41479319deee",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_AnnCyl_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_Boom.jpg",
+        "sha256": "eeab35a5b5afafb6855c213c97a3f32104631ffce62596a4f0f0756406c21aaf",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_Boom.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_Heli.jpg",
+        "sha256": "701a3b17f3fe2c82703fe1d4f65693724eca6286d186e0e53708feb017f4d914",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_Heli.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_KERS.jpg",
+        "sha256": "4f27428f6ebd429402f081dc3cb90155829e9210aff653b4aaa5ead360bfd2bd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_KERS.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_Motor.jpg",
+        "sha256": "cdc1e13813132deb31ec2c42a6242fcc5cf5f7363e7d6d42f5a1cc81c3798518",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_Motor.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_PoinPar_img.jpg",
+        "sha256": "2f783405b5e2de3417c2a4d539d45d36df9b8c6773f7f3e8ccec88ae2b472c5c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_PoinPar_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_RotInertia.jpg",
+        "sha256": "e02323e860ae3418686c7c27989e5e1a7def68efb8c056e67eebb307e3892de6",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_RotInertia.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_04_SysPart.jpg",
+        "sha256": "f49a162f78731007bb3b169bee9575ac253a44d4d0eeefb5cb2331f566909081",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_04_SysPart.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Barbell.jpg",
+        "sha256": "c2f89446821368280fac50242a8c2a9103197341feb768269e8f2ea318eefe6d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Barbell.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Cyl_img.jpg",
+        "sha256": "43ee55307a464126c45b3c55e9b7ed96ab33d192cc6a458d940a10222f5159ab",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Cyl_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Pend.jpg",
+        "sha256": "aaf9c1ed7215c404cfd63b81676ffa420069eee70f6e256610a0fc20404bddda",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Pend.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_PendSph_img.jpg",
+        "sha256": "2f1f66d9ef0783ba12398663c6ae60e196e70ab5ffa20bc3283e30b462ef066f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_PendSph_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Prob10_img.jpg",
+        "sha256": "3fd82e4d3547b05de0ab723209fdffa6ecf89122f8fe3eb65dfdabae0bb3068a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Prob10_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Prob8_img.jpg",
+        "sha256": "f0bc5ab7d658aa03880baced509e75ae38744a3293cbe76ec7c42683126e7aee",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Prob8_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_RodAng_img.jpg",
+        "sha256": "289d153fc57cf5984563456e9ada0ab1475295e77211ba1a68cee26c74fd23e0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_RodAng_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_RodMomen_img.jpg",
+        "sha256": "cb049edb484ac8c67b454b2818dd9f0f3ad07af46640964780b6809c5bfd510d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_RodMomen_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_RodSphere_img.jpg",
+        "sha256": "cea922759e70f70c65a59fffe1a85e6761e002f49f5d74d2b5943e31da9222db",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_RodSphere_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_SphPend_img.jpg",
+        "sha256": "258d7eb783eca541b94c287e86ec16c775e27561afff6f6568a0aa6f832c7fdb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_SphPend_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_SphPiv_img.jpg",
+        "sha256": "2418caa9728a43eacc55443f3c688d8ad4c31de9e4b56414a6dc11721bf2cce9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_SphPiv_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_Stick_img.jpg",
+        "sha256": "665c6580f2df734e05f467d96badb6cb9310539af3c0705d6bc95ba11a2aa0e5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_Stick_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_balldisk_replaced.jpg",
+        "sha256": "b648b06d28c97c66246468c475a4646d5a7c49dafd6912464f2fa2d124425946",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_balldisk_replaced.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_disk.jpg",
+        "sha256": "8c657b26534fcf25fbb88b9fc84af98dd28d74135fb7f349698ed4e6ad914e24",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_disk.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_merrygor.jpg",
+        "sha256": "2ceeb3af1f9110f95db2067a678f43783b87e3aca17de53c6ab386aaf26d2bb0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_merrygor.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_pointmass.jpg",
+        "sha256": "2ac7ecd1115600cf37bcaa3aef1847b35e34bae553369d2d1f8989229988df84",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_pointmass.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_thinrod.jpg",
+        "sha256": "17da4d514603ab4d5023fed5e3294037c79dd9866c231af2baad6da8e54b12ee",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_thinrod.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_05_thinrod2.jpg",
+        "sha256": "b3c0ea8c87948546986861598bcfded2438f9b67fa8cefa24d0fbde3ec03cf38",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_05_thinrod2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_3DTorque-CoA.svg",
+        "sha256": "c93f45688c0290af1da709924d0b9eba40f82b3029f0b59eb269c0c3c2feef4f",
+        "local": "edition-art/CNX_UPhysics_10_06_3DTorque-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Beam_img.jpg",
+        "sha256": "eb4011bfe19f8ef4b982cb4c18f4e1c4729b0e04b9ea25b8ab3807031f22186a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_Beam_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Disk-CoA-FBD.svg",
+        "sha256": "0bee54124c7709b22064154bf74db25e96d7ab439b6b29af92ae1a8cb23326d4",
+        "local": "edition-art/CNX_UPhysics_10_06_Disk-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Door_new-CoA-FBD.svg",
+        "sha256": "e0ff4ced23385e2263e08276db73712dea3c7b93207083f410a1bc8aed95c231",
+        "local": "edition-art/CNX_UPhysics_10_06_Door_new-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_HangMass_img.jpg",
+        "sha256": "1a3f9fd245b2cb66b3921b882348a7ad8d791f16d25c120c333fbc5a104963a1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_HangMass_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Prob10_img.jpg",
+        "sha256": "fc604c3cf1345aec3c8e564d6def39b8df8b4adeefcf69c27a6ab345b8713ac5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_Prob10_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Prob12_img-CoA-FBD.svg",
+        "sha256": "dec0674e5ceb8a67dc9c8ca5c8e319305d4a4b2e3cf21f8c013080386cdc7268",
+        "local": "edition-art/CNX_UPhysics_10_06_Prob12_img-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Prob13_img.jpg",
+        "sha256": "44d90de2741f702cfa41d00008c80a1a040ffa20b4260c5b97ebaef3872fc363",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_Prob13_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Seesaw_img.jpg",
+        "sha256": "8c96eee645946a0f9681bf80d6f01fb4e79b00083ba637fdff244be78a042e21",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_Seesaw_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_Ship.jpg",
+        "sha256": "ede702592c2b194669a2737ca27afc904f5e643ed6f4a70bb0c329df1bc2fc9f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_Ship.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_ThreeTor-CoA-FBD.svg",
+        "sha256": "15e1a051812dca8a3a1e94b1b62c8695e7895d8bc02dab1021a73dbcb8ba1f5f",
+        "local": "edition-art/CNX_UPhysics_10_06_ThreeTor-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_TwoFlyW_img.jpg",
+        "sha256": "8a7129461ac174452b2a9c87cb81b589157c0dbd3b2ffa9dbc4877c3fff9578c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_TwoFlyW_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_06_forces.jpg",
+        "sha256": "9602298f098855f67e704f01e0e8ee1ab0a28d6cc71155cc20bda1deb4f4651d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_06_forces.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_BlocInc_img.jpg",
+        "sha256": "670ed7cd268b5ac69f4ca69fc9d1484c8a70de7ea55f2e256e53c5aadecfc1e2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_BlocInc_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_Cart_img.jpg",
+        "sha256": "8acc311618339f644d33e8257121f6a57c5dbb1b5adf0a788c5255520573de91",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_Cart_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_Merry.jpg",
+        "sha256": "f608a2189787fea1efaf025035c8afdb3ee09a318622411426d2c686723e80bf",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_Merry.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_Prob12_img.jpg",
+        "sha256": "25df2909ca673e2cd4f85c9bc4d02da65b3d1a00f10925a499650aee74f81950",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_Prob12_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_RodTwo_img.jpg",
+        "sha256": "8173f3e4b4b97b588a150ef2349b4b53e8c472ced59bc060f28f1be85e889186",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_RodTwo_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_SticDis_img.jpg",
+        "sha256": "c50008866ddeec73f1043636103020969d5e7ad2eb882c0f9df6f14f5083a659",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_07_SticDis_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_07_Table-CoA-FBD.svg",
+        "sha256": "a3b864723be29ca079edd021349e0316f4c315474b28f09529cf9c2866b54301",
+        "local": "edition-art/CNX_UPhysics_10_07_Table-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_BlocWin_img.jpg",
+        "sha256": "046a0b3e2b49876d2e37ec8fb1600b0998e2c7e9e71bc95d95c9112853e9fe42",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_BlocWin_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_Prob2_img.jpg",
+        "sha256": "954d80475158118f3d433f4ff0f2591a19dd5518ed43435b0a9107237b2e0f24",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_Prob2_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_Prob3_img.jpg",
+        "sha256": "9e49671e469e0c2ffdac1e67d036047f60aaadf58cba2f73f0dcc1bbd438848b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_Prob3_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_Prob6_img.jpg",
+        "sha256": "39129fff651818a45ad5579206cfc528cfea5a8e209e973f745b77341013ecaa",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_Prob6_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_Pulley-CoA-FBD.svg",
+        "sha256": "63bd4d7ade989d90686b6cc2c501eab4d1ade1dacb4e61e39b3acf566683e610",
+        "local": "edition-art/CNX_UPhysics_10_08_Pulley-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_RigBody-FBD.svg",
+        "sha256": "89d227426c91e936634fdb2a20a725aa499331b3cbbbab686a9c4a57529e891e",
+        "local": "edition-art/CNX_UPhysics_10_08_RigBody-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_SpRotate_img.jpg",
+        "sha256": "8d8ee0486c3713d036f2693e8a070ad013b7dd68f555c7cf27258c3014f69dc5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_SpRotate_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_10_08_UniDis_img.jpg",
+        "sha256": "b5d206763f90ccc0190d51b277a13ff7463f138255b528c761cb9e77261e9760",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_10_08_UniDis_img.jpg"
+      },
+      {
+        "path": "media/phet-ladybug-revolution.png",
+        "sha256": "ce3532f113cf05fcdf3ec706e15f001a55f6b52a843a9f86e5ba255ba77de4b3",
+        "local": "edition-art/phet-ladybug-revolution.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/1654c8917fc9-inline-square-bracket-seams.js",
+        "sha256": "1654c8917fc90421803acf7591f9f7b04bc5e0d9620390767048c16daca2c363"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "d9ac2ad28b6ff27bb44dca213feb8467e81f2b1dfda277e549eeea4d8806c901"
+  },
+  "ch11": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_11_00_Helicopter.jpg",
+        "sha256": "6f50ace6ddb13f4a08761054e36bd6e7d5181459b5b38421ea64916c4110900e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_00_Helicopter.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_Curiosity.jpg",
+        "sha256": "6eba7a380cff1fecdddf2a63f0929cf8632d2647005bc29a494bf534718ab201",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_01_Curiosity.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_InclPlane-CoA.svg",
+        "sha256": "6c407dc4f88b1f8bb6633bb88e2b65b289e40b572705a4687b113e9ed596b5a5",
+        "local": "edition-art/CNX_UPhysics_11_01_InclPlane-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_Prob12_img.jpg",
+        "sha256": "affe3d8af25001cf1a518fbed8ce34fcf00daa2340e683b50554b7e66da8f7b8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_01_Prob12_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_Prob16_img.jpg",
+        "sha256": "2bc4c004c00f9a4f9e8fabc84e3707a7e040e307968a4870181912c39256b5c2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_01_Prob16_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_Prob22_img-CoA.svg",
+        "sha256": "42fd24e92bab29b0caa67ce7cf7a3faa94133729c8ea22ca2418142f63c5c025",
+        "local": "edition-art/CNX_UPhysics_11_01_Prob22_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_RollDist.jpg",
+        "sha256": "754bda9ce90b707648765de4c6888e82a2b02aa6d5ad43a900e4b8fe24dfc430",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_01_RollDist.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_RollNoSlip-CoA.svg",
+        "sha256": "1719f42023791cb97d267366a65a0e98ceebce36dc7dfd1bde9d6d465f4d1f42",
+        "local": "edition-art/CNX_UPhysics_11_01_RollNoSlip-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_RollSlip-CoA.svg",
+        "sha256": "3b7fa958c4848bcb73fba97f13b8f5352cf99c0b15de2f899cecd922515c472b",
+        "local": "edition-art/CNX_UPhysics_11_01_RollSlip-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_01_TireRoad.jpg",
+        "sha256": "2be83601c408a0c173277a4267b6bc76282585344c7b91db146cf3e6503940b5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_01_TireRoad.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_Meteor-CoA.svg",
+        "sha256": "b3074459a4505f5087dd48e55399d1fec3337a4e78c683a3634c8f251e692837",
+        "local": "edition-art/CNX_UPhysics_11_02_Meteor-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_Prob14_img-CoA.svg",
+        "sha256": "5c8bf9c5c6617836ff537222ee1d3006098f8f0002cc8ea36a2b7092c9957002",
+        "local": "edition-art/CNX_UPhysics_11_02_Prob14_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_Prob16_img.jpg",
+        "sha256": "6a22ee346ab5c62934eb8b0a004090cfbe4c8645e8588cad7b84452d8e953fb3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_02_Prob16_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_Prob8_img-CoA.svg",
+        "sha256": "10e455e6fb823d508f2f3ed0a49208a43d8f3a223a6416b550e641aafe47a7cb",
+        "local": "edition-art/CNX_UPhysics_11_02_Prob8_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_ProtSpir_img-CoA.svg",
+        "sha256": "bc9230562f0158963a93032c135117910247ad408ed7e72c860cfc2a8b6fb467",
+        "local": "edition-art/CNX_UPhysics_11_02_ProtSpir_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_RigidBody-CoA.svg",
+        "sha256": "9255aea5c9e0481b473df97bf877058d5e7afdd860599bbb45dc3f38e102ab5a",
+        "local": "edition-art/CNX_UPhysics_11_02_RigidBody-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_RobotArm.jpg",
+        "sha256": "2298928eefb9a1764e7c3e2d51f32d02ac5e7dd2b2b55b6c01f6c0138b86cf7f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_02_RobotArm.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_SingPart-CoA.svg",
+        "sha256": "5b4bf2032d241200210bbbfdea83c9b21671d83574d0cea3aef9c539d488dfb2",
+        "local": "edition-art/CNX_UPhysics_11_02_SingPart-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_02_SysPart-CoA.svg",
+        "sha256": "e546972143f300bdbb7c08d982f02990592008cc410af4ae6d1ff7d714373ef9",
+        "local": "edition-art/CNX_UPhysics_11_02_SysPart-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Diver_img.jpg",
+        "sha256": "7f40e86be596631e80fa06e4e251d873b6dcd409fd05da1e5f81e919207f8926",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_Diver_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Flywheel.jpg",
+        "sha256": "335223187b0d7cfa15f482907295645837025496469381954dbd2c0d155db94c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_Flywheel.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_HighBar.jpg",
+        "sha256": "b5eecb45af838182d6cc9c12d8f10b4e2c2215939d20d2ea2097dd6a9c1fb9cf",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_HighBar.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_IceSkate.jpg",
+        "sha256": "de901dae54b4cc039e0bf371ed9378240ac519e184e9c28ed0dc4194549cc18c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_IceSkate.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Molniya_img.jpg",
+        "sha256": "510b6f60bebf0b9b59885380d92675a99718659ec4d8bb96f4211b905dc0fd62",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_Molniya_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Prob13_img-CoA.svg",
+        "sha256": "4f3f496264a13e12d48d4e7c68c0446d7e9c99709ccd2974fb818c6abbf8208d",
+        "local": "edition-art/CNX_UPhysics_11_03_Prob13_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Prob15_img.jpg",
+        "sha256": "ffd053d52a2a13c61556dffe5a04f2c5e4558bd4bb641b03dba396520e465aa0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_Prob15_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_Prob24_img.jpg",
+        "sha256": "bdf1ec7ec105e8f9ae325510fd84af335d48487484bb34aa2ac101f012688017",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_Prob24_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_03_SolarSy.jpg",
+        "sha256": "0695a4a64401b4d4c8db60f25e49021efc459b54c888e7f823541fea4ee49270",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_03_SolarSy.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_04_Bicycle-CoA.svg",
+        "sha256": "a56dab12c62fde275d9e820736d8b54ee55ae1374d22a816100ce38ab4129e2e",
+        "local": "edition-art/CNX_UPhysics_11_04_Bicycle-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_04_Gyroscope.jpg",
+        "sha256": "580d443ab13fd0113849a413ef747162aeae6781488d6431bf3df20697c9a54c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_11_04_Gyroscope.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_04_Precess-CoA.svg",
+        "sha256": "adefcfb8c3f4c4a20317849db98bbf4ce0b259759a5ebc64d92c7a1fdba4e5a2",
+        "local": "edition-art/CNX_UPhysics_11_04_Precess-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_04_Prob7_img-CoA.svg",
+        "sha256": "0dc7f8853bda7c8ed77de4ce53f983653d68bc532cbc8cadcf080948209cc436",
+        "local": "edition-art/CNX_UPhysics_11_04_Prob7_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_11_04_Top-CoA.svg",
+        "sha256": "91961c9e074a62744387a080bed383dc62e9e0f57043ff1020d0f79e13f623a9",
+        "local": "edition-art/CNX_UPhysics_11_04_Top-CoA.svg"
+      },
+      {
+        "path": "media/disk-stacked.svg",
+        "sha256": "e6f6beadb7b44a97114e8d7cfc6213bb591c58c78fa090c1eeefbb15b5817264",
+        "local": "edition-art/disk-stacked.svg"
+      },
+      {
+        "path": "media/incline-slip-stacked.svg",
+        "sha256": "65b3b1387dedd7b4076f93757e297fa92e38df464a1d661c71fc8a884d846851",
+        "local": "edition-art/incline-slip-stacked.svg"
+      },
+      {
+        "path": "media/phet-torque-intro-andrew-model-crop.png",
+        "placeholderSize": [
+          721,
+          544
+        ]
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/1654c8917fc9-inline-square-bracket-seams.js",
+        "sha256": "1654c8917fc90421803acf7591f9f7b04bc5e0d9620390767048c16daca2c363"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "a60559a7b07e57ba7f463699acb0158a8e655876ed119ba1405dca406ca4ab4b"
+  },
+  "ch12": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_12_00_StuartRed.jpg",
+        "placeholderSize": [
+          975,
+          450
+        ]
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_FBDcar.jpg",
+        "sha256": "5651b24a536eab79c42b7cae95a311026261a0bba812512db5885ceb8b1cd556",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_FBDcar.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_FBDcar2.jpg",
+        "sha256": "fb51836d89648866aa5c105cb0bb2486b957da22d437e349ea62842459ca9169",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_FBDcar2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_FBDpan.jpg",
+        "sha256": "b1266868afcf7ccd790fb64fd43ae120a8ace3532888a5efc82533aabbb018b6",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_FBDpan.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-12_img.jpg",
+        "sha256": "ea469d0d423406a4c0b591801a8e1c5cbc630977d1158f6aeeb1ac96e3ad82a3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-12_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-13_img.jpg",
+        "sha256": "ea941a102ceaaea15d2436f8ae6aed2ad4d1b8f41c5b8ce648e50a95fd7c5139",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-13_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-14_img.jpg",
+        "sha256": "616b10bfe6e09dbe4e706b0221a671a21aa6fb5b8027609d4399eecca4c34515",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-14_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-17_img.jpg",
+        "sha256": "4aaa1bef06212dfedd2ef00d261292695b30d394d5c97fbc6fd5699bf07b4e25",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-17_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-18_img.jpg",
+        "sha256": "c1483249cfe393d234042fd0c53f8e1dc5db863e99beb78d9815b7a8d6bbb3d2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-18_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-19_img.jpg",
+        "sha256": "32edc08b690130265a93174a95c1d74cfd18b3c0ebbc33c28cbf1864772bbdf4",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-19_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-1_img.jpg",
+        "sha256": "abe7201268eac2491de0892f69be76d6b1967d6c9fb4cd3db1ee3ae2ec91231b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-1_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-20_img.jpg",
+        "sha256": "8260e9733458a0823e6433f375298d707788f443b866747d3d32123f574eb545",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-20_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-21_img-CoA.svg",
+        "sha256": "3d388c47947534256e5873127cf69b3d5048c6bcd22225f31bc6192634ba954e",
+        "local": "edition-art/CNX_UPhysics_12_01_SM11-21_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-22_img.jpg",
+        "sha256": "125655be27d98d6601b7dc0f961d0eceb7732791f8aab0c95ea9a20b680988c4",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-22_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-23_img.jpg",
+        "sha256": "f27f880180523ac2ab6272b50ae64071b96b9f8836e9a8ee99782cad53dae97e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-23_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-24_img.jpg",
+        "sha256": "f00a923ab594e147f68e9a5456013159b832c02077f181dd262fb2a3de090c36",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-24_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-25_img.jpg",
+        "sha256": "0d38076bcf552cbbab7c09a0c27ca21f380dbed681cd486cf0008a0050ca083d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-25_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-27_img.jpg",
+        "sha256": "5c4e9779f0955298a58dbe974dce56ec93b03c8e8cab29e0ff1e9e9aa6b57d55",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-27_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-2_img.jpg",
+        "sha256": "5330173fb3c6149768e94eee2a88d50098c7c3edaae50f1ffaeefb1ade75349c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-2_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-3_img.jpg",
+        "sha256": "112a58c0de7d8eb37038af03e07ed554470e4a0cc198cdede25b220639728d92",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-3_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-49_img-CoA.svg",
+        "sha256": "bcccc334cbe8863bfdc02d2ccaaab5671412a73c08eeef017758287a31d80143",
+        "local": "edition-art/CNX_UPhysics_12_01_SM11-49_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-4_img.jpg",
+        "sha256": "7abdca7cfdf127c916f17a3e28ba1ef74ba5d70da1443469c6ac4cc6cd4f5321",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-4_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-5.jpg",
+        "sha256": "390655c53d0b8159f9584b771b14a476bdfd30b454410c35a69c8f3dc4d4fa6d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-5.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_SM11-6_img.jpg",
+        "sha256": "89a3e2dfc8d407b0bf44a0652afff4dc7d383e4f41ba9b812efa65ce266efcad",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_SM11-6_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_car.jpg",
+        "sha256": "0a4e9da111093a978ff1727c3ee301f77f679c026a89e90b7fa6154815ee8b3b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_01_car.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_tipping-CoA.svg",
+        "sha256": "718ca04a7609d85c43d43787e98a47a79da2d6b283c166f06263a4d7f03cfbdc",
+        "local": "edition-art/CNX_UPhysics_12_01_tipping-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_01_torque-CoA.svg",
+        "sha256": "ec908a6f085db43d52aa86f51db60af3ed2c33213c108e94a0a4a7c4f261122d",
+        "local": "edition-art/CNX_UPhysics_12_01_torque-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_FBD2forarm-CoA.svg",
+        "sha256": "38b5ba348351e31f579c5d00d59faa8d18b9d62ec65bb6d0a02e811b45374605",
+        "local": "edition-art/CNX_UPhysics_12_02_FBD2forarm-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_FBDdoor.jpg",
+        "sha256": "1d17388316fab0f78847c4ea28a57ed0ecdac1d5d7092c3af2ac37b814e207aa",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_FBDdoor.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_FBDforearm.jpg",
+        "sha256": "7bcc554ba06d04883bd7802e74ee022490395ebe0a60734c0808b839ebc184e3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_FBDforearm.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_FBDladder-CoA.svg",
+        "sha256": "6f3683dca55bb2af6dfd8b34750c308b7cc02b19a6b808adacaf735a421c7e2e",
+        "local": "edition-art/CNX_UPhysics_12_02_FBDladder-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_FBDtorque.jpg",
+        "sha256": "b7fa00e12e08245e59426855e395ff3a61c4107eee60fb33efbbb622741c47d7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_FBDtorque.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_SM11-46_img-CoA.svg",
+        "sha256": "7740796541ffbb442c3030564671f8958f233c6994e4ae4c13fe4bcb8c11733f",
+        "local": "edition-art/CNX_UPhysics_12_02_SM11-46_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_SM11-48_img.jpg",
+        "sha256": "c7337ed61edcf629407c69f2d1e20089ff8f2be96df9221dbe2189e0de39cd5a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_SM11-48_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_SM11-50_img.jpg",
+        "sha256": "cd983565d99440a5309c0e56fc2de9af790f3f38f2db5dff798a97c90336dbdb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_SM11-50_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_SM11-51_img.jpg",
+        "sha256": "eb683f83fdc1621aa864fa2081f199f74707b0e83daf16db08525017baca70cb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_SM11-51_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_SM11-52_img.jpg",
+        "sha256": "5e186cd13b0701cecd11fdcaa232d1301efbe95ed9d21fc7bfc917788daefc27",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_SM11-52_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_door.jpg",
+        "sha256": "f8733ccad467be478ddd308cdddb4be3451fd20e480218251671bbf254f73441",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_door.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_forearm.jpg",
+        "sha256": "0cf2946249fb73f8462c2cb38c38d5d8cea1a1c8fb630f453a7a113651fd9c75",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_forearm.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_ladder.jpg",
+        "sha256": "d16d343827a8a5e5ec11612414f86f2f27863d17c6be16043983780be5b019fb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_ladder.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_sign_img.jpg",
+        "sha256": "833e3a51ea49f299cfd45c120f3a4778a236731042ba08d5673a9b4772ff7aa9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_sign_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_torquebal.jpg",
+        "sha256": "a35f1cd25d7981421701181e6f07faeced68d022074d9b8fee11e2b5a8011dca",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_torquebal.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_02_woman_img.jpg",
+        "sha256": "537b1d3c3114d00f49723a0f035f58d65e80f03b794bcd74d7c8e7b279eaf4ba",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_02_woman_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_I-beam.jpg",
+        "sha256": "e113a091bc5b217ae0d7c32fdf78c74e5ae70a747d19268dbd129a416f08ca76",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_03_I-beam.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_Nelson.jpg",
+        "sha256": "22dad6a6cec21fc52fbc55fbe829b62b73e5490fb3a29c3513abe73222334e05",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_03_Nelson.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_SM11-53_img.jpg",
+        "sha256": "302e42aff73af897bb8b94cbe1072f7d61d7c63c6035c49523e42ad020e57f89",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_03_SM11-53_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_bending.jpg",
+        "sha256": "e7879d427c1e059e1633adc570ffc1f1aa017ff55bbfe32abd06ac9090831cd2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_03_bending.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_hydrolics.jpg",
+        "sha256": "84e9f01ea616008166111715fcc66740509104431fe39bdf3e2de8380aa042aa",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_03_hydrolics.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_shear-CoA.svg",
+        "sha256": "7a32aeba482a2ff3f620bae5ca88d68bd98bdd0cd7530264ee53ebc41e1942b5",
+        "local": "edition-art/CNX_UPhysics_12_03_shear-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_tensile-CoA.svg",
+        "sha256": "61471b5d14e90b53e6c714fde0d66584ace0bc2d4bbca3307c3575ee2562afa3",
+        "local": "edition-art/CNX_UPhysics_12_03_tensile-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_03_volume-CoA.svg",
+        "sha256": "005a3041c6ed9da468573e39a1cb45a925a64b591e94053eb73138b764ce762b",
+        "local": "edition-art/CNX_UPhysics_12_03_volume-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_04_SM11-34_img.jpg",
+        "sha256": "e035ed8099706d6e0eaddb6cf4bcc1442432e3589b3e0f2a0db8f56fdecfad1a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_04_SM11-34_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_04_SS.jpg",
+        "sha256": "d68e969879d0fe57dd7c4cc31ddea858fc951a47603498055df11c8b7cf5696d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_12_04_SS.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_12_04_TelePole_img-CoA.svg",
+        "sha256": "aa13999ee740f389df186d9fbf8b764445adf89cd204eb28232879c18672f769",
+        "local": "edition-art/CNX_UPhysics_12_04_TelePole_img-CoA.svg"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/1654c8917fc9-inline-square-bracket-seams.js",
+        "sha256": "1654c8917fc90421803acf7591f9f7b04bc5e0d9620390767048c16daca2c363"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "f44e59091c5ff7d1e688acade9389a811790b02db7884beb4d6dcfb5c60f2e5c"
+  },
+  "ch13": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_13_00_Galaxies.jpg",
+        "sha256": "c89d26f6c9bde7cea5562bf5be23be9f4f2dcf2157d6fee943f0259004652a24",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_00_Galaxies.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_Androm.jpg",
+        "sha256": "1f5f9a1dcd94fbcbc6717d0741e2ae6aa9114979e3996402936227229be49972",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_01_Androm.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_Cavendish.jpg",
+        "sha256": "7f15fed0652766cfa65a0b9a346d9560950b8c3c729bde977d343290f48bf7ae",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_01_Cavendish.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_Collide.jpg",
+        "sha256": "f2b8bf689becda9ef96fcff03a143317e1ee4901daee745e2ba252525853e28c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_01_Collide.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_ISS_img.jpg",
+        "placeholderSize": [
+          450,
+          360
+        ]
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_NewtonLofG-CoA.svg",
+        "sha256": "61c481f6512a84ac85178c82708edcc104300968c3934d0e72d091e82e15c4f2",
+        "local": "edition-art/CNX_UPhysics_13_01_NewtonLofG-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_01_Spacewalk.jpg",
+        "sha256": "636c7a4db5e55f54a445731dda07fbc560e1bd64cad083933d0737a6a0356248",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_01_Spacewalk.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_02_ApparentW-CoA.svg",
+        "sha256": "3daa7e295d6e6d0492a6dd0c55656f69fe22032eb3e9ba878e056bdbdb62a41f",
+        "local": "edition-art/CNX_UPhysics_13_02_ApparentW-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_02_RE.jpg",
+        "sha256": "5e307abde2b40c0950deae3baa99b491595a9bde582a4608037902de00962f5d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_02_RE.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_02_Valueofg.jpg",
+        "sha256": "c7a5b7b4bc1a00bb271a48ed62f423d883a392a39a27326fcd83b42ae57ab611",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_02_Valueofg.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_02_gfield.jpg",
+        "sha256": "dd91dfcb8209d59331e2e9a233ffe3670c7b03b7a8fb836929a847f3a31a2c3a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_02_gfield.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_03_IntegPath.jpg",
+        "sha256": "a4721030de3752c7da9f99a82db32e14c6c426edcf7091b2aea399341fac57fd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_03_IntegPath.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_04_SoyusISS.jpg",
+        "sha256": "4e7d155fae3c570970592fce3a5242a00b0b3b952cb5a69869d936bca1177dfc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_04_SoyusISS.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_04_orbit-CoA.svg",
+        "sha256": "9a0be5ddae0bf67f258751bb04ca605e78efd38d0864de002e160e6f32ca9971",
+        "local": "edition-art/CNX_UPhysics_13_04_orbit-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_04_orbit2-CoA.svg",
+        "sha256": "4c2207c3522fa0158f2d9e8e956a9f1eb8c41af094bdabdd3a8c1ad9591f0be7",
+        "local": "edition-art/CNX_UPhysics_13_04_orbit2-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_04_twogalaxy.jpg",
+        "sha256": "5bab9b3325d028f929127b33346522dfa5298a9091e79f206e459d4126688f08",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_04_twogalaxy.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_Ellipse.jpg",
+        "sha256": "c046d1608992e46116cc357083167a308010970e3da10c31d5f7dea4f41d9c97",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_05_Ellipse.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_Keplers2nd-CoA.svg",
+        "sha256": "a9353bc695e28403e8dd5d3dd506a4e5a49008c9108b4df6a671c7986788f439",
+        "local": "edition-art/CNX_UPhysics_13_05_Keplers2nd-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_P65_img.jpg",
+        "sha256": "bf29da20a0bb3c831853c78dd2adfe339baa45ed4d14a70382b92dc08581aec0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_05_P65_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_area-CoA.svg",
+        "sha256": "f48b8025173eb784ebd26d928c6f9b749ad4ecc7bbcd095fbb4da40766e2a23f",
+        "local": "edition-art/CNX_UPhysics_13_05_area-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_conic1.jpg",
+        "sha256": "331195f1abfd2dd5cf1bc6727aadc6c318eb99e7d6b330e7e3815b9633d1d3ae",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_05_conic1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_conic2.jpg",
+        "sha256": "cab55c0dfdf7e3c173fcde34a29d6e8f6f5e0a58260577e34efee344f3564a61",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_05_conic2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_05_transfer.jpg",
+        "sha256": "40d752992f79ef0f44929cd04c8367919987e0cf0bc10f46f97a2221978130e5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_05_transfer.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_Fundy.jpg",
+        "sha256": "a1de27e7dd49543d88af37416ac8f09b1adeeffa89a27e83b6436c8e4cfa4b00",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_Fundy.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_Io.jpg",
+        "sha256": "dc848497f5164326c26b0118ecfa1fefbcf2687f2e5cef8556cfe7719b49a3ce",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_Io.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_MoonTides.jpg",
+        "sha256": "fc775da218ac6910106df478fd596a3765b35137e349f11d037ac52dfb608afc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_MoonTides.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_MoreTides.jpg",
+        "sha256": "2b664ba6ecfccffc0fc296c5e1cc2a6db9b230312634da5dd47792398fe8fd0d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_MoreTides.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_TidalForce.jpg",
+        "sha256": "58307aeebdd05f38f8d3f1003ffb7a49c43c49d5b6bf23250c490b79ba79f595",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_TidalForce.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_06_accretion.jpg",
+        "sha256": "027769b7d0ccddb9eaa189153020ab84cd6121a413384b83cff402f1e8542b72",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_06_accretion.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_07_KeckUCLA.jpg",
+        "sha256": "d5b6a3bd0db63ff1c8a5514dfec065404270b45528c313ef1c1f30250c9a11c4",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_07_KeckUCLA.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_07_accframe.jpg",
+        "sha256": "4157ced337cef99c5e4e1200505c730c618a737ccbaff71e411b01ee16f3396b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_07_accframe.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_07_darkmat.jpg",
+        "sha256": "1d447831a0b7654791754d858ed47bfcffccc547d71c6b5497de721c7b39380c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_07_darkmat.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_07_spacecurve.jpg",
+        "sha256": "5bd907baa4e8991ead6b3cfc581215c9f4a56eb08688b25e272f86ae69a073c7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_07_spacecurve.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_13_07_spacetime.jpg",
+        "sha256": "2efc4222f7c849931b328c6e1caac54b30c6b93380b1644c27f70fa495572114",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_13_07_spacetime.jpg"
+      },
+      {
+        "path": "media/gravity-and-orbits-1.6.26-earth-moon.png",
+        "sha256": "06492b2bd3257f17e7a512773eecd3f92a2c0e9ed3ee99c1f06581f438f65e6c",
+        "local": "edition-art/gravity-and-orbits-1.6.26-earth-moon.png"
+      },
+      {
+        "path": "media/my-solar-system-1.3.12-orbit.png",
+        "sha256": "0bb9d20012d6ba946503406185f18195f87260ba9e58ede99dc928f59e436ae7",
+        "local": "edition-art/my-solar-system-1.3.12-orbit.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/1654c8917fc9-inline-square-bracket-seams.js",
+        "sha256": "1654c8917fc90421803acf7591f9f7b04bc5e0d9620390767048c16daca2c363"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "912413a86c257bb67a4b19dc3f2439b0c30063ec9d8b3f3fdaef22b539209992"
+  },
+  "ch14": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_14_05_FlowRateDi.jpg",
+        "sha256": "9f875fb765c0717697f97617dcd5f72a968e65b9d4ec29e38f994cf7b2999573",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_14_05_FlowRateDi.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_00_Arthur.jpg",
+        "sha256": "0a436ea6b2949920dee45b72b9782868058afd63e6af9a8560c755135b17aac1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_00_Arthur.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_ExampleDam_img-CoA.svg",
+        "sha256": "f38d910434eef4a2881ad2af745bf90d3d8e57a389d470d2eaab13bebdc12983",
+        "local": "edition-art/CNX_UPhysics_Figure_14_01_ExampleDam_img-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_FldShape.jpg",
+        "sha256": "1fcabd7fb34ac450f804587434eea4c50d7f82975818710a80b55ee5518a77f0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_FldShape.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_FluidDifPrs_img.jpg",
+        "sha256": "eb64de6b7fef9b8290fdf722acdf0c1b808b057ed51e67984ebb8c8292519862",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_FluidDifPrs_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_IceWaterGl_img.jpg",
+        "sha256": "8f0ee0166c6c22fb1fa17ed28215e5a881e82b854531ba8a9a38a84b064a007e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_IceWaterGl_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_LocalDensi.jpg",
+        "sha256": "624e63522097a6c1c1c067ae45aeb709537a5c47a8b5e55543a246d6082d084a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_LocalDensi.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_NeedleFing.jpg",
+        "sha256": "18a73de16cda273651a5ebd56598d2199859b379c6914efc004517a96aabf269",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_NeedleFing.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_PhasMatter.jpg",
+        "sha256": "9c132b6bf9da83ee169b080a04a9b2045e07773ad822f7f16be1c6e75c74552a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_PhasMatter.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_PressurCnt-CoA.svg",
+        "sha256": "5cf0c376047fa4d1caa722850c5ea995cadb1a2902097663b3529142df9c5cfe",
+        "local": "edition-art/CNX_UPhysics_Figure_14_01_PressurCnt-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_RiverLevee_img.jpg",
+        "sha256": "25bdadbf6825642c1d6bf865f1e610df34cfa4f6edc690156d1b9a2ec7b198c7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_RiverLevee_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_ThrGorgDam.jpg",
+        "sha256": "ae694b0794b277afb8ea7d3f859f8ae8ecf0bd0229ff740a9bafe2d82afbe0dd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_ThrGorgDam.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_Tireswim.jpg",
+        "sha256": "2e340167c9dbc9aaf450dbc649599bbdc8adfddf105fdff8b3c7bea42a8d505c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_Tireswim.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_VarDensity.jpg",
+        "sha256": "48be11de1e01219ebf9f7468f4b68a20d02c073ba226bc70c66fe5e89a9783e2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_VarDensity.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_WoodBrassM.jpg",
+        "sha256": "3e25af0e0280e8c631218aed38a59bb335447123146d33e7f73d8ce52b583e92",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_WoodBrassM.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_01_riverdamprob_img.jpg",
+        "sha256": "d75b0eaa7601f55503fc937e5c0023d3d7d9faf9caaf249333ce3be6457a0437",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_01_riverdamprob_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_02_Barometers.jpg",
+        "sha256": "417d327fb93e044cfbdc8708c4d374340026d1f6da2df5b9e229b36ed0305112",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_02_Barometers.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_02_GaugeTyp.jpg",
+        "sha256": "26bf2ea2d48eda0e95f8036c44a92a841c08fb22e9cba40f1d84fa2ebcb5d4a3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_02_GaugeTyp.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_02_Manometers.jpg",
+        "sha256": "ff21351b72c5e8dc1d186df870bfab70631f1440ad754ff5e035bda8d7e8c949",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_02_Manometers.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_02_UtubeTwoDe.jpg",
+        "sha256": "cbeb01253ca37fc01e420bb8f5703322b038940fad8c5fb4ea99f63d49c86bec",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_02_UtubeTwoDe.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_03_AutoBrake-CoA.svg",
+        "sha256": "35adecdf7bdf073063591fb28b9b285b7faaf7cfded1edc6bfe688ed27623f37",
+        "local": "edition-art/CNX_UPhysics_Figure_14_03_AutoBrake-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_03_HydraulicJ-CoA.svg",
+        "sha256": "ee407d8ef963d3ec9e9b7c4a6f17183e2513ef2d3289c1eb84347a15f1328d79",
+        "local": "edition-art/CNX_UPhysics_Figure_14_03_HydraulicJ-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_03_HydrylicPr-CoA.svg",
+        "sha256": "d5df485b672aaef164e4b8436ced24d3d13d6df36880059d860b7bafb91ffd87",
+        "local": "edition-art/CNX_UPhysics_Figure_14_03_HydrylicPr-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_03_PressedPrs.jpg",
+        "sha256": "6f02d85876f345ed717df6b9627125edb6a83feb7f8ce5572ac4c8fa4e643757",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_03_PressedPrs.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_04_ApparentWt-CoA.svg",
+        "sha256": "4add653d2d0e04733e7f6114c4bc9223ae1295d66a73542af91cc9f9a76602b1",
+        "local": "edition-art/CNX_UPhysics_Figure_14_04_ApparentWt-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_04_BuoyancyEx.jpg",
+        "sha256": "9e2d41e86835611ba771fe391e37f3dc62f5dc56830e42255e15a704092fc069",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_04_BuoyancyEx.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_04_FloatShips.jpg",
+        "sha256": "e0a5a78a7bbeb9ab527b45224a91c4bbb0f4264397e2f36de6b1e3e54485ec8b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_04_FloatShips.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_04_NetBuoyant-CoA.svg",
+        "sha256": "9dcf4a35faec84f462eea1835b277f627bfcabe172b34f226e914d26c2fa2102",
+        "local": "edition-art/CNX_UPhysics_Figure_14_04_NetBuoyant-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_04_WghtFluids-CoA.svg",
+        "sha256": "b4bb58048e12ebc8f955df699b18b1626952eb8ac07fa17e09ca746bc77639d2",
+        "local": "edition-art/CNX_UPhysics_Figure_14_04_WghtFluids-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_05_MassFlowTb.jpg",
+        "sha256": "f0add0d137caab25d7d5b43811a9052dc8c81429305dac585aaa3d8563001fdf",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_05_MassFlowTb.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_05_TubeNarrow.jpg",
+        "sha256": "dd387c168fbe049d094ed329382b68677d34ee281fff733977dae2010d9569b9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_05_TubeNarrow.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_05_TurLamFlow.jpg",
+        "sha256": "ee1ce4b837eb56586a7e0fd0d8604916e4bdd75cd4d80ba9049ce7d0f96604ec",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_05_TurLamFlow.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_05_WindVecAut.jpg",
+        "sha256": "367863e1c5769c0533881018932cd172a9a1ec6f44f6efc6f409a14353e7b4a8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_05_WindVecAut.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_Bernoullis.jpg",
+        "sha256": "72e1519e80fa946631b585797281f703809d725c3bb860349ed89c653eacc9f7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_Bernoullis.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_Entrainmnt.jpg",
+        "sha256": "2c4ecee54d1250da77b894a1e8320afaf518cee755e1faacaddd92d073fac5cc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_Entrainmnt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_FireHoseTr.jpg",
+        "sha256": "ef08f4e7ca8b64d036b26c2f572592c6f158c18f229d749107cb07c3b4ca0d81",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_FireHoseTr.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_FluidVelci.jpg",
+        "sha256": "98cc03aefa12612d8faa1062d82eaf115467842f600941f264b0b42c30919acc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_FluidVelci.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_RubberBoot_img.jpg",
+        "sha256": "0f9cb2e95b5c99f2aa564c8da8877d1b390ff5ca788beb118e3e26b4e7e317ad",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_RubberBoot_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_TruckCar.jpg",
+        "sha256": "142d982a2250d46406fd3e237aaa6666ebe9dedd2ead4356a6856a12e24d9d9a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_TruckCar.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_Venturitbe_img.jpg",
+        "sha256": "af5f48c0a6fdf7962ea4547ba72ae2203ec37a0762438d176d01e02ba7dae6e3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_Venturitbe_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_keg_img.jpg",
+        "sha256": "f0b5e7b7d104103410efa3794c19905eeb660bb47b50456a4be196a7c2953f76",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_keg_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_pumpstatn_img.jpg",
+        "sha256": "7ced240657d0501a7e0bded4ea030e0cf04e81f883c3846f00cec4e625e1b06c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_pumpstatn_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_06_reductionpipe_img.jpg",
+        "sha256": "6e6b9d6708cf299e62606ee12ee7affab39feabcfff5ddfc5b506c9c25d1297f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_06_reductionpipe_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_FaucetsATu_img.jpg",
+        "sha256": "a9408459d61baefea5ec4031f44f9512ef4ea45fb6ee468f34c956ec3813b15f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_FaucetsATu_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_LaminarTur.jpg",
+        "sha256": "94c27cb2700f00658359074674bd7d7e3cc90a07c90f9367f5ba1a2945874a62",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_LaminarTur.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_LaminrPipe.jpg",
+        "sha256": "78c8af478071b7262143fa7c761f5899c4da6311b1d5c2c8b47ada224435502f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_LaminrPipe.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_PlatesLami-CoA.svg",
+        "sha256": "e381e00bda652ff5eea08efc7cc44a7c695cfd91ce7243e74d37381482150642",
+        "local": "edition-art/CNX_UPhysics_Figure_14_07_PlatesLami-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_SinkDrains_img.jpg",
+        "sha256": "045cf19c91108c8a3239febd804ffa3f700aa8355e399097c50cfe21057f7638",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_SinkDrains_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_SmokesEddy.jpg",
+        "sha256": "141d15d095892c014c602d84a8b2f4e37d546a8a7929ff79584d9130a483f49f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_SmokesEddy.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_ViscousNon.jpg",
+        "sha256": "72dca27dabf07b1e32fb7dc8948c4cec424c2695b484d5c79fe621fae96843ee",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_ViscousNon.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_Figure_14_07_WtrPrHouse.jpg",
+        "sha256": "d14d30292c22392dce4ad248c0030c84deb8c431ec15bced4ef9de57d9e16785",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_Figure_14_07_WtrPrHouse.jpg"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "6eca1233bd2df2b761a29ab2e09a9f7ba4e00576c8a23d2459576ba339d1903e"
+  },
+  "ch15": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_15_00_Philadelph.jpg",
+        "sha256": "007d31a0cd97ecda3c2e161f7884dbd856f9d142fdbeb00fc828611bf0ed2c11",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_00_Philadelph.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_GuitarStrg.jpg",
+        "sha256": "942ad7899f16a0b7ce0e24b7a37287b6b982ce693b522ad9a6615ce893465155",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_GuitarStrg.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_MSExpSetup.jpg",
+        "sha256": "97f536f73ed40be458da20049171bfc009dfce9aa424979686b39ad930f5be2f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_MSExpSetup.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_MassSprDat.jpg",
+        "sha256": "69bf9d4faa9835007ec27ae5f0092d748d58937404737044fe24dbe96778d472",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_MassSprDat.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_MassSprGrf.jpg",
+        "sha256": "afa27377102fff9709dcca7ce5496027acbcda05f0d15cc3083bd011f2e81dd3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_MassSprGrf.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_MassSprOsc.jpg",
+        "sha256": "b1a74da20debbee6dd4296c87d33e56216004c7bae9e25f2e6c7fd68e0d03c79",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_MassSprOsc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_MassSpring-CoA.svg",
+        "sha256": "b11c334cb362c3d2022df36c9d16b0b692d6b12b81a7b11c924a6f66d0303592",
+        "local": "edition-art/CNX_UPhysics_15_01_MassSpring-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_01_OffsetExam.jpg",
+        "sha256": "0776cdb66e4ffd501957747b011f7c7fc4daf7def82f64e8b35cf579351a322f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_01_OffsetExam.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_BowlFixPT.jpg",
+        "sha256": "8b12b0891bca673143b7d421c937052ae7569ee5fcfe3fdbf17b274a4a359661",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_BowlFixPT.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_BowlFixed.jpg",
+        "sha256": "1b02d5eaef57a0332e6687f020d4a481ac0971e89e11eacf0f2d0a1a56d91a1d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_BowlFixed.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_EnerTotSpr.jpg",
+        "sha256": "d2b7e37dbbdef77ada142b1b3eafd46060c934da388f71cfe7fb632c0e1337c6",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_EnerTotSpr.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_EnergyStSp-CoA.svg",
+        "sha256": "cac2766b9adf1f2b4340435406604968325a993ed89ae2f595819ec596e87023",
+        "local": "edition-art/CNX_UPhysics_15_02_EnergyStSp-CoA.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_JollyJump.jpg",
+        "sha256": "f5aad0526536dac3315d6c0bf127835ee1c74cc7b54a7de617a78fd341b19ab2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_JollyJump.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_LennaJones.jpg",
+        "sha256": "7f26e22466d348358e00cecf28b08fd67d6aadc292429792a6cf0b83b1a688b4",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_LennaJones.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_02_SHMEnrgPos.jpg",
+        "sha256": "d841260812b766eb3ee8d09bf5504d30e9e84d36be24b7450cc510fc4e36d8f0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_02_SHMEnrgPos.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_03_CircularMt.jpg",
+        "sha256": "169d060b79b3342c98026a83b521a1ae77f9ed934bfe7e47a3c7c1828d7e1107",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_03_CircularMt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_03_CircularPt.jpg",
+        "sha256": "f57bbed6c8ec4b4d177c81f9878566351fab9eaf58b5d45a0f885d7c28249e2a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_03_CircularPt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_03_RecipSaw.jpg",
+        "sha256": "f0f4b66961a119ff049456233c4b6c5867b9bd222b4f9e38aa77c4bee32b5e36",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_03_RecipSaw.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_03_RotateShad.jpg",
+        "sha256": "dcce18442d7774a9c44d8ab1d1075096c8766e375dd6f3a5e120e92ec35f3d65",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_03_RotateShad.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_04_HungSpring.jpg",
+        "sha256": "e62c89aabffd34debb32f6d1d4223ba90918e09632f99a0febafc4d03f24a897",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_04_HungSpring.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_04_VerSpEquil.jpg",
+        "sha256": "83122f30cdad85432f850863da1f9e46837f233b81ae3ba835ff2f75620c8224",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_04_VerSpEquil.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_05_PhysicalPd.jpg",
+        "sha256": "fc9025de20989c41030f48470f395c6f42350971eea35b68e2fecb7779984c36",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_05_PhysicalPd.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_05_SimplePend.jpg",
+        "sha256": "0c1693a3e0f8bb2d3392b2efbf053efeef60aa398f587fe7201c5a9fdca5ae6c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_05_SimplePend.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_05_SkyPend_img.jpg",
+        "sha256": "8a07d495c2eee1e6afbd32c215ad722203cadcbb6f123355a5b1bedfbae3df71",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_05_SkyPend_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_05_TorsPenRod.jpg",
+        "sha256": "baa07fb39ba9099b873316b95b333e3176f28167917f3217e107eebf0537d88b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_05_TorsPenRod.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_05_TorsionPnd.jpg",
+        "sha256": "9391aa911eb10614cb8b57a5504493918a2617fd47ad8e6db888f0b5adfbcf83",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_05_TorsionPnd.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_DampedOscB.jpg",
+        "sha256": "995818b0ce43bb263bcd1f0e1610231718d5ad488e57d9476d40eeeac479ea6d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_06_DampedOscB.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_DampedOscX.jpg",
+        "sha256": "2a24e9416ff5df927767cbf7e196026e9c0b94979a76f7b8470917bcab8755be",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_06_DampedOscX.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_DampedOsci.jpg",
+        "sha256": "2cbbf536737e54943f12272c3fc56ad637b479e5e0a5241e6d84e3323a24f598",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_06_DampedOsci.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_ForDampOsc.jpg",
+        "sha256": "3bea2c3f21218793f494d4224bd83da324030906a76db9444843533b47cdda8b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_06_ForDampOsc.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_PianoStr.jpg",
+        "sha256": "b0fbcad23389c3d350d50249f2eff51b43c1979a46d8748c87cddc866241c349",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_06_PianoStr.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_06_Swing.jpg",
+        "placeholderSize": [
+          487,
+          323
+        ]
+      },
+      {
+        "path": "media/CNX_UPhysics_15_07_ForcDmpAmp.jpg",
+        "sha256": "9e1856820065fb6886cd9b3e5dab600ed791b1a77637677d9fdd561f2ec0132e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_07_ForcDmpAmp.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_07_PaddleBall.jpg",
+        "sha256": "51c10d3968296dbd1a602054ccd32d32e71c529dfdb8e4becbcc632233e2021a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_07_PaddleBall.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_07_ResQuality.jpg",
+        "sha256": "c2ad7a0470a8f1e5b52c9c693ef74777311166e6f8a285952e8cab3dfe69598e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_07_ResQuality.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_15_07_TacomaNarr.jpg",
+        "sha256": "0b68d24aec3260de607602652f0aac9fbc7dea62be75de09cc2507f999ca8dd3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_15_07_TacomaNarr.jpg"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "adf7e457d8fc7fc7e03a8adeab26922fc7621d060f470c4ac8e34ea0764279c6"
+  },
+  "ch16": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_16_00_Buoy.jpg",
+        "sha256": "34b5188c6c9e29e8c4245779abdea591f7ecaf0e320b5c40d3dcc666dc9f0823",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_00_Buoy.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_GirlWave.jpg",
+        "sha256": "eac56fb2911dfffd67dba588f626447e078e6ad64aaec1f515f9237f8e46c2b1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_GirlWave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_LongWave.jpg",
+        "sha256": "eb1338ff692a6b34f1a07a540ccdabad0153f35f4093f7e7050fcbbd9b1ffb58",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_LongWave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_Prob12_img.jpg",
+        "sha256": "a19f332ffdf2b09f08dac28ff17d766ff5ba6db03a124b2fe407de992a57df6e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_Prob12_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_SeaGull.jpg",
+        "sha256": "8a680c4cec3062f3780e8ebf028e94c0160d90ef59db4fc2870ff13c1c833822",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_SeaGull.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_Wave.jpg",
+        "sha256": "faf3eba3715cd36cc961f99c9e7248f0ce30a714244a93ca1d72e65a24fb8579",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_Wave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_WaveE.jpg",
+        "sha256": "2b39792420c43e0c7ac9f859cd2365cbfe22fb1db67cf2661a5cf79dd187ddfa",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_WaveE.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_01_WaveEb_replaced.jpg",
+        "sha256": "e79ff19f75f5d8150eb25a90980ab2abe0809f698d09b5ebf446024cf51ec3ed",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_01_WaveEb_replaced.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_02_Pulse2.jpg",
+        "sha256": "4aa2bc8ae12143183afb35544c66b5fedcbeff67dc0ae25b93e428e2a827dba1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_02_Pulse2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_02_SineWave.jpg",
+        "sha256": "3c3b064483596e93c47a8aedc966531b291ebb36a9b0140bccdcffdfbfebdf2a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_02_SineWave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_02_String.jpg",
+        "sha256": "9d91a31614e20b918d6ee04f6d6bc444c17e173a35c3d41ac45d8545c2b9849b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_02_String.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_02_VertVel.jpg",
+        "sha256": "f51a063494264da8f5048d862573fc85b998c204c7261b54838229d5e173ca76",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_02_VertVel.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_02_WaveEq.jpg",
+        "sha256": "8341dff99ce1aa5247f6bef7b1858232751405dad56e323d197c39385064425e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_02_WaveEq.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_03_MassElem.jpg",
+        "sha256": "3e2c2eaf43020dae8189ffe62b9795da5d51792100fd314e93c62632dbee4966",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_03_MassElem.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_03_Prob16_3_19_img.jpg",
+        "sha256": "56e5140bbfa454fa3fd483628050761ebbee6d244c3230058c277f2389d04865",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_03_Prob16_3_19_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_03_Prob16_3_2_img.jpg",
+        "sha256": "249eccca88feeb99b91b96ca6681b04213fd96862a49cee93f2c739f33f0a4eb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_03_Prob16_3_2_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_03_PulseStrg2.jpg",
+        "sha256": "1670f50dd41949e143850aaa67bc9de3d057b688da243d71e3dcdfcbe758aa79",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_03_PulseStrg2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_03_concept4_img.jpg",
+        "sha256": "c746234e916c3b7f765d5f18327eed391d05690804e150e3d764656117183496",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_03_concept4_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_04_City.jpg",
+        "sha256": "5dcd20b2bdbe74d29f9458fd0e4e6e6c9fbdae87f1d6af1159b87180f61897ea",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_04_City.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_04_Energy1.jpg",
+        "sha256": "2694cd3606220c76c4c8a7df8f15d7b7e3ba67b8f7ba1e612fa1d8646bc0f0e3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_04_Energy1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_Construct.jpg",
+        "sha256": "4123112aeb31927f637c93146f8f786ddcb235b6f17d2e162d8da7f9b75fb5d7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_Construct.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_Destruct.jpg",
+        "sha256": "975f94427e42ca851d27dcfccb33e1a4821f78640f731b091f5126b571a4010d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_Destruct.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_HardSoft.jpg",
+        "sha256": "b3e01a2c00990e3d891af712176d035f22d417c54da0db2097a48a60728e596c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_HardSoft.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_HardSoft2.jpg",
+        "sha256": "f27ab006e5f575c3d65570f8894f3d884a6b50a72037f7625a29d2885a181a18",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_HardSoft2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_InterSup1.jpg",
+        "sha256": "46a438e3842900830db0cb111e9173a1201fbac34180d7970eacdee61179bd7f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_InterSup1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_PhaseDiff.jpg",
+        "sha256": "14f398abec70b62273563145931198de8074f54e810ec93406fbcb1c2eb02d3f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_PhaseDiff.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_TwoWaves.jpg",
+        "sha256": "bc437f276ef65a9f26f4891e7ce4298eb258f36d26fbae602d413e64724888e1",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_TwoWaves.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_conc4_img.jpg",
+        "sha256": "6fb92b61aca3b81744085ab95c8d0aae7b87498f8a6a910f8a2c361552465a33",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_conc4_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_05_superimpos.jpg",
+        "sha256": "ea1fd8f324fdd95fb97de8ff9c4bf89f3c6c3705c457ca2075207e4ee82dd92f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_05_superimpos.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Chal_2-CoA-FBD.svg",
+        "sha256": "2b74f61a811f60ed0c16958a278faa9da6c55c0265d73bfa8f2185f1a176d922",
+        "local": "edition-art/CNX_UPhysics_16_06_Chal_2-CoA-FBD.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Chall_19_img.jpg",
+        "sha256": "468db00a0af4e316bb4003985f4491b97b004154a409e3b2703353ce78c86fd9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Chall_19_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Ex_1a.jpg",
+        "sha256": "4d3b87e897f00b2abebe32b59fb30a3706bb102b0779fff00d44ae702387c28e",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Ex_1a.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Ex_1b.jpg",
+        "sha256": "7dff41d61c7bccc1bf60dff4085d7de626b77efd587920383800cbba65f0f719",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Ex_1b.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Ex_1bAns_img.jpg",
+        "sha256": "486cfb876bd47bdc53e98fc6e82a9bad095ea7b643c9ceaa17e459171228cdb9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Ex_1bAns_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_LabModes.jpg",
+        "sha256": "395f23a5854ac3e4865ce5ef5698b04189d8289755a2f925f966980d89a8d2b8",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_LabModes.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_LabSetUp.jpg",
+        "sha256": "3ad5b6154145c4580b20a5ccebd7d12e17ff5483f5b74b8c8ed0cb2f12bc2317",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_LabSetUp.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Measure_WL.jpg",
+        "sha256": "f5e3f0a1d2a4d3787d059dd72798206906a3e992fb3267f569e3c0f8e12074b2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Measure_WL.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_MechFree.jpg",
+        "sha256": "a5243d622a86fbbface73e28b16d031b781401139a160c6a6fe35fd2887101fd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_MechFree.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_OthProb02_img.jpg",
+        "sha256": "3b47d32871dd86767b190ee66d09a78c5f201321e9a31541b1fa97f8c00dacec",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_OthProb02_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Prob_17_img.jpg",
+        "sha256": "04862a5aa9f1123a9d6d5a9f44424965e4ba317082a50ebaadacf24119a4d79b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Prob_17_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_StandMilk.jpg",
+        "sha256": "7abe883bcf06c2c9619d60038019df70bd9a85e82141a9266f0868267e95ac80",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_StandMilk.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Standing1.jpg",
+        "sha256": "173a3faec0437b678686de00b50ca6c6c1061a44bc90f01a6069035f32575052",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Standing1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_16_06_Standing2.jpg",
+        "sha256": "e6356a6f4856085f538830123ef12127d829c539e7ae13e083cc0880d17d87a4",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_16_06_Standing2.jpg"
+      },
+      {
+        "path": "media/CoA-Normal-Modes-1.0.15.png",
+        "sha256": "d63c0abc719a3fff14d00738789d8c7b9f0e7dff2f2f06ab112477ca3a1a011c",
+        "local": "edition-art/CoA-Normal-Modes-1.0.15.png"
+      },
+      {
+        "path": "media/CoA-Wave-Interference-2.0.20.png",
+        "sha256": "e91370f6fd347a8d1423d1e443f358a63ac757a9d22e15dbf81d5fdcaf91e87d",
+        "local": "edition-art/CoA-Wave-Interference-2.0.20.png"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/continuation-audit.js",
+        "sha256": "989d9ad9385e2eb64105fd51fce076032a14bcd52805394c9051b5c5f974e904"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "1ff310a9216c8ba2e4fd07c48f0073229d08a74edf6017be2d942fa130152f5e"
+  },
+  "ch17": {
+    "media": [
+      {
+        "path": "media/CNX_UPhysics_17_00_Bat.jpg",
+        "sha256": "0a0b7d6b6b9bce46895d2e9240ebac849d4c4e61dc2dd7e2363c3ee1d6b3c240",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_00_Bat.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_01_Glass.jpg",
+        "sha256": "2be427e20514ca88a097e6436d6cf7b18b9e1a5652891b03749dca85c19ba9df",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_01_Glass.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_01_Speaker.jpg",
+        "sha256": "a928ca8badb83649a49de39105036caaf7b65ce48cc044779d0b549184bad066",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_01_Speaker.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_01_prob_16_img.jpg",
+        "sha256": "d6f9bf574ecc48baaf442c97c1696a2147b5d3cfec5cadbd82c90e67e5d7c61f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_01_prob_16_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Bat.jpg",
+        "sha256": "e3d91fe7208e33ca30ad83f751987396bcebcc022f18a6718dcd4afeaf9753a5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Bat.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Fireworks.jpg",
+        "sha256": "c3091bb006e96082922068cdde0c6a2d18ceb2de4e372a947ab2c7dc061d0e11",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Fireworks.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_MassFlowRt.jpg",
+        "sha256": "ae896a636183aa44503deab476f83cb6c5e96168ec3fa1440ae7742c559f1be0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_MassFlowRt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Problem13_img.jpg",
+        "sha256": "7838ca1b314349b3c3c253256da3d04c9ef6621b61a7e16519718a3aa247afcc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Problem13_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Problem15_img.jpg",
+        "sha256": "4f0a0972a06785e5bd51d5422a2a89c2633e45e827923baf62bfe00685e6175d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Problem15_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Siesmic.jpg",
+        "sha256": "5f34dd5ec51209606ade9e6e88307a729e29eb474a20815cb088770c0bba11fc",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Siesmic.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_SoundDr1.jpg",
+        "sha256": "27dee662606f35f913c9c396c0d7dc3e6811633db58949cd3e6fbec50f9b9836",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_SoundDr1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_SoundDr2.jpg",
+        "sha256": "20bbec00c257a5e20109510e3f0886b57dddc491bc971b84afb18ca9d45ff644",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_SoundDr2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Swave.jpg",
+        "sha256": "76d5b18d8b5af1894bd4b7c5e85be4c706ecd8d3fe174ac376f98cbbb029c915",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Swave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_02_Woofer.jpg",
+        "sha256": "e34ce7cf0299ee067747c525d93e146121ebdf73340d10460ac184cf54b191a3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_02_Woofer.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_03_Delhi.jpg",
+        "sha256": "28b5b630e76f8dd63167bc35f1ed3d14eb3cbfc70fb52a92fc04ace8c82e810a",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_03_Delhi.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_03_Intensity.jpg",
+        "sha256": "cedf085f6d763f3bfd0eda52a19bf8e5fd4e08be1210be6d65eb4ec4c2998fa3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_03_Intensity.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_03_PhonGraph.jpg",
+        "sha256": "6951ba782c30374ca70c436377513840891cacec40f937c6f398f074bd92a985",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_03_PhonGraph.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_03_SoundEar.jpg",
+        "sha256": "96b51cc5f5405de0a5f3bcdd1e7034c36f06dbdaf5273f1bdcc47b8fab6b0a8f",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_03_SoundEar.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Ex160501.jpg",
+        "sha256": "911d4cb3cf88e555e098b24aef383ff3a552fcbb28f6114b898416fb2c3da1bb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Ex160501.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Ex160501An_img.jpg",
+        "sha256": "374c18f9e2f4041bc6509079fbf13e233c42e1da8efceb3db84670e8a2ddbea7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Ex160501An_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Fork.jpg",
+        "sha256": "570c648fa9e369bef1ca51204703edd9faeb00b40c756b8a72b8e6a893563cc9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Fork.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_HPDesign.jpg",
+        "sha256": "7ac3b2447160c1bde800a33dd05346904bb407804e9f23af93736c647373034d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_HPDesign.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_SpeakInt.jpg",
+        "sha256": "1b07d4f0fa7799bc99a5fbd6f3da5a12bb23970a48011d43b89416665584aa2d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_SpeakInt.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_SpeakInt2.jpg",
+        "sha256": "1757363b7ad6a201f9032c7f2d98f0fa6014631caacc9275e1813be940155ff5",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_SpeakInt2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Tube-fundamental.png",
+        "sha256": "a5cc361c3fb2cff15f6dcb398e17a64cbee8fbc14e018831e315e030b50ff641",
+        "local": "edition-art/CNX_UPhysics_17_04_Tube-fundamental.png"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Tube2.jpg",
+        "sha256": "aa61280de9fa0c39123ed852fce2330ec70589ff7beaa1c8c8033e4e76bb2d2c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Tube2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Tube3.jpg",
+        "sha256": "cc361f6f04a1d7641cc33f45b53a1d115f786617c5c1f6b1acd1fc20b3188f7c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Tube3.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_04_Tube4.jpg",
+        "sha256": "099173db0285dcaf24ee8aaeb6465fb6fef06223e925fa148fc36d80ccfe1663",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_04_Tube4.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_12_img.jpg",
+        "sha256": "1f19ccc8bc5f271e920f85d07729f7287b4f3e5b2022118442ff5890296f8610",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_05_12_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_Larynx.jpg",
+        "sha256": "126e80962894a98444d9e062d3bbff0c0c449a6faed2dcded607a8b4e3859131",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_05_Larynx.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_Marimba.jpg",
+        "sha256": "5803ebd6f99d4dedd53d1993f7cc2c3281e32efd7f6984ab8e89616f9a0f01be",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_05_Marimba.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_OpenClosed-CoA-labels.svg",
+        "sha256": "eb5a17befb1f9f9186a6b7392b0539a045adfdf258903c33a2c3a1736833fe48",
+        "local": "edition-art/CNX_UPhysics_17_05_OpenClosed-CoA-labels.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_OpenOpen-CoA-labels.svg",
+        "sha256": "e9bd4bb7bdd08e777c85beb7bbf3411fda70bc774d44de87304e4392dd4946da",
+        "local": "edition-art/CNX_UPhysics_17_05_OpenOpen-CoA-labels.svg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_05_StringIns.jpg",
+        "sha256": "4ba91fb50b1b997c69277d56d21ffa1a777383d7df13bf5c6441aadb3ac425eb",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_05_StringIns.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_06_beats.jpg",
+        "sha256": "1820460b2baedc6836ca53e3af17440a34e5494d603f507712be8fffcc90cc08",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_06_beats.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Doppler1.jpg",
+        "sha256": "fb01af6b6bfe5d5816ff0f29ca120ff52a6478c8dc67ecd6542f61947d110561",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Doppler1.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Doppler2.jpg",
+        "sha256": "86c6792da2186704c2116555fe0990331661f9ad200789db235d98404e3f8cda",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Doppler2.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Doppler4.jpg",
+        "sha256": "ebf46b7d39d14e030960f1ece7eb4d3f7a2a1c186b7229050f90492501c88f54",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Doppler4.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Doppler5.jpg",
+        "sha256": "361beaec152fd0f1b4a71943420de826a845ab12c35b968a7ab50c2e1602a9b3",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Doppler5.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Prob_02_img.jpg",
+        "sha256": "e4b6e38a813f0c3196471bdcee561375e32744e040952a9a2c6d77337b8ab39c",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Prob_02_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_Prob_03.jpg",
+        "sha256": "4deaf28485cebb4257c12bef98436a80d458dc8f1faf4c2da50fc88b0b6a32df",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_Prob_03.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_07_SWave.jpg",
+        "sha256": "6192e8908c5d6b88a8328fde96f215efa451d6f0f7755ba6631e16089742e4ed",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_07_SWave.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_BowDuck.jpg",
+        "sha256": "6bd1acc35bcd2021f62a551cbb2b52a1d158767ef98ce6b75e0be0308f656f5b",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_BowDuck.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_Cerenkov_new.jpg",
+        "sha256": "31ffa079f36128865fa5eb02670c5341abaa5ae84baa28ec6b79f5da14b8b4c2",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_Cerenkov_new.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_ChalProb_2_img.jpg",
+        "sha256": "5dd0b2d76ec51b71c35c74298a0a0a2dcaf57fb7cec563929784598ebdc268c0",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_ChalProb_2_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_ChalProb_3_img.jpg",
+        "sha256": "ecfa219d8059473b9ee208348672a0322926a76e2595e27d378c4fc94b0435a9",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_ChalProb_3_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_DopplerFas.jpg",
+        "sha256": "f541b6ce65ed680812c3c71c9a5471cd445c733b27dbad5d39d324dcfbd57820",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_DopplerFas.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_SBoom.jpg",
+        "sha256": "b992b6a4ebd9dbdc2c99caabe3cbad89eb282784258a7c0e5393336d19dbdb9d",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_SBoom.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_SBoomAir.jpg",
+        "sha256": "8d97a0bdc728737e2e96000805eed63f2534a35098557409e6755b16a887a360",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_SBoomAir.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_prob2_img.jpg",
+        "sha256": "0572ffb5874be402bccde0c49d3c5310ad348a128b9d8020a022a621096addb7",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_prob2_img.jpg"
+      },
+      {
+        "path": "media/CNX_UPhysics_17_08_prob3_img.jpg",
+        "sha256": "d2e683187d77865fde3fa50b1b828c7ff866fff46a9bc3187de89fb67032c8dd",
+        "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_17_08_prob3_img.jpg"
+      }
+    ],
+    "modules": [
+      {
+        "path": "vendor/compact-vector.js",
+        "local": "shared/compact-vector.js",
+        "sha256": "66406437268068dbf3a5bf6448eefb082e60eb86e414d89a5920c0d3b4598815"
+      },
+      {
+        "path": "vendor/continuation-audit.js",
+        "local": "shared/dafaf494849c-continuation-audit.js",
+        "sha256": "dafaf494849c4002ac1161ac4fca18436c02add508760bd58cfe572b2fb55bd2"
+      },
+      {
+        "path": "vendor/inline-square-bracket-seams.js",
+        "local": "shared/inline-square-bracket-seams.js",
+        "sha256": "7603a8232b3191790c586eeb19a7c9b69becbf76acdc2db62faddbd1ebab3f9d"
+      },
+      {
+        "path": "vendor/mixed-ink.js",
+        "local": "shared/mixed-ink.js",
+        "sha256": "8c5ffccfb2dddeffb816144331977f7d7c2db5205c06f1cfc9f77e88fc60916c"
+      },
+      {
+        "path": "vendor/mml-svg.js",
+        "local": "shared/mml-svg.js",
+        "sha256": "f6db1c8582ca54695c5f2c8d9f0f99d33102c2f20b1c80a49ab1ac605e030cdc"
+      },
+      {
+        "path": "vendor/print.css",
+        "local": "shared/print.css",
+        "sha256": "4c0584709a3cac5e6ae847df0626ce8a71d0846cecceb34b372093d3e4a949e2"
+      }
+    ],
+    "html": "84e9b446932183bbf065545e0394e4ef4e2c8ab9fe00f29f28a63a803191aa43"
+  }
+}

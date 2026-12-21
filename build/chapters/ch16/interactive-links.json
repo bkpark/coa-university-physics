@@ -1,0 +1,18 @@
+[
+  {
+    "original": "https://openstax.org/l/21waveinterfer",
+    "url": "https://phet.colorado.edu/en/simulations/wave-interference",
+    "title": "Wave Interference",
+    "image": "CoA-Wave-Interference-2.0.20.png",
+    "release": "2.0.20",
+    "alt": "Two-source water interference field. Frequency is midway and Amplitude is at maximum. The Separation control reads 3.0 cm."
+  },
+  {
+    "original": "https://openstax.org/l/21normalmodes",
+    "url": "https://phet.colorado.edu/en/simulations/normal-modes",
+    "title": "Normal Modes",
+    "image": "CoA-Normal-Modes-1.0.15.png",
+    "release": "1.0.15",
+    "alt": "Three blue masses on orange springs between two fixed ends, with the outer masses displaced in opposite directions. Controls show three masses, the three mode shapes, their amplitude sliders and frequencies, and horizontal and vertical motion."
+  }
+]

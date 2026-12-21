@@ -9,3 +9,5 @@ The v1.0 release assets are `University-Physics-Volume-1-College-of-Alameda-Edit
 [Release notes](releases/v1.0.md) · [Change history](CHANGELOG.md)
 
 The [three v1.0 figure overrides](source/figures/README.md) include the replacement images, captions, accessible descriptions and instructions for applying them to the specified edition input.
+
+[Rebuild this edition from source and compare it to the approved PDF](build/README.md).

@@ -1,0 +1,59 @@
+@page { size: Letter; margin: 37pt 44pt 39pt; }
+@media print {
+  body { font-size: 10.5pt; line-height: 1.28; }
+  main { max-width: none; }
+  #chapter-14 { columns: 2; column-gap: 21pt; column-fill: balance; }
+  #chapter-14, #chapter-14 .chapter-review { break-before: auto; }
+  #chapter-14 h1, #chapter-14 > .unit, #chapter-14 .wide { column-span: all; }
+  #chapter-14 h1 { margin: 0 0 4pt; }
+  #chapter-14 > .unit { margin: 0 0 9pt; }
+  #chapter-14 h2 { font-size: 16pt; margin: 13pt 0 5pt; }
+  #chapter-14 h3 { margin: 9pt 0 4pt; }
+  #chapter-14 h4 { margin: 8pt 0 3pt; }
+  #chapter-14 p, #chapter-14 .para { margin: 4pt 0; orphans: 2; widows: 2; }
+  #chapter-14 .module { margin: 0; }
+  #chapter-14 figure { margin: 7pt 0; break-inside: avoid; }
+  #chapter-14 img { vertical-align: middle; max-width: 100%; max-height: none; height: auto; }
+  #chapter-14 .picture { text-align: center; display:block; margin: 6pt 0; break-inside: avoid; }
+  #chapter-14 figcaption { margin: 4pt 0 0; font-size: 9pt; line-height: 1.25; }
+  #chapter-14 .equation { margin: 5pt 0; }
+  #chapter-14 .note, #chapter-14 .objectives, #chapter-14 .example { margin: 7pt 0; padding-left: 7pt; padding-right: 4pt; }
+  #chapter-14 .equation-callout { padding: 0; }
+  #chapter-14 .exercise { display:block; margin: 5pt 0; }
+  #chapter-14 .exercise-number { float: left; width: 23pt; }
+  #chapter-14 .exercise-body { margin-left: 24pt; }
+  #chapter-14 table { margin: 6pt 0; }
+  #chapter-14 .interactive-link { overflow-wrap: anywhere; }
+}@media print {
+  #chapter-14 { columns: auto; }
+  #chapter-14 .column-band { columns: 2; column-gap: 21pt; column-fill: balance; }
+  #chapter-14 .full-band .wide { column-span: none; }
+}
+@media print {
+  #chapter-14 .illustrated-problem {
+    display: grid; grid-template-columns: minmax(0, 1fr) var(--art-width);
+    column-gap: 12pt; align-items: start; break-inside: avoid;
+  }
+  #chapter-14 .full-band:has(.illustrated-problem) { break-inside: avoid; }
+  #chapter-14 .illustrated-problem .picture { margin: 0; }
+  #chapter-14 figure { margin-block: 5pt; }
+}
+@media print {
+  #chapter-14 .side-caption {
+    display: grid; grid-template-columns: var(--art-width) minmax(0,1fr);
+    align-items: center; column-gap: 12pt; break-inside: avoid;
+  }
+  #chapter-14 .side-caption figcaption { margin: 0; }
+}
+@media print {
+  #chapter-14 .in-text-number {
+    float: none; display: inline-block; width: 24pt; margin-left: -24pt;
+  }
+}
+@media print {
+  #chapter-14 { width: 524pt; }
+  #chapter-14 .layout-page { display: flow-root; break-after: page; }
+  #chapter-14 .layout-page:last-child { break-after: auto; }
+  #chapter-14 .column-band, #chapter-14 .full-band { display: flow-root; }
+  #chapter-14 .column-band :is(.exercise,.table-wrap,.objectives) { break-inside: avoid; }
+}

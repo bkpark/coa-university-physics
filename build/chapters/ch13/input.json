@@ -1,0 +1,1019 @@
+{
+  "n": 13,
+  "title": "13 Gravitation",
+  "range": [
+    784,
+    850
+  ],
+  "images": [
+    {
+      "anchor": "m58344--fs-id1168328153677",
+      "label": "Figure 13.1",
+      "sig": "c89d26f6c9bde7cea5562bf5be23be9f4f2dcf2157d6fee943f0259004652a24",
+      "width": 481.0,
+      "height": 222.17,
+      "page": 784,
+      "src": "input/media/CNX_UPhysics_13_00_Galaxies.jpg"
+    },
+    {
+      "anchor": "m58345--fs-id1168328224851",
+      "label": "Figure 13.2",
+      "sig": "f10a8bbc9f01819cbcde07bda50b92413230f07585338793c1868578c0ea02d1",
+      "width": 315.29,
+      "height": 251.5,
+      "page": 786,
+      "src": "input/media/CNX_UPhysics_13_01_NewtonLofG-CoA.svg"
+    },
+    {
+      "anchor": "m58345--fs-id1168328017058",
+      "label": "Figure 13.3",
+      "sig": "7f15fed0652766cfa65a0b9a346d9560950b8c3c729bde977d343290f48bf7ae",
+      "width": 415.01,
+      "height": 362.95,
+      "page": 787,
+      "src": "input/media/CNX_UPhysics_13_01_Cavendish.jpg"
+    },
+    {
+      "anchor": "m58345--fs-id1168328290427",
+      "label": "Figure 13.4",
+      "sig": "636c7a4db5e55f54a445731dda07fbc560e1bd64cad083933d0737a6a0356248",
+      "width": 357.82,
+      "height": 358.55,
+      "page": 789,
+      "src": "input/media/CNX_UPhysics_13_01_Spacewalk.jpg"
+    },
+    {
+      "anchor": "m58345--fs-id1168325680270",
+      "label": "Figure 13.5",
+      "sig": "1f5f9a1dcd94fbcbc6717d0741e2ae6aa9114979e3996402936227229be49972",
+      "width": 461.93,
+      "height": 310.16,
+      "page": 790,
+      "src": "input/media/CNX_UPhysics_13_01_Androm.jpg"
+    },
+    {
+      "anchor": "m58345--fs-id1168328298849",
+      "label": "Figure 13.6",
+      "sig": "f2b8bf689becda9ef96fcff03a143317e1ee4901daee745e2ba252525853e28c",
+      "width": 461.93,
+      "height": 307.22,
+      "page": 791,
+      "src": "input/media/CNX_UPhysics_13_01_Collide.jpg"
+    },
+    {
+      "anchor": "m58346--fs-id1168328266461",
+      "label": "Figure 13.7",
+      "sig": "5e307abde2b40c0950deae3baa99b491595a9bde582a4608037902de00962f5d",
+      "width": 398.14,
+      "height": 278.63,
+      "page": 792,
+      "src": "input/media/CNX_UPhysics_13_02_RE.jpg"
+    },
+    {
+      "anchor": "m58346--fs-id1168328293439",
+      "label": "Figure 13.8",
+      "sig": "dd91dfcb8209d59331e2e9a233ffe3670c7b03b7a8fb836929a847f3a31a2c3a",
+      "width": 269.83,
+      "height": 277.89,
+      "page": 794,
+      "src": "input/media/CNX_UPhysics_13_02_gfield.jpg"
+    },
+    {
+      "anchor": "m58346--fs-id1168327918734",
+      "label": "Figure 13.9",
+      "sig": "10a073f16121ab58df2e942cc3f15bc2c6bad1e661d5203d1f2697d5c05ce702",
+      "width": 371.01,
+      "height": 408.41,
+      "page": 795,
+      "src": "input/media/CNX_UPhysics_13_02_ApparentW-CoA.svg"
+    },
+    {
+      "anchor": "m58346--fs-id1168327940993",
+      "label": "Figure 13.10",
+      "sig": "c7a5b7b4bc1a00bb271a48ed62f423d883a392a39a27326fcd83b42ae57ab611",
+      "width": 362.22,
+      "height": 408.41,
+      "page": 798,
+      "src": "input/media/CNX_UPhysics_13_02_Valueofg.jpg"
+    },
+    {
+      "anchor": "m58347--fs-id1168329298887",
+      "label": "Figure 13.11",
+      "sig": "a4721030de3752c7da9f99a82db32e14c6c426edcf7091b2aea399341fac57fd",
+      "width": 313.82,
+      "height": 305.76,
+      "page": 800,
+      "src": "input/media/CNX_UPhysics_13_03_IntegPath.jpg"
+    },
+    {
+      "anchor": "m58348--fs-id1168327927953",
+      "label": "Figure 13.12",
+      "sig": "072c2df364a8c8c88dba01c8701621513477c7c7c5c3996f70e0abd0a858f35d",
+      "width": 384.21,
+      "height": 384.21,
+      "page": 805,
+      "src": "input/media/CNX_UPhysics_13_04_orbit-CoA.svg"
+    },
+    {
+      "anchor": "m58348--fs-id1168325860685",
+      "label": "Figure 13.13",
+      "sig": "80e54c1d427127bb2c47372e42f7af1b4ef4aa2fd2dc2981680cdce57ddba80b",
+      "width": 325.55,
+      "height": 350.48,
+      "page": 806,
+      "src": "input/media/CNX_UPhysics_13_04_orbit2-CoA.svg"
+    },
+    {
+      "anchor": "m58348--fs-id1168327953487",
+      "label": "Figure 13.14",
+      "sig": "5bab9b3325d028f929127b33346522dfa5298a9091e79f206e459d4126688f08",
+      "width": 461.93,
+      "height": 175.24,
+      "page": 809,
+      "src": "input/media/CNX_UPhysics_13_04_twogalaxy.jpg"
+    },
+    {
+      "anchor": "m58348--fs-id1168328236090",
+      "label": "Figure 13.15",
+      "sig": "4e7d155fae3c570970592fce3a5242a00b0b3b952cb5a69869d936bca1177dfc",
+      "width": 461.93,
+      "height": 308.69,
+      "page": 811,
+      "src": "input/media/CNX_UPhysics_13_04_SoyusISS.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168327148139",
+      "label": "Figure 13.16",
+      "sig": "c046d1608992e46116cc357083167a308010970e3da10c31d5f7dea4f41d9c97",
+      "width": 481.0,
+      "height": 212.64,
+      "page": 813,
+      "src": "input/media/CNX_UPhysics_13_05_Ellipse.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168326938983",
+      "label": "Figure 13.17",
+      "sig": "331195f1abfd2dd5cf1bc6727aadc6c318eb99e7d6b330e7e3815b9633d1d3ae",
+      "width": 327.75,
+      "height": 271.29,
+      "page": 814,
+      "src": "input/media/CNX_UPhysics_13_05_conic1.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168329254205",
+      "label": "Figure 13.18",
+      "sig": "cab55c0dfdf7e3c173fcde34a29d6e8f6f5e0a58260577e34efee344f3564a61",
+      "width": 202.37,
+      "height": 248.56,
+      "page": 814,
+      "src": "input/media/CNX_UPhysics_13_05_conic2.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168329105499",
+      "label": "Figure 13.19",
+      "sig": "40d752992f79ef0f44929cd04c8367919987e0cf0bc10f46f97a2221978130e5",
+      "width": 355.62,
+      "height": 324.82,
+      "page": 816,
+      "src": "input/media/CNX_UPhysics_13_05_transfer.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168329048142",
+      "label": "Figure 13.20",
+      "sig": "cc1d342c69bcb8743b616cc72780ea9c6af8ba37a8202626e0ccd3a4908f6f9a",
+      "width": 384.95,
+      "height": 250.76,
+      "page": 817,
+      "src": "input/media/CNX_UPhysics_13_05_Keplers2nd-CoA.svg"
+    },
+    {
+      "anchor": "m58350--fs-id1168326918024",
+      "label": "Figure 13.21",
+      "sig": "969a1c613194afae90a3aa0807e6b4b06723b64eb1b62a5bf644b589b873e06b",
+      "width": 480.97,
+      "height": 162.78,
+      "page": 818,
+      "src": "input/media/CNX_UPhysics_13_05_area-CoA.svg"
+    },
+    {
+      "anchor": "m58351--fs-id1168328153677",
+      "label": "Figure 13.22",
+      "sig": "fc775da218ac6910106df478fd596a3765b35137e349f11d037ac52dfb608afc",
+      "width": 481.0,
+      "height": 203.84,
+      "page": 821,
+      "src": "input/media/CNX_UPhysics_13_06_MoonTides.jpg"
+    },
+    {
+      "anchor": "m58351--fs-id1168327948337",
+      "label": "Figure 13.23",
+      "sig": "58307aeebdd05f38f8d3f1003ffb7a49c43c49d5b6bf23250c490b79ba79f595",
+      "width": 431.87,
+      "height": 279.36,
+      "page": 821,
+      "src": "input/media/CNX_UPhysics_13_06_TidalForce.jpg"
+    },
+    {
+      "anchor": "m58351--fs-id1168327878251",
+      "label": "Figure 13.24",
+      "sig": "2b664ba6ecfccffc0fc296c5e1cc2a6db9b230312634da5dd47792398fe8fd0d",
+      "width": 356.35,
+      "height": 408.41,
+      "page": 823,
+      "src": "input/media/CNX_UPhysics_13_06_MoreTides.jpg"
+    },
+    {
+      "anchor": "m58351--fs-id1168325661444",
+      "label": "Figure 13.25",
+      "sig": "a1de27e7dd49543d88af37416ac8f09b1adeeffa89a27e83b6436c8e4cfa4b00",
+      "width": 481.0,
+      "height": 180.37,
+      "page": 824,
+      "src": "input/media/CNX_UPhysics_13_06_Fundy.jpg"
+    },
+    {
+      "anchor": "m58351--fs-id1168325670780",
+      "label": "Figure 13.26",
+      "sig": "dc848497f5164326c26b0118ecfa1fefbcf2687f2e5cef8556cfe7719b49a3ce",
+      "width": 481.0,
+      "height": 228.77,
+      "page": 826,
+      "src": "input/media/CNX_UPhysics_13_06_Io.jpg"
+    },
+    {
+      "anchor": "m58351--fs-id1168328017092",
+      "label": "Figure 13.27",
+      "sig": "027769b7d0ccddb9eaa189153020ab84cd6121a413384b83cff402f1e8542b72",
+      "width": 476.6,
+      "height": 357.08,
+      "page": 827,
+      "src": "input/media/CNX_UPhysics_13_06_accretion.jpg"
+    },
+    {
+      "anchor": "m58352--fs-id1168325681309",
+      "label": "Figure 13.28",
+      "sig": "4157ced337cef99c5e4e1200505c730c618a737ccbaff71e411b01ee16f3396b",
+      "width": 426.74,
+      "height": 408.41,
+      "page": 829,
+      "src": "input/media/CNX_UPhysics_13_07_accframe.jpg"
+    },
+    {
+      "anchor": "m58352--fs-id1168327903433",
+      "label": "Figure 13.29",
+      "sig": "5bd907baa4e8991ead6b3cfc581215c9f4a56eb08688b25e272f86ae69a073c7",
+      "width": 481.0,
+      "height": 390.81,
+      "page": 830,
+      "src": "input/media/CNX_UPhysics_13_07_spacecurve.jpg"
+    },
+    {
+      "anchor": "m58352--fs-id1168328298882",
+      "label": "Figure 13.30",
+      "sig": "2efc4222f7c849931b328c6e1caac54b30c6b93380b1644c27f70fa495572114",
+      "width": 481.0,
+      "height": 241.23,
+      "page": 833,
+      "src": "input/media/CNX_UPhysics_13_07_spacetime.jpg"
+    },
+    {
+      "anchor": "m58352--fs-id1168325743081",
+      "label": "Figure 13.31",
+      "sig": "d5b6a3bd0db63ff1c8a5514dfec065404270b45528c313ef1c1f30250c9a11c4",
+      "width": 326.29,
+      "height": 326.29,
+      "page": 834,
+      "src": "input/media/CNX_UPhysics_13_07_KeckUCLA.jpg"
+    },
+    {
+      "anchor": "m58352--fs-id1168328366945",
+      "label": "Figure 13.32",
+      "sig": "1d447831a0b7654791754d858ed47bfcffccc547d71c6b5497de721c7b39380c",
+      "width": 412.07,
+      "height": 372.48,
+      "page": 836,
+      "src": "input/media/CNX_UPhysics_13_07_darkmat.jpg"
+    },
+    {
+      "anchor": "m58350--fs-id1168326759021",
+      "label": "Unnumbered — Exercise 9",
+      "sig": "bf29da20a0bb3c831853c78dd2adfe339baa45ed4d14a70382b92dc08581aec0",
+      "width": 327.02,
+      "height": 270.56,
+      "page": 842,
+      "src": "input/media/CNX_UPhysics_13_05_P65_img.jpg"
+    },
+    {
+      "anchor": "m58345--fs-id1168325735638",
+      "label": "Figure 13.33",
+      "sig": "9f90cf638fcc023cfc801e2a8e982f628be51b02392c146b99844239589c7744",
+      "width": 329.95,
+      "height": 263.96,
+      "page": 843,
+      "src": "input/media/CNX_UPhysics_13_01_ISS_img.jpg"
+    }
+  ],
+  "math": 360,
+  "exercises": [
+    [
+      "m58345--fs-id1168327958408",
+      "13.1"
+    ],
+    [
+      "m58346--fs-id1168327890993",
+      "13.2"
+    ],
+    [
+      "m58347--fs-id1168329325388",
+      "13.3"
+    ],
+    [
+      "m58347--fs-id1168326761839",
+      "13.4"
+    ],
+    [
+      "m58347--fs-id1168329071427",
+      "13.5"
+    ],
+    [
+      "m58348--fs-id1168328285836",
+      "13.6"
+    ],
+    [
+      "m58348--fs-id1168328201148",
+      "13.7"
+    ],
+    [
+      "m58348--fs-id1168328170205",
+      "13.8"
+    ],
+    [
+      "m58350--fs-id1168329171728",
+      "13.9"
+    ],
+    [
+      "m58351--fs-id1168328047806",
+      "13.10"
+    ],
+    [
+      "m58352--fs-id1168325667458",
+      "13.11"
+    ],
+    [
+      "m58345--fs-id1168328367169",
+      "1"
+    ],
+    [
+      "m58345--fs-id1168325860246",
+      "2"
+    ],
+    [
+      "m58346--fs-id1168328367573",
+      "3"
+    ],
+    [
+      "m58347--fs-id1168329106340",
+      "4"
+    ],
+    [
+      "m58347--fs-id1168329150908",
+      "5"
+    ],
+    [
+      "m58348--fs-id1168325688883",
+      "6"
+    ],
+    [
+      "m58348--fs-id1168328227313",
+      "7"
+    ],
+    [
+      "m58350--fs-id1168329160078",
+      "8"
+    ],
+    [
+      "m58350--fs-id1168329332078",
+      "9"
+    ],
+    [
+      "m58351--fs-id1168328303767",
+      "10"
+    ],
+    [
+      "m58352--fs-id1168328199356",
+      "11"
+    ],
+    [
+      "m58352--fs-id1168327963958",
+      "12"
+    ],
+    [
+      "m58345--fs-id1168328366602",
+      "13"
+    ],
+    [
+      "m58345--fs-id1168328379314",
+      "14"
+    ],
+    [
+      "m58345--fs-id1168328199977",
+      "15"
+    ],
+    [
+      "m58345--fs-id1168328170296",
+      "16"
+    ],
+    [
+      "m58345--fs-id1168327953090",
+      "17"
+    ],
+    [
+      "m58345--fs-id1168327933478",
+      "18"
+    ],
+    [
+      "m58345--fs-id1168328367241",
+      "19"
+    ],
+    [
+      "m58346--fs-id1168328323599",
+      "20"
+    ],
+    [
+      "m58346--fs-id1168328167976",
+      "21"
+    ],
+    [
+      "m58346--fs-id1168325781176",
+      "22"
+    ],
+    [
+      "m58346--fs-id1168325680813",
+      "23"
+    ],
+    [
+      "m58346--fs-id1168328270951",
+      "24"
+    ],
+    [
+      "m58346--fs-id1168327873685",
+      "25"
+    ],
+    [
+      "m58346--fs-id1168327916830",
+      "26"
+    ],
+    [
+      "m58346--fs-id1168325908945",
+      "27"
+    ],
+    [
+      "m58346--fs-id1168327933600",
+      "28"
+    ],
+    [
+      "m58347--fs-id1168329160258",
+      "29"
+    ],
+    [
+      "m58347--fs-id1168327147978",
+      "30"
+    ],
+    [
+      "m58347--fs-id1168326791261",
+      "31"
+    ],
+    [
+      "m58347--fs-id1168326822777",
+      "32"
+    ],
+    [
+      "m58347--fs-id1168326974350",
+      "33"
+    ],
+    [
+      "m58347--fs-id1168329089736",
+      "34"
+    ],
+    [
+      "m58347--fs-id1168326998023",
+      "35"
+    ],
+    [
+      "m58348--fs-id1168328288842",
+      "36"
+    ],
+    [
+      "m58348--fs-id1168325626560",
+      "37"
+    ],
+    [
+      "m58348--fs-id1168328311854",
+      "38"
+    ],
+    [
+      "m58348--fs-id1168325665712",
+      "39"
+    ],
+    [
+      "m58348--fs-id1168325859860",
+      "40"
+    ],
+    [
+      "m58348--fs-id1168328064118",
+      "41"
+    ],
+    [
+      "m58348--fs-id1168325668966",
+      "42"
+    ],
+    [
+      "m58348--fs-id1168328253442",
+      "43"
+    ],
+    [
+      "m58348--fs-id1168325667706",
+      "44"
+    ],
+    [
+      "m58348--fs-id1168325679618",
+      "45"
+    ],
+    [
+      "m58348--fs-id1168327963982",
+      "46"
+    ],
+    [
+      "m58350--fs-id1168329105797",
+      "47"
+    ],
+    [
+      "m58350--fs-id1168329194156",
+      "48"
+    ],
+    [
+      "m58350--fs-id1168326926286",
+      "49"
+    ],
+    [
+      "m58350--fs-id1168329196621",
+      "50"
+    ],
+    [
+      "m58350--fs-id1168329319495",
+      "51"
+    ],
+    [
+      "m58350--fs-id1168326939686",
+      "52"
+    ],
+    [
+      "m58350--fs-id1168329151836",
+      "53"
+    ],
+    [
+      "m58351--fs-id1168328301766",
+      "54"
+    ],
+    [
+      "m58351--fs-id1168328366493",
+      "55"
+    ],
+    [
+      "m58351--fs-id1168328317214",
+      "56"
+    ],
+    [
+      "m58352--fs-id1168328059444",
+      "57"
+    ],
+    [
+      "m58352--fs-id1168325680830",
+      "58"
+    ],
+    [
+      "m58352--fs-id1168325680813",
+      "59"
+    ],
+    [
+      "m58352--fs-id1168327875643",
+      "60"
+    ],
+    [
+      "m58352--fs-id1168328025325",
+      "61"
+    ],
+    [
+      "m58352--fs-id1168327864481",
+      "62"
+    ],
+    [
+      "m58352--fs-id1168328280367",
+      "63"
+    ],
+    [
+      "m58352--fs-id1168328195603",
+      "64"
+    ],
+    [
+      "m58352--fs-id1168328297525",
+      "65"
+    ],
+    [
+      "m58352--fs-id1168327965813",
+      "66"
+    ],
+    [
+      "m58352--fs-id1168328297557",
+      "67"
+    ],
+    [
+      "m58352--fs-id1168328281719",
+      "68"
+    ],
+    [
+      "m58352--fs-id1168328277302",
+      "69"
+    ],
+    [
+      "m58352--fs-id1168326002659",
+      "70"
+    ],
+    [
+      "m58352--fs-id1168325860673",
+      "71"
+    ],
+    [
+      "m58352--fs-id1168325702205",
+      "72"
+    ],
+    [
+      "m58352--fs-id1168325985894",
+      "73"
+    ],
+    [
+      "m58352--fs-id1168327962924",
+      "74"
+    ],
+    [
+      "m58352--fs-id1168328301379",
+      "75"
+    ],
+    [
+      "m58352--fs-id1168325756452",
+      "76"
+    ],
+    [
+      "m58352--fs-id1168328286374",
+      "77"
+    ],
+    [
+      "m58352--fs-id1168325780805",
+      "78"
+    ],
+    [
+      "m58352--fs-id1168328241487",
+      "79"
+    ],
+    [
+      "m58352--fs-id1168325737371",
+      "80"
+    ],
+    [
+      "m58352--fs-id1168326030683",
+      "81"
+    ],
+    [
+      "m58352--fs-id1168325911031",
+      "82"
+    ],
+    [
+      "m58352--fs-id1168328319422",
+      "83"
+    ],
+    [
+      "m58352--fs-id1168328253626",
+      "84"
+    ],
+    [
+      "m58352--fs-id1168325718577",
+      "85"
+    ],
+    [
+      "m58352--fs-id1168325789361",
+      "86"
+    ],
+    [
+      "m58352--fs-id1168328321280",
+      "87"
+    ],
+    [
+      "m58352--fs-id1168328301267",
+      "88"
+    ]
+  ],
+  "figures": 33,
+  "sha256": "de9713ffb10ec55afd7912831dd90ef2bbe9f7882209f715ef53b9166da04403",
+  "incoming": [
+    "chapter-13",
+    "m58344",
+    "m58345",
+    "m58345--fs-id1168327894017",
+    "m58345--CNX_UPhysics_13_01_NewtonLofG",
+    "m58345--CNX_UPhysics_13_01_Cavendish",
+    "m58345--fs-id1168327873949",
+    "m58345--fs-id1168327958408",
+    "m58345--CNX_UPhysics_13_01_Spacewalk",
+    "m58345--CNX_UPhysics_13_01_Androm",
+    "m58346",
+    "m58345--CNX_UPhysics_13_01_Collide",
+    "m58346--CNX_UPhysics_13_02_RE",
+    "m58346--fs-id1168327935317",
+    "m58346--fs-id1168327872551",
+    "m58346--CNX_UPhysics_13_02_gfield",
+    "m58346--fs-id1168327890993",
+    "m58346--fs-id1168327868441",
+    "m58346--CNX_UPhysics_13_02_ApparentW",
+    "m58346--fs-id1168327944404",
+    "m58347",
+    "m58346--CNX_UPhysics_13_02_Valueofg",
+    "m58347--fs-id1168329108070",
+    "m58347--CNX_UPhysics_13_03_IntegPath",
+    "m58347--fs-id1168329289220",
+    "m58347--fs-id1168326928404",
+    "m58347--fs-id1168329325388",
+    "m58347--fs-id1168329466979",
+    "m58347--fs-id1168326928051",
+    "m58347--fs-id1168329185970",
+    "m58347--fs-id1168326761839",
+    "m58347--fs-id1168329071427",
+    "m58348",
+    "m58348--CNX_UPhysics_13_04_orbit",
+    "m58348--fs-id1168328256234",
+    "m58348--fs-id1168327874347",
+    "m58348--CNX_UPhysics_13_04_orbit2",
+    "m58348--fs-id1168327943488",
+    "m58348--fs-id1168328285836",
+    "m58348--fs-id1168328201148",
+    "m58348--CNX_UPhysics_13_04_twogalaxy",
+    "m58348--fs-id1168328170205",
+    "m58348--fs-id1168327925427",
+    "m58348--CNX_UPhysics_13_04_SoyusISS",
+    "m58350",
+    "m58350--fs-id1168329150881",
+    "m58350--CNX_UPhysics_13_05_Ellipse",
+    "m58350--CNX_UPhysics_13_05_conic2",
+    "m58350--CNX_UPhysics_13_05_conic1",
+    "m58350--CNX_UPhysics_13_05_transfer",
+    "m58350--CNX_UPhysics_13_05_Keplers2nd",
+    "m58350--CNX_UPhysics_13_05_area",
+    "m58350--fs-id1168329126738",
+    "m58351",
+    "m58350--fs-id1168329171728",
+    "m58351--CNX_UPhysics_13_06_MoonTides",
+    "m58351--CNX_UPhysics_13_06_TidalForce",
+    "m58351--CNX_UPhysics_13_06_Fundy",
+    "m58351--fs-id1168325704005",
+    "m58351--fs-id1168328047806",
+    "m58351--CNX_UPhysics_13_06_Io",
+    "m58352",
+    "m58351--CNX_UPhysics_13_06_accretion",
+    "m58352--CNX_UPhysics_13_07_accframe",
+    "m58352--CNX_UPhysics_13_07_spacecurve",
+    "m58352--fs-id1168327872094",
+    "m58352--fs-id1168325667458",
+    "m58352--fs-id1168327991566",
+    "m58352--CNX_UPhysics_13_07_spacetime",
+    "m58352--CNX_UPhysics_13_07_KeckUCLA",
+    "m58352--CNX_UPhysics_13_07_darkmat",
+    "m58345--fs-id1168328367169",
+    "m58348--fs-id1168328227313",
+    "m58347--fs-id1168329150908",
+    "m58346--fs-id1168328367573",
+    "m58350--fs-id1168329332078",
+    "m58352--fs-id1168328199356",
+    "m58345--fs-id1168328199977",
+    "m58345--fs-id1168327953090",
+    "m58345--fs-id1168328366602",
+    "m58346--fs-id1168325908945",
+    "m58347--fs-id1168329160258",
+    "m58345--fs-id1168328367241",
+    "m58346--fs-id1168325680813",
+    "m58346--fs-id1168327873685",
+    "m58346--fs-id1168328167976",
+    "m58348--fs-id1168325626560",
+    "m58347--fs-id1168326791261",
+    "m58348--fs-id1168325665712",
+    "m58347--fs-id1168326974350",
+    "m58348--fs-id1168328064118",
+    "m58347--fs-id1168326998023",
+    "m58350--fs-id1168329105797",
+    "m58350--fs-id1168326926286",
+    "m58350--fs-id1168329319495",
+    "m58348--fs-id1168325679618",
+    "m58350--fs-id1168329151836",
+    "m58348--fs-id1168328253442",
+    "m58352--fs-id1168328025325",
+    "m58352--fs-id1168328059444",
+    "m58351--fs-id1168328366493",
+    "m58352--fs-id1168325680813",
+    "m58352--fs-id1168325985894",
+    "m58352--fs-id1168328297557",
+    "m58352--fs-id1168328280367",
+    "m58352--fs-id1168325860673",
+    "m58352--fs-id1168328297525",
+    "m58352--fs-id1168328277302",
+    "m58352--fs-id1168328319422",
+    "m58352--fs-id1168328241487",
+    "m58352--fs-id1168328301379",
+    "m58352--fs-id1168326030683",
+    "m58352--fs-id1168328286374",
+    "m58352--fs-id1168325718577",
+    "m58352--fs-id1168328321280"
+  ],
+  "links": [
+    "#m58350",
+    "#m58352",
+    "#m58345--CNX_UPhysics_13_01_NewtonLofG",
+    "#m58345--fs-id1168327894017",
+    "#m58345--CNX_UPhysics_13_01_Cavendish",
+    "#m58281",
+    "#m58345--CNX_UPhysics_13_01_Spacewalk",
+    "#m58345--CNX_UPhysics_13_01_Androm",
+    "#m58617",
+    "#m58345--CNX_UPhysics_13_01_Collide",
+    "#m58346--CNX_UPhysics_13_02_RE",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58348",
+    "#m58346--fs-id1168327935317",
+    "#m58345--fs-id1168327894017",
+    "#m58346--CNX_UPhysics_13_02_gfield",
+    "#m58302",
+    "#m58346--CNX_UPhysics_13_02_ApparentW",
+    "#m58288",
+    "#m58346--fs-id1168327868441",
+    "#m58346--fs-id1168327868441",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58345--fs-id1168327894017",
+    "#m58346--fs-id1168327872551",
+    "#m58345--fs-id1168327894017",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327935317",
+    "#m58346--CNX_UPhysics_13_02_Valueofg",
+    "#m58311",
+    "#m58307",
+    "#m58311",
+    "#m58311",
+    "#m58347--CNX_UPhysics_13_03_IntegPath",
+    "#m58311",
+    "#m58346--fs-id1168327935317",
+    "#m58346--fs-id1168327872551",
+    "#m58311",
+    "#m58347--fs-id1168326928404",
+    "#m58347--fs-id1168326928051",
+    "#m58347--fs-id1168326928051",
+    "https://openstax.org/l/21escapevelocit",
+    "#m58347--fs-id1168326928404",
+    "#m58347--fs-id1168326928404",
+    "#m58347--fs-id1168326928051",
+    "#m58347--fs-id1168326928404",
+    "#m58351",
+    "#m58347--fs-id1168326928404",
+    "#m58348--CNX_UPhysics_13_04_orbit",
+    "#m58346--fs-id1168327935317",
+    "#m58347--fs-id1168326928051",
+    "#m58348--fs-id1168328256234",
+    "#m58347--fs-id1168329466979",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327874347",
+    "#m58348--CNX_UPhysics_13_04_orbit2",
+    "#m58288",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327874347",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327874347",
+    "#m58348--fs-id1168327874347",
+    "#m58617",
+    "#m58346--fs-id1168327944404",
+    "#m58348--fs-id1168327874347",
+    "#m58345--fs-id1168327873949",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327874347",
+    "#m58345--fs-id1168327873949",
+    "#m58345--fs-id1168327873949",
+    "#m58317",
+    "#m58325",
+    "#m58348--CNX_UPhysics_13_04_twogalaxy",
+    "https://openstax.org/l/21sloandigskysu",
+    "https://openstax.org/l/21gravityorbits",
+    "#m58347",
+    "#m58347--fs-id1168329185970",
+    "#m58348--CNX_UPhysics_13_04_SoyusISS",
+    "#m58348--fs-id1168327925427",
+    "#m58348--fs-id1168327925427",
+    "#m58347--fs-id1168329185970",
+    "#m58348--fs-id1168328256234",
+    "#m58347--fs-id1168329185970",
+    "#m58348--fs-id1168327925427",
+    "#m58347--fs-id1168329289220",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327943488",
+    "#m58350--CNX_UPhysics_13_05_Ellipse",
+    "#m58350--CNX_UPhysics_13_05_Ellipse",
+    "#m58350--CNX_UPhysics_13_05_conic1",
+    "#m58350--CNX_UPhysics_13_05_conic2",
+    "#m58350--fs-id1168329150881",
+    "#m58350--fs-id1168329150881",
+    "#m58350--fs-id1168329150881",
+    "https://openstax.org/l/21mysolarsys",
+    "#m58350--CNX_UPhysics_13_05_transfer",
+    "#m58350--CNX_UPhysics_13_05_conic1",
+    "#m58348--fs-id1168327925427",
+    "#m58348--fs-id1168328256234",
+    "#m58348--fs-id1168327925427",
+    "#m58347--fs-id1168329108070",
+    "https://openstax.org/l/21plantripmars",
+    "#m58350--CNX_UPhysics_13_05_Keplers2nd",
+    "#m58347--fs-id1168326928404",
+    "#m58334",
+    "#m58350--CNX_UPhysics_13_05_area",
+    "https://openstax.org/l/21animationgrav",
+    "#m58350--CNX_UPhysics_13_05_Keplers2nd",
+    "#m58348",
+    "#m58348--fs-id1168327874347",
+    "#m58348--fs-id1168327874347",
+    "#m58350--fs-id1168329126738",
+    "#m58350--fs-id1168329126738",
+    "#m58351--CNX_UPhysics_13_06_MoonTides",
+    "#m58351--CNX_UPhysics_13_06_TidalForce",
+    "#m58351--CNX_UPhysics_13_06_MoonTides",
+    "#m58351--CNX_UPhysics_13_06_MoonTides",
+    "#m58351--CNX_UPhysics_13_06_MoonTides",
+    "https://openstax.org/l/21tidesinmot01",
+    "https://openstax.org/l/21tidepredic",
+    "#m58351--CNX_UPhysics_13_06_Fundy",
+    "#m58345--fs-id1168327894017",
+    "#m58617",
+    "#m58351--CNX_UPhysics_13_06_Io",
+    "#m58351--CNX_UPhysics_13_06_accretion",
+    "#m58345--fs-id1168327894017",
+    "#m58352--CNX_UPhysics_13_07_accframe",
+    "#m58352--CNX_UPhysics_13_07_spacecurve",
+    "#m58347",
+    "#m58347--fs-id1168326928051",
+    "#m58347--fs-id1168326928051",
+    "#m58352--fs-id1168327872094",
+    "#m58617",
+    "#m58352--CNX_UPhysics_13_07_spacetime",
+    "#m58352--fs-id1168327991566",
+    "https://openstax.org/l/21spacetelescop",
+    "#m58352--CNX_UPhysics_13_07_KeckUCLA",
+    "https://openstax.org/l/21galacenter01",
+    "https://openstax.org/l/21galacenter02",
+    "#m58346",
+    "#m58352--CNX_UPhysics_13_07_darkmat",
+    "#m58617",
+    "#m58351--fs-id1168325704005",
+    "#m58351--CNX_UPhysics_13_06_TidalForce",
+    "#m58351",
+    "#m58351--CNX_UPhysics_13_06_TidalForce",
+    "#m58347--fs-id1168326928051",
+    "#m58347--fs-id1168326928404",
+    "#m58350--fs-id1168329150881",
+    "#m58350--fs-id1168329150881",
+    "#m58350--fs-id1168329150881",
+    "#m58348",
+    "#m58346",
+    "#m58346",
+    "#m58347--fs-id1168329108070",
+    "#m58346--CNX_UPhysics_13_02_ApparentW",
+    "#m58348--fs-id1168328256234",
+    "#m58347--fs-id1168329108070"
+  ],
+  "review02": {
+    "priorFormulas": 360,
+    "formulas": 364,
+    "priorArtworks": 34,
+    "artworks": 35,
+    "addedPreview": {
+      "path": "media/my-solar-system-1.3.12-orbit.png",
+      "widthPt": 155
+    }
+  },
+  "review03": {
+    "formulas": 364,
+    "artworks": 36,
+    "addedPreview": {
+      "file": "media/gravity-and-orbits-1.6.26-earth-moon.png",
+      "widthPt": 128,
+      "heightPt": 84.7
+    }
+  }
+}

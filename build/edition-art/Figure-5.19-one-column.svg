@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="674" height="633" viewBox="177 0 674 633">
+<title>Figure 5.19. Forces on a package and third-law pairs</title>
+<metadata>Adapted from OpenStax, University Physics Volume 1, Fig. 5.19, CC BY 4.0. Original source geometry and labels reused. Separate layout candidate.</metadata>
+<defs>
+<image id="source" xlink:href="data:image/jpeg;base64,{{PINNED:975cfbd35aafa54cab4c33e4740ea5f53bb556212f53f076cc03124527cb271e}}" width="900" height="633"/>
+<clipPath id="lower-label"><rect x="158" y="358" width="92" height="80"/></clipPath>
+<clipPath id="panel-b"><path d="M 575 412 H 900 V 633 H 522 V 488 H 545 V 443 H 575 Z"/></clipPath>
+<clipPath id="leader"><path d="M 247 247 H 328 V 278 L 311 283 L 292 294 L 280 316 L 274 349 L 272 398 L 276 437 L 290 470 L 306 486 L 328 497 V 517 L 297 509 L 270 490 L 249 455 L 246 437 L 249 436 V 360 H 246 Z"/></clipPath>
+<mask id="retained" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="633">
+<rect width="900" height="633" fill="white"/><g fill="black"><rect x="0" y="240" width="130" height="165"/><rect x="158" y="358" width="92" height="80"/><rect x="522" y="412" width="378" height="221"/><path d="M 247 247 H 328 V 278 L 311 283 L 292 294 L 280 316 L 274 349 L 272 398 L 276 437 L 290 470 L 306 486 L 328 497 V 517 L 297 509 L 270 490 L 249 455 L 246 437 L 249 436 V 360 H 246 Z"/></g></mask>
+</defs>
+<rect x="177" width="674" height="633" fill="white"/>
+<g mask="url(#retained)"><use xlink:href="#source"/></g>
+<g id="lower-leader" transform="translate(328 0) scale(0.759493670886076 1) translate(-328 0)" clip-path="url(#leader)"><use xlink:href="#source"/></g>
+<g id="lower-first-law-label" transform="translate(18 0)" clip-path="url(#lower-label)"><use xlink:href="#source"/></g>
+<g id="panel-b-assembly" transform="translate(-50 0)" clip-path="url(#panel-b)"><use xlink:href="#source"/></g>
+</svg>

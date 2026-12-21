@@ -1,0 +1,3 @@
+@media print { .layout-page img { object-fit:contain; } .layout-page :is(td,th) { overflow-wrap:break-word; } }
+@media print { main .chapter .column-band .exercise.long-exercise { break-inside:auto !important; } }
+@media print { .illustrated-problem > .picture { grid-column:2; } .illustrated-problem > .para { grid-column:1; } }

@@ -1,0 +1,102 @@
+[
+  {
+    "part": "front",
+    "source_first": 1,
+    "source_last": 11
+  },
+  {
+    "part": "ch01",
+    "source_first": 1,
+    "source_last": 35
+  },
+  {
+    "part": "ch02",
+    "source_first": 1,
+    "source_last": 47
+  },
+  {
+    "part": "ch03",
+    "source_first": 1,
+    "source_last": 39
+  },
+  {
+    "part": "ch04",
+    "source_first": 1,
+    "source_last": 38
+  },
+  {
+    "part": "ch05",
+    "source_first": 1,
+    "source_last": 47
+  },
+  {
+    "part": "ch06",
+    "source_first": 1,
+    "source_last": 53
+  },
+  {
+    "part": "ch07",
+    "source_first": 1,
+    "source_last": 27
+  },
+  {
+    "part": "ch08",
+    "source_first": 1,
+    "source_last": 34
+  },
+  {
+    "part": "ch09",
+    "source_first": 1,
+    "source_last": 54
+  },
+  {
+    "part": "ch10",
+    "source_first": 1,
+    "source_last": 51
+  },
+  {
+    "part": "ch11",
+    "source_first": 1,
+    "source_last": 32
+  },
+  {
+    "part": "ch12",
+    "source_first": 1,
+    "source_last": 38
+  },
+  {
+    "part": "ch13",
+    "source_first": 1,
+    "source_last": 44
+  },
+  {
+    "part": "ch14",
+    "source_first": 1,
+    "source_last": 45
+  },
+  {
+    "part": "ch15",
+    "source_first": 1,
+    "source_last": 33
+  },
+  {
+    "part": "ch16",
+    "source_first": 1,
+    "source_last": 47
+  },
+  {
+    "part": "ch17",
+    "source_first": 1,
+    "source_last": 48
+  },
+  {
+    "part": "appendix",
+    "source_first": 14,
+    "source_last": 29
+  },
+  {
+    "part": "answers",
+    "source_first": 30,
+    "source_last": 94
+  }
+]

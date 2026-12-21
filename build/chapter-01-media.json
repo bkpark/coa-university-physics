@@ -1,0 +1,67 @@
+[
+  {
+    "path": "media/CNX_UPhysics_01_00_Whirlpool.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_00_Whirlpool.jpg",
+    "sha256": "f38b3b4274d324db6fa81d2c25262987aee3555952cb45fdc984d0549f0b5224"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_01_FermiCurie.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_FermiCurie.jpg",
+    "sha256": "2dfcf03606d2237fe6067fb9b50353365cc5ccdb6ce7d6486b77ef4bb45197ee"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_01_MagnitTb.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_MagnitTb.jpg",
+    "sha256": "c3fa19079b3a4549b63190f533ea556182a72962030122a0e643c572186e3f2a"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_01_Orbit.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_Orbit.jpg",
+    "sha256": "0fe8fea407314dd7b345267e0fe835fe7be849d10ac604a4fa4529a00f01fa32"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_01_Orders.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_Orders.jpg",
+    "sha256": "41cc824ffb2524966a2c3dfc8fc174ca114553e4d31657714cc24eccab8eb648"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_01_SmartPhone.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_01_SmartPhone.jpg",
+    "sha256": "8fa5b8e5163b62f03a9073917972a606e5df4f1dc112980aa466d9d006766eed"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_02_AtomClock.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_AtomClock.jpg",
+    "sha256": "371d6dae53818830ec29faf73324449f0c10eddc1243b0e45cf5d3bc0237f3ac"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_02_Mass.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_Mass.jpg",
+    "sha256": "400364951d3a6de09b9767d81a2ecce856495ca25cba00c436e6add9c12294f5"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_02_Meter.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_Meter.jpg",
+    "sha256": "e920c1cf8a44a311d092426c61aa25bfa1536739464b39bdbe817f5c7716a1cd"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_02_NoUnits.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_02_NoUnits.jpg",
+    "sha256": "59a728a392f945c5b2c91d18a33d2d5583db8eb6ccd6bb2cce07abbdeb0b8623"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_06_Balance.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_06_Balance.jpg",
+    "sha256": "fee240f212ea6cf12ab7e633a03fb949be411101e28664aea348b490ff1c75d0"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_06_Target.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_06_Target.jpg",
+    "sha256": "3390b7e39a221affd5cd18ea62f41e277323c3909739a1c0af555adba670cfd6"
+  },
+  {
+    "path": "media/CNX_UPhysics_01_07_TI83.jpg",
+    "url": "https://raw.githubusercontent.com/openstax/osbooks-university-physics-bundle/db44eb99e9aa1d918fd8cf182f82ccdece9c7b11/media/CNX_UPhysics_01_07_TI83.jpg",
+    "sha256": "534652c6f9fa4d4527f727e4bfd6afc456f72b3d0b4abe52e226c7d97e068ac2"
+  }
+]

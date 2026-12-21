@@ -1,0 +1,11 @@
+{
+  "name": "coa-university-physics-build",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": "24.22.1"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  }
+}

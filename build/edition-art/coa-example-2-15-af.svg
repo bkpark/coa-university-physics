@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="136" viewBox="0 0 250 136">
+<title>Vectors A and F</title>
+<desc>Separate parallel horizontal reference lines. Arrow lengths use the same scale.</desc>
+<g fill="none" stroke="#53565a" stroke-width="1" stroke-dasharray="4 3"><path d="M8 118 H108 M151 118 H244"/></g>
+<g fill="none" stroke="#53565a" stroke-width="1.1"><path d="M38 118 A24 24 0 0 0 33.66 104.23 M208 118 A28 28 0 0 0 170.42 91.69"/></g>
+<g fill="#14628b" stroke="#14628b" stroke-width="2.3"><g transform="translate(14 118) rotate(-35)"><path d="M0 0 H54"/><path d="M55 0 L47 -3.2 L48 0 L47 3.2 Z" stroke-width="1"/></g><g transform="translate(180 118) rotate(-110)"><path d="M0 0 H109"/><path d="M110 0 L102 -3.2 L103 0 L102 3.2 Z" stroke-width="1"/></g></g>
+<g fill="#171717" font-family="Arial,sans-serif" font-size="12"><text x="34" y="77">A = 10.0</text><text x="158" y="33">F = 20.0</text><text x="46" y="110">α = 35°</text><text x="186" y="84">φ = 110°</text></g></svg>

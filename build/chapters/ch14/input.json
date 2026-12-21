@@ -1,0 +1,1217 @@
+{
+  "n": 14,
+  "title": "14 Fluid Mechanics",
+  "range": [
+    851,
+    918
+  ],
+  "images": [
+    {
+      "anchor": "m58624--fs-id1170960192541",
+      "label": "Figure 14.1",
+      "sig": "0a436ea6b2949920dee45b72b9782868058afd63e6af9a8560c755135b17aac1",
+      "width": 481.0,
+      "height": 265.43,
+      "page": 851,
+      "src": "input/media/CNX_UPhysics_Figure_14_00_Arthur.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958009734",
+      "label": "Figure 14.2",
+      "sig": "9c132b6bf9da83ee169b080a04a9b2045e07773ad822f7f16be1c6e75c74552a",
+      "width": 481.0,
+      "height": 195.77,
+      "page": 853,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_PhasMatter.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170959031929",
+      "label": "Figure 14.3",
+      "sig": "3e25af0e0280e8c631218aed38a59bb335447123146d33e7f73d8ce52b583e92",
+      "width": 481.0,
+      "height": 219.97,
+      "page": 854,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_WoodBrassM.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170959052835",
+      "label": "Figure 14.4",
+      "sig": "624e63522097a6c1c1c067ae45aeb709537a5c47a8b5e55543a246d6082d084a",
+      "width": 481.0,
+      "height": 239.77,
+      "page": 856,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_LocalDensi.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958965710",
+      "label": "Figure 14.5",
+      "sig": "18a73de16cda273651a5ebd56598d2199859b379c6914efc004517a96aabf269",
+      "width": 375.41,
+      "height": 181.11,
+      "page": 857,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_NeedleFing.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958009560",
+      "label": "Figure 14.6",
+      "sig": "b363642b824380836f99b5f5876c79ce8f317ae89f1e233f83fc9272289c8c37",
+      "width": 178.91,
+      "height": 168.64,
+      "page": 858,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_PressurCnt-CoA.svg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958961563",
+      "label": "Figure 14.7",
+      "sig": "ae694b0794b277afb8ea7d3f859f8ae8ecf0bd0229ff740a9bafe2d82afbe0dd",
+      "width": 357.82,
+      "height": 211.9,
+      "page": 859,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_ThrGorgDam.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958018373",
+      "label": "Unnumbered",
+      "sig": "db04452de7ffceef30049d6289447024a1ff174f6a3b91847f79c96adbca357c",
+      "width": 207.5,
+      "height": 151.05,
+      "page": 859,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_ExampleDam_img-CoA.svg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958015161",
+      "label": "Figure 14.8",
+      "sig": "48be11de1e01219ebf9f7468f4b68a20d02c073ba226bc70c66fe5e89a9783e2",
+      "width": 481.0,
+      "height": 242.7,
+      "page": 861,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_VarDensity.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958071646",
+      "label": "Unnumbered",
+      "sig": "eb64de6b7fef9b8290fdf722acdf0c1b808b057ed51e67984ebb8c8292519862",
+      "width": 183.31,
+      "height": 167.91,
+      "page": 862,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_FluidDifPrs_img.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958020300",
+      "label": "Figure 14.9",
+      "sig": "1fcabd7fb34ac450f804587434eea4c50d7f82975818710a80b55ee5518a77f0",
+      "width": 238.3,
+      "height": 179.64,
+      "page": 862,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_FldShape.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958011717",
+      "label": "Figure 14.10",
+      "sig": "2e340167c9dbc9aaf450dbc649599bbdc8adfddf105fdff8b3c7bea42a8d505c",
+      "width": 481.0,
+      "height": 184.04,
+      "page": 864,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_Tireswim.jpg"
+    },
+    {
+      "anchor": "m58354--fs-id1170958010765",
+      "label": "Figure 14.11",
+      "sig": "26bf2ea2d48eda0e95f8036c44a92a841c08fb22e9cba40f1d84fa2ebcb5d4a3",
+      "width": 481.0,
+      "height": 123.92,
+      "page": 865,
+      "src": "input/media/CNX_UPhysics_Figure_14_02_GaugeTyp.jpg"
+    },
+    {
+      "anchor": "m58354--fs-id1170958874200",
+      "label": "Figure 14.12",
+      "sig": "ff21351b72c5e8dc1d186df870bfab70631f1440ad754ff5e035bda8d7e8c949",
+      "width": 481.0,
+      "height": 164.24,
+      "page": 866,
+      "src": "input/media/CNX_UPhysics_Figure_14_02_Manometers.jpg"
+    },
+    {
+      "anchor": "m58354--fs-id1170958891020",
+      "label": "Figure 14.13",
+      "sig": "417d327fb93e044cfbdc8708c4d374340026d1f6da2df5b9e229b36ed0305112",
+      "width": 211.17,
+      "height": 272.76,
+      "page": 867,
+      "src": "input/media/CNX_UPhysics_Figure_14_02_Barometers.jpg"
+    },
+    {
+      "anchor": "m58354--fs-id1170958022463",
+      "label": "Figure 14.14",
+      "sig": "cbeb01253ca37fc01e420bb8f5703322b038940fad8c5fb4ea99f63d49c86bec",
+      "width": 401.81,
+      "height": 221.44,
+      "page": 867,
+      "src": "input/media/CNX_UPhysics_Figure_14_02_UtubeTwoDe.jpg"
+    },
+    {
+      "anchor": "m58355--fs-id1170959783993",
+      "label": "Figure 14.15",
+      "sig": "6f02d85876f345ed717df6b9627125edb6a83feb7f8ce5572ac4c8fa4e643757",
+      "width": 360.75,
+      "height": 219.97,
+      "page": 870,
+      "src": "input/media/CNX_UPhysics_Figure_14_03_PressedPrs.jpg"
+    },
+    {
+      "anchor": "m58355--fs-id1170959644108",
+      "label": "Figure 14.16",
+      "sig": "0b405b4a1d6ab716d60070b2ba4bb61fe38383de9a05c31cdd12fcd5eb090e3a",
+      "width": 292.55,
+      "height": 279.36,
+      "page": 871,
+      "src": "input/media/CNX_UPhysics_Figure_14_03_HydrylicPr-CoA.svg"
+    },
+    {
+      "anchor": "m58355--fs-id1170959803831",
+      "label": "Figure 14.17",
+      "sig": "7a6974b48e8b9e4be5224c1e568c5563efc2aff7426311834d26f487c16394bc",
+      "width": 480.97,
+      "height": 161.31,
+      "page": 872,
+      "src": "input/media/CNX_UPhysics_Figure_14_03_HydraulicJ-CoA.svg"
+    },
+    {
+      "anchor": "m58355--fs-id1170959807107",
+      "label": "Figure 14.18",
+      "sig": "94a8207ae60ea7fe7a7d03118fd138013f5d70aee330105d98d69195c8cb5c45",
+      "width": 461.93,
+      "height": 368.81,
+      "page": 873,
+      "src": "input/media/CNX_UPhysics_Figure_14_03_AutoBrake-CoA.svg"
+    },
+    {
+      "anchor": "m58356--fs-id1170958692145",
+      "label": "Figure 14.19",
+      "sig": "9e2d41e86835611ba771fe391e37f3dc62f5dc56830e42255e15a704092fc069",
+      "width": 481.0,
+      "height": 172.31,
+      "page": 874,
+      "src": "input/media/CNX_UPhysics_Figure_14_04_BuoyancyEx.jpg"
+    },
+    {
+      "anchor": "m58356--fs-id1170958915659",
+      "label": "Figure 14.20",
+      "sig": "2636ae218d55ecf6308c2215e8c282703fc2a23ca73c549393a34845a823e94a",
+      "width": 282.29,
+      "height": 294.76,
+      "page": 875,
+      "src": "input/media/CNX_UPhysics_Figure_14_04_NetBuoyant-CoA.svg"
+    },
+    {
+      "anchor": "m58356--fs-id1170958987253",
+      "label": "Figure 14.21",
+      "sig": "9da988dc75832330a0763c1692a0dc451a4d46f75c054d128349be361c121b23",
+      "width": 480.97,
+      "height": 156.91,
+      "page": 876,
+      "src": "input/media/CNX_UPhysics_Figure_14_04_WghtFluids-CoA.svg"
+    },
+    {
+      "anchor": "m58356--fs-id1170958658312",
+      "label": "Figure 14.22",
+      "sig": "e0a5a78a7bbeb9ab527b45224a91c4bbb0f4264397e2f36de6b1e3e54485ec8b",
+      "width": 481.0,
+      "height": 166.44,
+      "page": 877,
+      "src": "input/media/CNX_UPhysics_Figure_14_04_FloatShips.jpg"
+    },
+    {
+      "anchor": "m58356--fs-id1170958954413",
+      "label": "Figure 14.23",
+      "sig": "c71baa4f58009c5bd724f2f507258b109e0d411b696e8fb13dd6b329ae59bd61",
+      "width": 480.97,
+      "height": 173.04,
+      "page": 878,
+      "src": "input/media/CNX_UPhysics_Figure_14_04_ApparentWt-CoA.svg"
+    },
+    {
+      "anchor": "m58357--fs-id1170959938953",
+      "label": "Figure 14.24",
+      "sig": "367863e1c5769c0533881018932cd172a9a1ec6f44f6efc6f409a14353e7b4a8",
+      "width": 390.08,
+      "height": 408.41,
+      "page": 879,
+      "src": "input/media/CNX_UPhysics_Figure_14_05_WindVecAut.jpg"
+    },
+    {
+      "anchor": "m58357--fs-id1170960044682",
+      "label": "Figure 14.25",
+      "sig": "ee1ce4b837eb56586a7e0fd0d8604916e4bdd75cd4d80ba9049ce7d0f96604ec",
+      "width": 384.95,
+      "height": 90.92,
+      "page": 880,
+      "src": "input/media/CNX_UPhysics_Figure_14_05_TurLamFlow.jpg"
+    },
+    {
+      "anchor": "m58357--fs-id1170959817958",
+      "label": "Figure 14.26",
+      "sig": "9f875fb765c0717697f97617dcd5f72a968e65b9d4ec29e38f994cf7b2999573",
+      "width": 285.96,
+      "height": 129.05,
+      "page": 880,
+      "src": "input/media/CNX_UPhysics_14_05_FlowRateDi.jpg"
+    },
+    {
+      "anchor": "m58357--fs-id1170959723040",
+      "label": "Figure 14.27",
+      "sig": "dd387c168fbe049d094ed329382b68677d34ee281fff733977dae2010d9569b9",
+      "width": 418.67,
+      "height": 141.51,
+      "page": 881,
+      "src": "input/media/CNX_UPhysics_Figure_14_05_TubeNarrow.jpg"
+    },
+    {
+      "anchor": "m58357--fs-id1170959670383",
+      "label": "Figure 14.28",
+      "sig": "f0add0d137caab25d7d5b43811a9052dc8c81429305dac585aaa3d8563001fdf",
+      "width": 217.04,
+      "height": 52.79,
+      "page": 883,
+      "src": "input/media/CNX_UPhysics_Figure_14_05_MassFlowTb.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170957588874",
+      "label": "Figure 14.29",
+      "sig": "142d982a2250d46406fd3e237aaa6666ebe9dedd2ead4356a6856a12e24d9d9a",
+      "width": 200.17,
+      "height": 184.04,
+      "page": 884,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_TruckCar.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170960183967",
+      "label": "Figure 14.30",
+      "sig": "72e1519e80fa946631b585797281f703809d725c3bb860349ed89c653eacc9f7",
+      "width": 481.0,
+      "height": 249.3,
+      "page": 885,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_Bernoullis.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170957565217",
+      "label": "Figure 14.31",
+      "sig": "2c4ecee54d1250da77b894a1e8320afaf518cee755e1faacaddd92d073fac5cc",
+      "width": 481.0,
+      "height": 157.64,
+      "page": 888,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_Entrainmnt.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170959795803",
+      "label": "Figure 14.32",
+      "sig": "98cc03aefa12612d8faa1062d82eaf115467842f600941f264b0b42c30919acc",
+      "width": 481.0,
+      "height": 170.11,
+      "page": 889,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_FluidVelci.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170960175668",
+      "label": "Figure 14.33",
+      "sig": "ef08f4e7ca8b64d036b26c2f572592c6f158c18f229d749107cb07c3b4ca0d81",
+      "width": 190.64,
+      "height": 193.57,
+      "page": 889,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_FireHoseTr.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959803964",
+      "label": "Figure 14.34",
+      "sig": "94c27cb2700f00658359074674bd7d7e3cc90a07c90f9367f5ba1a2945874a62",
+      "width": 481.0,
+      "height": 168.64,
+      "page": 891,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_LaminarTur.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959788750",
+      "label": "Figure 14.35",
+      "sig": "141d15d095892c014c602d84a8b2f4e37d546a8a7929ff79584d9130a483f49f",
+      "width": 214.84,
+      "height": 322.62,
+      "page": 892,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_SmokesEddy.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959817862",
+      "label": "Figure 14.36",
+      "sig": "9440e4bc8183119d2afe84a62100c4bd0f4fca0c96b726b35853f5c8b930f0b2",
+      "width": 186.23,
+      "height": 116.58,
+      "page": 893,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_PlatesLami-CoA.svg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959698378",
+      "label": "Figure 14.37",
+      "sig": "72dca27dabf07b1e32fb7dc8948c4cec424c2695b484d5c79fe621fae96843ee",
+      "width": 481.0,
+      "height": 322.62,
+      "page": 895,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_ViscousNon.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959801955",
+      "label": "Figure 14.38",
+      "sig": "78c8af478071b7262143fa7c761f5899c4da6311b1d5c2c8b47ada224435502f",
+      "width": 208.97,
+      "height": 91.65,
+      "page": 896,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_LaminrPipe.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959654530",
+      "label": "Figure 14.39",
+      "sig": "d14d30292c22392dce4ad248c0030c84deb8c431ec15bced4ef9de57d9e16785",
+      "width": 278.63,
+      "height": 178.91,
+      "page": 897,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_WtrPrHouse.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958073384",
+      "label": "Unnumbered — Exercise 4",
+      "sig": "8f0ee0166c6c22fb1fa17ed28215e5a881e82b854531ba8a9a38a84b064a007e",
+      "width": 178.91,
+      "height": 192.84,
+      "page": 904,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_IceWaterGl_img.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958071994",
+      "label": "Unnumbered — Exercise 11",
+      "sig": "25bdadbf6825642c1d6bf865f1e610df34cfa4f6edc690156d1b9a2ec7b198c7",
+      "width": 258.1,
+      "height": 141.51,
+      "page": 904,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_RiverLevee_img.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170957588843",
+      "label": "Unnumbered — Exercise 25",
+      "sig": "af5f48c0a6fdf7962ea4547ba72ae2203ec37a0762438d176d01e02ba7dae6e3",
+      "width": 183.31,
+      "height": 123.92,
+      "page": 906,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_Venturitbe_img.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170960013555",
+      "label": "Unnumbered — Exercise 34",
+      "sig": "0f9cb2e95b5c99f2aa564c8da8877d1b390ff5ca788beb118e3e26b4e7e317ad",
+      "width": 343.88,
+      "height": 260.3,
+      "page": 907,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_RubberBoot_img.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170919654530",
+      "label": "Unnumbered — Exercise 38",
+      "sig": "a9408459d61baefea5ec4031f44f9512ef4ea45fb6ee468f34c956ec3813b15f",
+      "width": 299.89,
+      "height": 263.23,
+      "page": 908,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_FaucetsATu_img.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170959782856",
+      "label": "Unnumbered — Exercise 40",
+      "sig": "045cf19c91108c8a3239febd804ffa3f700aa8355e399097c50cfe21057f7638",
+      "width": 343.88,
+      "height": 146.65,
+      "page": 908,
+      "src": "input/media/CNX_UPhysics_Figure_14_07_SinkDrains_img.jpg"
+    },
+    {
+      "anchor": "m58353--fs-id1170958071736",
+      "label": "Unnumbered — Exercise 55",
+      "sig": "d75b0eaa7601f55503fc937e5c0023d3d7d9faf9caaf249333ce3be6457a0437",
+      "width": 285.23,
+      "height": 184.77,
+      "page": 910,
+      "src": "input/media/CNX_UPhysics_Figure_14_01_riverdamprob_img.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170960179956",
+      "label": "Unnumbered — Exercise 89",
+      "sig": "f0b5e7b7d104103410efa3794c19905eeb660bb47b50456a4be196a7c2953f76",
+      "width": 300.62,
+      "height": 203.1,
+      "page": 913,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_keg_img.jpg"
+    },
+    {
+      "anchor": "m58358--fs-id1170957488024",
+      "label": "Unnumbered — Exercise 90",
+      "sig": "6e6b9d6708cf299e62606ee12ee7affab39feabcfff5ddfc5b506c9c25d1297f",
+      "width": 256.63,
+      "height": 92.39,
+      "page": 913,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_reductionpipe_img.jpg"
+    },
+    {
+      "anchor": "m58359--fs-id1170960151274",
+      "label": "Unnumbered — Exercise 128",
+      "sig": "7ced240657d0501a7e0bded4ea030e0cf04e81f883c3846f00cec4e625e1b06c",
+      "width": 288.89,
+      "height": 194.31,
+      "page": 918,
+      "src": "input/media/CNX_UPhysics_Figure_14_06_pumpstatn_img.jpg"
+    }
+  ],
+  "math": 497,
+  "exercises": [
+    [
+      "m58353--fs-id1170958012928",
+      "14.1"
+    ],
+    [
+      "m58354--fs-id1170958860785",
+      "14.2"
+    ],
+    [
+      "m58355--fs-id1170959801934",
+      "14.3"
+    ],
+    [
+      "m58353--fs-id1170958994167",
+      "1"
+    ],
+    [
+      "m58353--fs-id1170958994188",
+      "2"
+    ],
+    [
+      "m58353--fs-id1170958006020",
+      "3"
+    ],
+    [
+      "m58353--fs-id1170958073375",
+      "4"
+    ],
+    [
+      "m58353--fs-id1170958073407",
+      "5"
+    ],
+    [
+      "m58353--fs-id1170958071680",
+      "6"
+    ],
+    [
+      "m58353--fs-id1170958021832",
+      "7"
+    ],
+    [
+      "m58353--fs-id1170958021856",
+      "8"
+    ],
+    [
+      "m58353--fs-id1170958068053",
+      "9"
+    ],
+    [
+      "m58353--fs-id1170958068074",
+      "10"
+    ],
+    [
+      "m58353--fs-id1170958071985",
+      "11"
+    ],
+    [
+      "m58353--fs-id1170957963932",
+      "12"
+    ],
+    [
+      "m58353--fs-id1170957963948",
+      "13"
+    ],
+    [
+      "m58353--fs-id1170958011817",
+      "14"
+    ],
+    [
+      "m58354--fs-id1170958967082",
+      "15"
+    ],
+    [
+      "m58355--fs-id1170959944526",
+      "16"
+    ],
+    [
+      "m58356--fs-id1170958710722",
+      "17"
+    ],
+    [
+      "m58356--fs-id1170959004877",
+      "18"
+    ],
+    [
+      "m58356--fs-id1170958908768",
+      "19"
+    ],
+    [
+      "m58356--fs-id1170959036511",
+      "20"
+    ],
+    [
+      "m58357--fs-id1170957506632",
+      "21"
+    ],
+    [
+      "m58358--fs-id1170960047738",
+      "22"
+    ],
+    [
+      "m58358--fs-id1170957564080",
+      "23"
+    ],
+    [
+      "m58358--fs-id1170959786329",
+      "24"
+    ],
+    [
+      "m58358--fs-id1170959680556",
+      "25"
+    ],
+    [
+      "m58358--fs-id1170959731340",
+      "26"
+    ],
+    [
+      "m58358--fs-id1170959724108",
+      "27"
+    ],
+    [
+      "m58358--fs-id1170959942064",
+      "28"
+    ],
+    [
+      "m58358--fs-id1170957600653",
+      "29"
+    ],
+    [
+      "m58358--fs-id1170959960591",
+      "30"
+    ],
+    [
+      "m58358--fs-id1170959702038",
+      "31"
+    ],
+    [
+      "m58358--fs-id1170957584045",
+      "32"
+    ],
+    [
+      "m58358--fs-id1170959957064",
+      "33"
+    ],
+    [
+      "m58358--fs-id1170959765791",
+      "34"
+    ],
+    [
+      "m58358--fs-id1170959809591",
+      "35"
+    ],
+    [
+      "m58359--fs-id1170959709434",
+      "36"
+    ],
+    [
+      "m58359--fs-id1170957503452",
+      "37"
+    ],
+    [
+      "m58359--fs-id1170960047636",
+      "38"
+    ],
+    [
+      "m58359--fs-id1170960071345",
+      "39"
+    ],
+    [
+      "m58359--fs-id1170959972872",
+      "40"
+    ],
+    [
+      "m58353--fs-id1170958071474",
+      "41"
+    ],
+    [
+      "m58353--fs-id1170958071499",
+      "42"
+    ],
+    [
+      "m58353--fs-id1170958073300",
+      "43"
+    ],
+    [
+      "m58353--fs-id1170958073321",
+      "44"
+    ],
+    [
+      "m58353--fs-id1170958011222",
+      "45"
+    ],
+    [
+      "m58353--fs-id1170958915376",
+      "46"
+    ],
+    [
+      "m58353--fs-id1170958915395",
+      "47"
+    ],
+    [
+      "m58353--fs-id1170958994053",
+      "48"
+    ],
+    [
+      "m58353--fs-id1170958073252",
+      "49"
+    ],
+    [
+      "m58353--fs-id1170958073284",
+      "50"
+    ],
+    [
+      "m58353--fs-id1170958073447",
+      "51"
+    ],
+    [
+      "m58353--fs-id1170958072301",
+      "52"
+    ],
+    [
+      "m58353--fs-id1170958072335",
+      "53"
+    ],
+    [
+      "m58353--fs-id1170958074511",
+      "54"
+    ],
+    [
+      "m58353--fs-id1170958071444",
+      "55"
+    ],
+    [
+      "m58354--fs-id1170958864727",
+      "56"
+    ],
+    [
+      "m58354--fs-id1170959033299",
+      "57"
+    ],
+    [
+      "m58354--fs-id1170958010822",
+      "58"
+    ],
+    [
+      "m58355--fs-id1170957416264",
+      "59"
+    ],
+    [
+      "m58355--fs-id1170959815428",
+      "60"
+    ],
+    [
+      "m58355--fs-id1170959690514",
+      "61"
+    ],
+    [
+      "m58355--fs-id1170959645158",
+      "62"
+    ],
+    [
+      "m58355--fs-id1170959731581",
+      "63"
+    ],
+    [
+      "m58356--fs-id1170958996429",
+      "64"
+    ],
+    [
+      "m58356--fs-id1170958941696",
+      "65"
+    ],
+    [
+      "m58356--fs-id1170958020349",
+      "66"
+    ],
+    [
+      "m58356--fs-id1170959007283",
+      "67"
+    ],
+    [
+      "m58356--fs-id1170958656407",
+      "68"
+    ],
+    [
+      "m58356--fs-id1170958910567",
+      "69"
+    ],
+    [
+      "m58356--fs-id1170958701563",
+      "70"
+    ],
+    [
+      "m58356--fs-id1170958533803",
+      "71"
+    ],
+    [
+      "m58356--fs-id1170958567299",
+      "72"
+    ],
+    [
+      "m58356--fs-id1170958985410",
+      "73"
+    ],
+    [
+      "m58356--fs-id1170958902281",
+      "74"
+    ],
+    [
+      "m58357--fs-id1170960044494",
+      "75"
+    ],
+    [
+      "m58357--fs-id1170960061712",
+      "76"
+    ],
+    [
+      "m58357--fs-id1170959796628",
+      "77"
+    ],
+    [
+      "m58357--fs-id1170959708314",
+      "78"
+    ],
+    [
+      "m58357--fs-id1170957422368",
+      "79"
+    ],
+    [
+      "m58357--fs-id1170960183803",
+      "80"
+    ],
+    [
+      "m58357--fs-id1170959787786",
+      "81"
+    ],
+    [
+      "m58357--fs-id1170957512340",
+      "82"
+    ],
+    [
+      "m58358--fs-id1170957599506",
+      "83"
+    ],
+    [
+      "m58358--fs-id1170959724522",
+      "84"
+    ],
+    [
+      "m58358--fs-id1170957588775",
+      "85"
+    ],
+    [
+      "m58358--fs-id1170960169478",
+      "86"
+    ],
+    [
+      "m58358--fs-id1170957418033",
+      "87"
+    ],
+    [
+      "m58358--fs-id1170960179986",
+      "88"
+    ],
+    [
+      "m58358--fs-id1170960013224",
+      "89"
+    ],
+    [
+      "m58358--fs-id1170957440042",
+      "90"
+    ],
+    [
+      "m58359--fs-id1170959814351",
+      "91"
+    ],
+    [
+      "m58359--fs-id1170957613003",
+      "92"
+    ],
+    [
+      "m58359--fs-id1170959961278",
+      "93"
+    ],
+    [
+      "m58359--fs-id1170957601837",
+      "94"
+    ],
+    [
+      "m58359--fs-id1170959806563",
+      "95"
+    ],
+    [
+      "m58359--fs-id1170957588658",
+      "96"
+    ],
+    [
+      "m58359--fs-id1170960195065",
+      "97"
+    ],
+    [
+      "m58359--fs-id1170959978251",
+      "98"
+    ],
+    [
+      "m58359--fs-id1170959807462",
+      "99"
+    ],
+    [
+      "m58359--fs-id1170960161804",
+      "100"
+    ],
+    [
+      "m58359--fs-id1170957554980",
+      "101"
+    ],
+    [
+      "m58359--fs-id1170957590612",
+      "102"
+    ],
+    [
+      "m58359--fs-id1170957530985",
+      "103"
+    ],
+    [
+      "m58359--fs-id1170960026182",
+      "104"
+    ],
+    [
+      "m58359--fs-id1170957529939",
+      "105"
+    ],
+    [
+      "m58359--fs-id1170957554944",
+      "106"
+    ],
+    [
+      "m58359--fs-id1170959869293",
+      "107"
+    ],
+    [
+      "m58359--fs-id1170957568640",
+      "108"
+    ],
+    [
+      "m58359--fs-id1170959874302",
+      "109"
+    ],
+    [
+      "m58359--fs-id1170960195222",
+      "110"
+    ],
+    [
+      "m58359--fs-id1170957599332",
+      "111"
+    ],
+    [
+      "m58359--fs-id1170957609864",
+      "112"
+    ],
+    [
+      "m58359--fs-id1170959842107",
+      "113"
+    ],
+    [
+      "m58359--fs-id1170957470462",
+      "114"
+    ],
+    [
+      "m58359--fs-id1170957531081",
+      "115"
+    ],
+    [
+      "m58359--fs-id1170957594743",
+      "116"
+    ],
+    [
+      "m58359--fs-id1170960057837",
+      "117"
+    ],
+    [
+      "m58359--fs-id1170957554901",
+      "118"
+    ],
+    [
+      "m58359--fs-id1170957569717",
+      "119"
+    ],
+    [
+      "m58359--fs-id1170960192139",
+      "120"
+    ],
+    [
+      "m58359--fs-id1170957601146",
+      "121"
+    ],
+    [
+      "m58359--fs-id1170957530781",
+      "122"
+    ],
+    [
+      "m58359--fs-id1170957529493",
+      "123"
+    ],
+    [
+      "m58359--fs-id1170957529523",
+      "124"
+    ],
+    [
+      "m58359--fs-id1170957604246",
+      "125"
+    ],
+    [
+      "m58359--fs-id1170957604268",
+      "126"
+    ],
+    [
+      "m58359--fs-id1170957555075",
+      "127"
+    ],
+    [
+      "m58359--fs-id1170957555113",
+      "128"
+    ],
+    [
+      "m58359--fs-id1170960071568",
+      "129"
+    ],
+    [
+      "m58359--fs-id1170957472076",
+      "130"
+    ],
+    [
+      "m58359--fs-id1170957472106",
+      "131"
+    ],
+    [
+      "m58359--fs-id1170957545156",
+      "132"
+    ]
+  ],
+  "figures": 39,
+  "sha256": "9f472d0f9a6e65ce32f266f3c54c04081d960a928b29188c273f5d53a25e1e01",
+  "incoming": [
+    "chapter-14",
+    "m58624",
+    "m58353",
+    "m58353--CNX_UPhysics_Figure_14_01_PhasMatter",
+    "m58353--CNX_UPhysics_Figure_14_01_WoodBrassM",
+    "m58353--fs-id1170958649431",
+    "m58353--fs-id1170958993859",
+    "m58353--CNX_UPhysics_Figure_14_01_LocalDensi",
+    "m58353--CNX_UPhysics_Figure_14_01_NeedleFing",
+    "m58353--CNX_UPhysics_Figure_14_01_PressurCnt",
+    "m58353--fs-id1170958017886",
+    "m58353--CNX_UPhysics_Figure_14_01_ThrGorgDam",
+    "m58353--fs-id1170958012928",
+    "m58353--CNX_UPhysics_Figure_14_01_VarDensity",
+    "m58353--fs-id1170959047159",
+    "m58353--fs-id1170958999550",
+    "m58353--CNX_UPhysics_Figure_14_01_FldShape",
+    "m58353--CNX_UPhysics_Figure_14_01_Tireswim",
+    "m58354",
+    "m58354--CNX_UPhysics_Figure_14_02_GaugeTyp",
+    "m58354--CNX_UPhysics_Figure_14_02_Manometers",
+    "m58354--CNX_UPhysics_Figure_14_02_UtubeTwoDe",
+    "m58354--CNX_UPhysics_Figure_14_02_Barometers",
+    "m58354--fs-id1170958860785",
+    "m58354--fs-id1170958992606",
+    "m58355",
+    "m58355--CNX_UPhysics_Figure_14_03_PressedPrs",
+    "m58355--CNX_UPhysics_Figure_14_03_HydrylicPr",
+    "m58355--fs-id1170959644656",
+    "m58355--CNX_UPhysics_Figure_14_03_HydraulicJ",
+    "m58355--CNX_UPhysics_Figure_14_03_AutoBrake",
+    "m58356--CNX_UPhysics_Figure_14_04_BuoyancyEx",
+    "m58355--fs-id1170959801934",
+    "m58356",
+    "m58356--CNX_UPhysics_Figure_14_04_NetBuoyant",
+    "m58356--CNX_UPhysics_Figure_14_04_WghtFluids",
+    "m58356--CNX_UPhysics_Figure_14_04_FloatShips",
+    "m58357",
+    "m58356--CNX_UPhysics_Figure_14_04_ApparentWt",
+    "m58357--CNX_UPhysics_Figure_14_05_WindVecAut",
+    "m58357--CNX_UPhysics_Figure_14_05_FlowRateDi",
+    "m58357--CNX_UPhysics_Figure_14_05_TurLamFlow",
+    "m58357--CNX_UPhysics_Figure_14_05_TubeNarrow",
+    "m58357--fs-id1170959644656",
+    "m58357--fs-id1170959718383",
+    "m58358",
+    "m58358--CNX_UPhysics_Figure_14_06_TruckCar",
+    "m58358--CNX_UPhysics_Figure_14_06_Bernoullis",
+    "m58358--CNX_UPhysics_Figure_14_06_Entrainmnt",
+    "m58358--CNX_UPhysics_Figure_14_06_FireHoseTr",
+    "m58358--CNX_UPhysics_Figure_14_06_FluidVelci",
+    "m58359",
+    "m58359--CNX_UPhysics_Figure_14_07_LaminarTur",
+    "m58359--CNX_UPhysics_Figure_14_07_SmokesEddy",
+    "m58359--fs-id1170959763405",
+    "m58359--CNX_UPhysics_Figure_14_07_PlatesLami",
+    "m58359--CNX_UPhysics_Figure_14_07_ViscousNon",
+    "m58359--fs-id1170959803130",
+    "m58359--CNX_UPhysics_Figure_14_07_LaminrPipe",
+    "m58359--CNX_UPhysics_Figure_14_07_WtrPrHouse",
+    "m58353--fs-id1170958006020",
+    "m58353--fs-id1170958994167",
+    "m58353--fs-id1170958021832",
+    "m58353--fs-id1170958071985",
+    "m58353--fs-id1170958073407",
+    "m58353--fs-id1170958068053",
+    "m58354--fs-id1170958967082",
+    "m58356--fs-id1170958908768",
+    "m58353--fs-id1170957963948",
+    "m58357--fs-id1170957506632",
+    "m58356--fs-id1170958710722",
+    "m58358--fs-id1170959957064",
+    "m58358--fs-id1170957564080",
+    "m58358--fs-id1170959724108",
+    "m58358--fs-id1170957600653",
+    "m58358--fs-id1170959680556",
+    "m58358--fs-id1170959702038",
+    "m58359--fs-id1170957503452",
+    "m58358--fs-id1170959809591",
+    "m58353--fs-id1170958071474",
+    "m58359--fs-id1170960071345",
+    "m58353--fs-id1170958073300",
+    "m58353--fs-id1170958915395",
+    "m58353--fs-id1170958072335",
+    "m58353--fs-id1170958071444",
+    "m58353--fs-id1170958073252",
+    "m58353--fs-id1170958073447",
+    "m58353--fs-id1170958011222",
+    "m58355--fs-id1170957416264",
+    "m58354--fs-id1170959033299",
+    "m58355--fs-id1170959690514",
+    "m58356--fs-id1170958985410",
+    "m58356--fs-id1170958533803",
+    "m58356--fs-id1170959007283",
+    "m58355--fs-id1170959731581",
+    "m58356--fs-id1170958910567",
+    "m58356--fs-id1170958941696",
+    "m58357--fs-id1170960044494",
+    "m58358--fs-id1170957599506",
+    "m58357--fs-id1170957422368",
+    "m58357--fs-id1170959796628",
+    "m58357--fs-id1170959787786",
+    "m58358--fs-id1170957418033",
+    "m58358--fs-id1170960013224",
+    "m58358--fs-id1170957588775",
+    "m58359--fs-id1170959961278",
+    "m58359--fs-id1170959806563",
+    "m58359--fs-id1170960195065",
+    "m58359--fs-id1170959814351",
+    "m58359--fs-id1170959807462",
+    "m58359--fs-id1170959869293",
+    "m58359--fs-id1170957530985",
+    "m58359--fs-id1170957554980",
+    "m58359--fs-id1170959874302",
+    "m58359--fs-id1170957529939",
+    "m58359--fs-id1170957531081",
+    "m58359--fs-id1170957599332",
+    "m58359--fs-id1170959842107",
+    "m58359--fs-id1170957569717",
+    "m58359--fs-id1170960057837",
+    "m58359--fs-id1170957601146",
+    "m58359--fs-id1170957529493",
+    "m58359--fs-id1170957555075",
+    "m58359--fs-id1170957604246",
+    "m58359--fs-id1170960071568",
+    "m58359--fs-id1170957472106"
+  ],
+  "links": [
+    "#m58353--CNX_UPhysics_Figure_14_01_PhasMatter",
+    "#m58339",
+    "#m58353--CNX_UPhysics_Figure_14_01_PhasMatter",
+    "#m58353--CNX_UPhysics_Figure_14_01_WoodBrassM",
+    "#m58353--fs-id1170958649431",
+    "#m58353--fs-id1170958649431",
+    "#m58353--fs-id1170958993859",
+    "#m58353--CNX_UPhysics_Figure_14_01_LocalDensi",
+    "#m58339",
+    "#m58353--CNX_UPhysics_Figure_14_01_NeedleFing",
+    "#m58353--CNX_UPhysics_Figure_14_01_PressurCnt",
+    "#m58353--CNX_UPhysics_Figure_14_01_ThrGorgDam",
+    "#m58353--fs-id1170958993859",
+    "#m58353--fs-id1170958017886",
+    "#m58353--CNX_UPhysics_Figure_14_01_VarDensity",
+    "#m58353--fs-id1170959047159",
+    "#m58353--fs-id1170958999550",
+    "#m58353--fs-id1170958999550",
+    "#m58353--CNX_UPhysics_Figure_14_01_FldShape",
+    "#m58353--CNX_UPhysics_Figure_14_01_Tireswim",
+    "#m58354--CNX_UPhysics_Figure_14_02_GaugeTyp",
+    "#m58354--CNX_UPhysics_Figure_14_02_Manometers",
+    "#m58354--CNX_UPhysics_Figure_14_02_Barometers",
+    "#m58354--CNX_UPhysics_Figure_14_02_UtubeTwoDe",
+    "#m58354--fs-id1170958992606",
+    "#m58355--CNX_UPhysics_Figure_14_03_PressedPrs",
+    "https://openstax.org/l/21pascalbarrel",
+    "#m58355--CNX_UPhysics_Figure_14_03_HydrylicPr",
+    "#m58355--CNX_UPhysics_Figure_14_03_HydrylicPr",
+    "#m58355--CNX_UPhysics_Figure_14_03_HydraulicJ",
+    "#m58355--CNX_UPhysics_Figure_14_03_AutoBrake",
+    "#m58356--CNX_UPhysics_Figure_14_04_BuoyancyEx",
+    "#m58356--CNX_UPhysics_Figure_14_04_NetBuoyant",
+    "#m58356--CNX_UPhysics_Figure_14_04_WghtFluids",
+    "#m58356--CNX_UPhysics_Figure_14_04_NetBuoyant",
+    "https://openstax.org/l/21archNASA",
+    "https://openstax.org/l/21archsciamer",
+    "#m58356--CNX_UPhysics_Figure_14_04_FloatShips",
+    "#m58356--CNX_UPhysics_Figure_14_04_ApparentWt",
+    "#m58359",
+    "#m58357--CNX_UPhysics_Figure_14_05_WindVecAut",
+    "#m58357--CNX_UPhysics_Figure_14_05_TurLamFlow",
+    "#m58357--CNX_UPhysics_Figure_14_05_FlowRateDi",
+    "#m58357--CNX_UPhysics_Figure_14_05_FlowRateDi",
+    "#m58357--CNX_UPhysics_Figure_14_05_FlowRateDi",
+    "#m58357--CNX_UPhysics_Figure_14_05_TubeNarrow",
+    "#m58357--CNX_UPhysics_Figure_14_05_FlowRateDi",
+    "#m58357--CNX_UPhysics_Figure_14_05_TubeNarrow",
+    "#m58357--fs-id1170959718383",
+    "#m58357--CNX_UPhysics_Figure_14_05_TubeNarrow",
+    "#m58358--CNX_UPhysics_Figure_14_06_TruckCar",
+    "#m58358--CNX_UPhysics_Figure_14_06_Bernoullis",
+    "#m58357--fs-id1170959644656",
+    "#m58358--CNX_UPhysics_Figure_14_06_Entrainmnt",
+    "#m58358--CNX_UPhysics_Figure_14_06_FluidVelci",
+    "#m58358--CNX_UPhysics_Figure_14_06_FireHoseTr",
+    "#m58302",
+    "#m58359--CNX_UPhysics_Figure_14_07_LaminarTur",
+    "#m58359--CNX_UPhysics_Figure_14_07_SmokesEddy",
+    "#m58359--CNX_UPhysics_Figure_14_07_PlatesLami",
+    "#m58359--CNX_UPhysics_Figure_14_07_PlatesLami",
+    "#m58359--fs-id1170959763405",
+    "#m58359--CNX_UPhysics_Figure_14_07_ViscousNon",
+    "#m58359--CNX_UPhysics_Figure_14_07_LaminrPipe",
+    "#m58359--CNX_UPhysics_Figure_14_07_WtrPrHouse",
+    "#m58359--fs-id1170959803130",
+    "#m58358--CNX_UPhysics_Figure_14_06_TruckCar",
+    "#m58354--CNX_UPhysics_Figure_14_02_Manometers",
+    "#m58355--fs-id1170959644656",
+    "#m58353--fs-id1170958649431",
+    "#m58356--CNX_UPhysics_Figure_14_04_NetBuoyant",
+    "#m58358--CNX_UPhysics_Figure_14_06_FluidVelci",
+    "#m58358--CNX_UPhysics_Figure_14_06_FluidVelci"
+  ]
+}

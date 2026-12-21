@@ -1,0 +1,18 @@
+{
+  "cleanCheckoutSourceCommit": "5eca365",
+  "chapter": 1,
+  "renderedPages": 35,
+  "changedPageRendersAt108DPI": [],
+  "approvedChapterSHA256": "6ffaa6e6452adbc93ff377f8375abb3c818dfae70fdfa56ce1068291dba415e9",
+  "independentOutputSHA256": "36d02680ef19fc7a6b53526d575e3d138761e32e2d0cbd643759092de9ea845d",
+  "labelsEqual": true,
+  "destinationsEqual": true,
+  "bookmarksEqual": true,
+  "annotationsEqual": true,
+  "structureAndMathEqual": true,
+  "destinations": 669,
+  "bookmarks": 112,
+  "links": 59,
+  "mathML": 219,
+  "testHost": "Independent Windows checkout on the authoring machine, with fresh integrity-checked Playwright packages and separately fetched pinned media."
+}

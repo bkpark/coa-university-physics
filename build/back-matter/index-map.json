@@ -1,0 +1,7078 @@
+{
+ "source": "db44eb99e9aa1d918fd8cf182f82ccdece9c7b11",
+ "rows": [
+  {
+   "term": "Whirlpool Galaxy",
+   "key": "/m58269--term-00001",
+   "page": 14,
+   "method": "named term",
+   "nativeY": 359.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Milky Way",
+   "key": "/m58269--term-00002",
+   "page": 14,
+   "method": "named term",
+   "nativeY": 305.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "physics",
+   "key": "/m58269--term-00003",
+   "page": 14,
+   "method": "named term",
+   "nativeY": 104.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "order of magnitude",
+   "key": "/m58269--term-00004",
+   "page": 16,
+   "method": "named term",
+   "nativeY": 591.73,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Fermi",
+   "key": "/m58269--term-00005",
+   "page": 18,
+   "method": "named term",
+   "nativeY": 501.23,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Curie",
+   "key": "/m58269--term-00006",
+   "page": 18,
+   "method": "named term",
+   "nativeY": 478.73,
+   "printedTextMatches": true
+  },
+  {
+   "term": "model",
+   "key": "/m58269--term-00007",
+   "page": 19,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "theory",
+   "key": "/m58269--term-00008",
+   "page": 19,
+   "method": "named term",
+   "nativeY": 370.98,
+   "printedTextMatches": true
+  },
+  {
+   "term": "law",
+   "key": "/m58269--term-00009",
+   "page": 19,
+   "method": "named term",
+   "nativeY": 138.68,
+   "printedTextMatches": true
+  },
+  {
+   "term": "physical quantity",
+   "key": "/m58270--term-00001",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 329.69,
+   "printedTextMatches": true
+  },
+  {
+   "term": "units",
+   "key": "/m58270--term-00002",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 204.83,
+   "printedTextMatches": true
+  },
+  {
+   "term": "SI units",
+   "key": "/m58270--term-00003",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 106.82,
+   "printedTextMatches": true
+  },
+  {
+   "term": "English units",
+   "key": "/m58270--term-00004",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 79.96,
+   "printedTextMatches": true
+  },
+  {
+   "term": "base quantities",
+   "key": "/m58270--term-00005",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 253.55,
+   "printedTextMatches": true
+  },
+  {
+   "term": "base unit",
+   "key": "/m58270--term-00006",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 240.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "derived quantity",
+   "key": "/m58270--term-00007",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 199.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "derived units",
+   "key": "/m58270--term-00008",
+   "page": 21,
+   "method": "named term",
+   "nativeY": 105.83,
+   "printedTextMatches": true
+  },
+  {
+   "term": "second",
+   "key": "/m58270--term-00009",
+   "page": 22,
+   "method": "named term",
+   "nativeY": 392.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "meter",
+   "key": "/m58270--term-00010",
+   "page": 22,
+   "method": "named term",
+   "nativeY": 152.42,
+   "printedTextMatches": true
+  },
+  {
+   "term": "kilogram",
+   "key": "/m58270--term-00011",
+   "page": 23,
+   "method": "named term",
+   "nativeY": 294.68,
+   "printedTextMatches": true
+  },
+  {
+   "term": "metric system",
+   "key": "/m58270--term-00012",
+   "page": 24,
+   "method": "named term",
+   "nativeY": 730.03,
+   "printedTextMatches": true
+  },
+  {
+   "term": "conversion factor",
+   "key": "/m58271--term-00001",
+   "page": 26,
+   "method": "named term",
+   "nativeY": 429.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Mars Climate Orbiter",
+   "key": "/m58271--term-00002",
+   "page": 27,
+   "method": "named term",
+   "nativeY": 387.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dimension",
+   "key": "/m58272--term-00001",
+   "page": 28,
+   "method": "named term",
+   "nativeY": 591.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dimensionless",
+   "key": "/m58272--term-00002",
+   "page": 28,
+   "method": "named term",
+   "nativeY": 279.09,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dimensionally consistent",
+   "key": "/m58272--term-00003",
+   "page": 28,
+   "method": "named term",
+   "nativeY": 518.35,
+   "printedTextMatches": true
+  },
+  {
+   "term": "estimation",
+   "key": "/m58273--term-00001",
+   "page": 31,
+   "method": "named term",
+   "nativeY": 447.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "accuracy",
+   "key": "/m58274--term-00001",
+   "page": 34,
+   "method": "named term",
+   "nativeY": 643.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "precision",
+   "key": "/m58274--term-00002",
+   "page": 34,
+   "method": "named term",
+   "nativeY": 612.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "uncertainty",
+   "key": "/m58274--term-00003",
+   "page": 35,
+   "method": "named term",
+   "nativeY": 294.39,
+   "printedTextMatches": true
+  },
+  {
+   "term": "discrepancy",
+   "key": "/m58274--term-00004",
+   "page": 35,
+   "method": "named term",
+   "nativeY": 280.96,
+   "printedTextMatches": true
+  },
+  {
+   "term": "percent uncertainty",
+   "key": "/m58274--term-00005",
+   "page": 36,
+   "method": "named term",
+   "nativeY": 703.17,
+   "printedTextMatches": true
+  },
+  {
+   "term": "method of adding percents",
+   "key": "/m58274--term-00006",
+   "page": 36,
+   "method": "named term",
+   "nativeY": 459.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "significant figures",
+   "key": "/m58274--term-00007",
+   "page": 37,
+   "method": "named term",
+   "nativeY": 657.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "scalar quantity",
+   "key": "/m58277--term-00001",
+   "page": 50,
+   "method": "named term",
+   "nativeY": 405.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "scalar",
+   "key": "/m58277--term-00002",
+   "page": 50,
+   "method": "named term",
+   "nativeY": 378.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vector quantities",
+   "key": "/m58277--term-00003",
+   "page": 50,
+   "method": "named term",
+   "nativeY": 466.02,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vectors",
+   "key": "/m58277--term-00004",
+   "page": 50,
+   "method": "named term",
+   "nativeY": 412.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "displacement",
+   "key": "/m58277--term-00005",
+   "page": 51,
+   "method": "named term",
+   "nativeY": 309.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "magnitude",
+   "key": "/m58277--term-00006",
+   "page": 51,
+   "method": "named term",
+   "nativeY": 253.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "antiparallel",
+   "key": "/m58277--term-00007",
+   "page": 51,
+   "method": "named term",
+   "nativeY": 354.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "parallel vectors",
+   "key": "/m58277--term-00008",
+   "page": 51,
+   "method": "named term",
+   "nativeY": 297.28,
+   "printedTextMatches": true
+  },
+  {
+   "term": "orthogonal vectors",
+   "key": "/m58277--term-00009",
+   "page": 52,
+   "method": "named term",
+   "nativeY": 699.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vector equation",
+   "key": "/m58277--term-00010",
+   "page": 52,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "scalar equation",
+   "key": "/m58277--term-00011",
+   "page": 52,
+   "method": "named term",
+   "nativeY": 493.52,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vector sum",
+   "key": "/m58277--term-00012",
+   "page": 53,
+   "method": "named term",
+   "nativeY": 111.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "resultant vector",
+   "key": "/m58277--term-00013",
+   "page": 53,
+   "method": "named term",
+   "nativeY": 453.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "difference of two vectors",
+   "key": "/m58277--term-00014",
+   "page": 53,
+   "method": "named term",
+   "nativeY": 275.96,
+   "printedTextMatches": true
+  },
+  {
+   "term": "commutative",
+   "key": "/m58277--term-00015",
+   "page": 54,
+   "method": "named term",
+   "nativeY": 111.63,
+   "printedTextMatches": true
+  },
+  {
+   "term": "associative",
+   "key": "/m58277--term-00016",
+   "page": 54,
+   "method": "named term",
+   "nativeY": 441.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "distributive",
+   "key": "/m58277--term-00017",
+   "page": 54,
+   "method": "named term",
+   "nativeY": 397.92,
+   "printedTextMatches": true
+  },
+  {
+   "term": "unit vector",
+   "key": "/m58277--term-00018",
+   "page": 54,
+   "method": "named term",
+   "nativeY": 310.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "the parallelogram rule",
+   "key": "/m58277--term-00019",
+   "page": 55,
+   "method": "named term",
+   "nativeY": 92.68,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tail-to-head geometric construction",
+   "key": "/m58277--term-00020",
+   "page": 57,
+   "method": "named term",
+   "nativeY": 329.49,
+   "printedTextMatches": true
+  },
+  {
+   "term": "coordinate system",
+   "key": "/m58278--term-00001",
+   "page": 60,
+   "method": "named term",
+   "nativeY": 443.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vector components",
+   "key": "/m58278--term-00002",
+   "page": 60,
+   "method": "named term",
+   "nativeY": 657.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Unit vectors of the axes",
+   "key": "/m58278--term-00003",
+   "page": 60,
+   "method": "named term",
+   "nativeY": 422.42,
+   "printedTextMatches": true
+  },
+  {
+   "term": "scalar component",
+   "key": "/m58278--term-00004",
+   "page": 61,
+   "method": "named term",
+   "nativeY": 702.73,
+   "printedTextMatches": true
+  },
+  {
+   "term": "the component form of a vector",
+   "key": "/m58278--term-00005",
+   "page": 61,
+   "method": "named term",
+   "nativeY": 689.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "direction angle",
+   "key": "/m58278--term-00006",
+   "page": 63,
+   "method": "named term",
+   "nativeY": 721.48,
+   "printedTextMatches": true
+  },
+  {
+   "term": "polar coordinate system",
+   "key": "/m58278--term-00007",
+   "page": 65,
+   "method": "named term",
+   "nativeY": 441.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "polar coordinates",
+   "key": "/m58278--term-00008",
+   "page": 65,
+   "method": "named term",
+   "nativeY": 396.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "radial coordinate",
+   "key": "/m58278--term-00009",
+   "page": 65,
+   "method": "named term",
+   "nativeY": 383.42,
+   "printedTextMatches": true
+  },
+  {
+   "term": "null vector",
+   "key": "/m58279--term-00001",
+   "page": 68,
+   "method": "named term",
+   "nativeY": 648.34,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equal vectors",
+   "key": "/m58279--term-00002",
+   "page": 68,
+   "method": "named term",
+   "nativeY": 599.04,
+   "printedTextMatches": true
+  },
+  {
+   "term": "scalar product",
+   "key": "/m58280--term-00001",
+   "page": 75,
+   "method": "named term",
+   "nativeY": 667.54,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dot product",
+   "key": "/m58280--term-00002",
+   "page": 75,
+   "method": "named term",
+   "nativeY": 601.18,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angle between two vectors",
+   "key": "/m58280--term-00003",
+   "page": 77,
+   "method": "named term",
+   "nativeY": 680.63,
+   "printedTextMatches": true
+  },
+  {
+   "term": "vector product",
+   "key": "/m58280--term-00004",
+   "page": 78,
+   "method": "named term",
+   "nativeY": 719.37,
+   "printedTextMatches": true
+  },
+  {
+   "term": "cross product",
+   "key": "/m58280--term-00005",
+   "page": 78,
+   "method": "named term",
+   "nativeY": 703.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "anticommutative property",
+   "key": "/m58280--term-00006",
+   "page": 79,
+   "method": "named term",
+   "nativeY": 459.92,
+   "printedTextMatches": true
+  },
+  {
+   "term": "corkscrew right-hand rule",
+   "key": "/m58280--term-00007",
+   "page": 79,
+   "method": "named term",
+   "nativeY": 389.55,
+   "printedTextMatches": true
+  },
+  {
+   "term": "kinematics",
+   "key": "/m58281--term-00001",
+   "page": 97,
+   "method": "named term",
+   "nativeY": 264.76,
+   "printedTextMatches": true
+  },
+  {
+   "term": "position",
+   "key": "/m58282--term-00001",
+   "page": 98,
+   "method": "named term",
+   "nativeY": 407.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "frame of reference",
+   "key": "/m58282--term-00002",
+   "page": 98,
+   "method": "named term",
+   "nativeY": 367.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "displacement",
+   "key": "/m58282--term-00003",
+   "page": 98,
+   "method": "named term",
+   "nativeY": 447.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "total displacement",
+   "key": "/m58282--term-00004",
+   "page": 99,
+   "method": "named term",
+   "nativeY": 411.69,
+   "printedTextMatches": true
+  },
+  {
+   "term": "distance traveled",
+   "key": "/m58282--term-00005",
+   "page": 99,
+   "method": "named term",
+   "nativeY": 469.4,
+   "printedTextMatches": true
+  },
+  {
+   "term": "average velocity",
+   "key": "/m58282--term-00006",
+   "page": 99,
+   "method": "named term",
+   "nativeY": 287.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elapsed time",
+   "key": "/m58282--term-00007",
+   "page": 99,
+   "method": "named term",
+   "nativeY": 234.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous velocity",
+   "key": "/m58283--term-00001",
+   "page": 102,
+   "method": "named term",
+   "nativeY": 376.86,
+   "printedTextMatches": true
+  },
+  {
+   "term": "average speed",
+   "key": "/m58283--term-00002",
+   "page": 103,
+   "method": "named term",
+   "nativeY": 411.46,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous speed",
+   "key": "/m58283--term-00003",
+   "page": 103,
+   "method": "named term",
+   "nativeY": 217.17,
+   "printedTextMatches": true
+  },
+  {
+   "term": "average acceleration",
+   "key": "/m58284--term-00001",
+   "page": 106,
+   "method": "named term",
+   "nativeY": 77.48,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous acceleration",
+   "key": "/m58284--term-00002",
+   "page": 108,
+   "method": "named term",
+   "nativeY": 382.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "two-body pursuit problems",
+   "key": "/m58285--term-00001",
+   "page": 111,
+   "method": "named term",
+   "nativeY": 452.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "two-body pursuit problem",
+   "key": "/m58285--term-00002",
+   "page": 117,
+   "method": "named term",
+   "nativeY": 158.83,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Galileo",
+   "key": "/m58286--term-00001",
+   "page": 119,
+   "method": "named term",
+   "nativeY": 241.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "air resistance",
+   "key": "/m58286--term-00002",
+   "page": 119,
+   "method": "named term",
+   "nativeY": 143.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "free fall",
+   "key": "/m58286--term-00003",
+   "page": 119,
+   "method": "named term",
+   "nativeY": 508.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "acceleration due to gravity",
+   "key": "/m58286--term-00004",
+   "page": 119,
+   "method": "named term",
+   "nativeY": 481.44,
+   "printedTextMatches": true
+  },
+  {
+   "term": "position vector",
+   "key": "/m58289--term-00001",
+   "page": 138,
+   "method": "named term",
+   "nativeY": 317.15,
+   "printedTextMatches": true
+  },
+  {
+   "term": "displacement vector",
+   "key": "/m58289--term-00002",
+   "page": 138,
+   "method": "named term",
+   "nativeY": 447.65,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Brownian motion",
+   "key": "/m58289--term-00003",
+   "page": 140,
+   "method": "named term",
+   "nativeY": 244.81,
+   "printedTextMatches": true
+  },
+  {
+   "term": "velocity vector",
+   "key": "/m58289--term-00004",
+   "page": 141,
+   "method": "named term",
+   "nativeY": 547.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "acceleration vector",
+   "key": "/m58290--term-00001",
+   "page": 143,
+   "method": "named term",
+   "nativeY": 473.87,
+   "printedTextMatches": true
+  },
+  {
+   "term": "trajectory",
+   "key": "/m58291--term-00001",
+   "page": 147,
+   "method": "named term",
+   "nativeY": 424.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "projectile motion",
+   "key": "/m58291--term-00002",
+   "page": 147,
+   "method": "named term",
+   "nativeY": 532.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "time of flight",
+   "key": "/m58291--term-00003",
+   "page": 151,
+   "method": "named term",
+   "nativeY": 164.2,
+   "printedTextMatches": true
+  },
+  {
+   "term": "trajectory",
+   "key": "/m58291--term-00004",
+   "page": 152,
+   "method": "named term",
+   "nativeY": 658.88,
+   "printedTextMatches": true
+  },
+  {
+   "term": "range",
+   "key": "/m58291--term-00005",
+   "page": 152,
+   "method": "named term",
+   "nativeY": 372.04,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centripetal acceleration",
+   "key": "/m58292--term-00001",
+   "page": 156,
+   "method": "named term",
+   "nativeY": 440.61,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular frequency",
+   "key": "/m58292--term-00002",
+   "page": 157,
+   "method": "named term",
+   "nativeY": 512.76,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tangential acceleration",
+   "key": "/m58292--term-00003",
+   "page": 158,
+   "method": "named term",
+   "nativeY": 538.02,
+   "printedTextMatches": true
+  },
+  {
+   "term": "total acceleration",
+   "key": "/m58292--term-00004",
+   "page": 158,
+   "method": "named term",
+   "nativeY": 426.42,
+   "printedTextMatches": true
+  },
+  {
+   "term": "reference frame",
+   "key": "/m58293--term-00001",
+   "page": 160,
+   "method": "named term",
+   "nativeY": 354.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "relative velocity",
+   "key": "/m58293--term-00002",
+   "page": 160,
+   "method": "named term",
+   "nativeY": 480.97,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dynamics",
+   "key": "/m58295--term-00001",
+   "page": 176,
+   "method": "named term",
+   "nativeY": 488.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton",
+   "key": "/m58295--term-00002",
+   "page": 176,
+   "method": "named term",
+   "nativeY": 475.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "force",
+   "key": "/m58295--term-00003",
+   "page": 176,
+   "method": "named term",
+   "nativeY": 331.36,
+   "printedTextMatches": true
+  },
+  {
+   "term": "free-body diagram",
+   "key": "/m58295--term-00004",
+   "page": 177,
+   "method": "named term",
+   "nativeY": 522.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "external force",
+   "key": "/m58295--term-00005",
+   "page": 177,
+   "method": "named term",
+   "nativeY": 454.98,
+   "printedTextMatches": true
+  },
+  {
+   "term": "restoring force",
+   "key": "/m58295--term-00006",
+   "page": 177,
+   "method": "named term",
+   "nativeY": 172.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "contact forces",
+   "key": "/m58295--term-00007",
+   "page": 178,
+   "method": "named term",
+   "nativeY": 436.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "field forces",
+   "key": "/m58295--term-00008",
+   "page": 178,
+   "method": "named term",
+   "nativeY": 436.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "newton",
+   "key": "/m58295--term-00009",
+   "page": 178,
+   "method": "named term",
+   "nativeY": 59.69,
+   "printedTextMatches": true
+  },
+  {
+   "term": "net external force",
+   "key": "/m58295--term-00010",
+   "page": 179,
+   "method": "named term",
+   "nativeY": 519.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton’s first law",
+   "key": "/m58296--term-00001",
+   "page": 180,
+   "method": "named term",
+   "nativeY": 529.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inertia",
+   "key": "/m58296--term-00002",
+   "page": 181,
+   "method": "named term",
+   "nativeY": 605.16,
+   "printedTextMatches": true
+  },
+  {
+   "term": "law of inertia",
+   "key": "/m58296--term-00003",
+   "page": 181,
+   "method": "named term",
+   "nativeY": 578.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inertial reference frame",
+   "key": "/m58296--term-00004",
+   "page": 181,
+   "method": "named term",
+   "nativeY": 240.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equilibrium",
+   "key": "/m58296--term-00005",
+   "page": 181,
+   "method": "named term",
+   "nativeY": 412.39,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton’s second law",
+   "key": "/m58297--term-00001",
+   "page": 184,
+   "method": "named term",
+   "nativeY": 364.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "momentum",
+   "key": "/m58297--term-00002",
+   "page": 189,
+   "method": "named term",
+   "nativeY": 146.93,
+   "printedTextMatches": true
+  },
+  {
+   "term": "weight",
+   "key": "/m58298--term-00001",
+   "page": 190,
+   "method": "named term",
+   "nativeY": 232.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "free fall",
+   "key": "/m58298--term-00002",
+   "page": 190,
+   "method": "named term",
+   "nativeY": 501.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton’s third law",
+   "key": "/m58299--term-00001",
+   "page": 192,
+   "method": "named term",
+   "nativeY": 535.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "thrust",
+   "key": "/m58299--term-00002",
+   "page": 193,
+   "method": "named term",
+   "nativeY": 411.78,
+   "printedTextMatches": true
+  },
+  {
+   "term": "normal force",
+   "key": "/m58300--term-00001",
+   "page": 197,
+   "method": "named term",
+   "nativeY": 355.18,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tension",
+   "key": "/m58300--term-00002",
+   "page": 199,
+   "method": "named term",
+   "nativeY": 517.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fictitious forces",
+   "key": "/m58300--term-00003",
+   "page": 203,
+   "method": "named term",
+   "nativeY": 406.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton’s laws of motion",
+   "key": "/m58303--term-00001",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "icstrategiesthatareusefulinapplying",
+   "contextAfter": "onceyouidentifythephysicalprinciple",
+   "candidates": [
+    [
+     80,
+     224,
+     733
+    ],
+    [
+     41,
+     224,
+     1131
+    ],
+    [
+     9,
+     231,
+     1241
+    ],
+    [
+     9,
+     224,
+     2495
+    ]
+   ],
+   "page": 224,
+   "method": "context",
+   "occ": 733,
+   "printedTextMatches": true
+  },
+  {
+   "term": "free-body diagram",
+   "key": "/m58303--term-00002",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "minethesystemofinteresttheresultisa",
+   "contextAfter": "thatisessentialtosolvingtheproblem",
+   "candidates": [
+    [
+     74,
+     224,
+     1327
+    ],
+    [
+     25,
+     225,
+     356
+    ],
+    [
+     23,
+     228,
+     2467
+    ],
+    [
+     20,
+     226,
+     50
+    ]
+   ],
+   "page": 224,
+   "method": "context",
+   "occ": 1327,
+   "printedTextMatches": true
+  },
+  {
+   "term": "particle equilibrium",
+   "key": "/m58303--term-00003",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "diagramstosolveadditionalproblemsin",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     225,
+     2360
+    ],
+    [
+     10,
+     225,
+     1711
+    ],
+    [
+     4,
+     225,
+     1823
+    ]
+   ],
+   "page": 225,
+   "method": "context",
+   "occ": 2360,
+   "printedTextMatches": true
+  },
+  {
+   "term": "particle acceleration",
+   "key": "/m58303--term-00004",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "nequilibriumwenowturnourattentionto",
+   "contextAfter": "problemswhicharetheresultofanonzero",
+   "candidates": [
+    [
+     80,
+     227,
+     96
+    ],
+    [
+     7,
+     225,
+     1774
+    ],
+    [
+     2,
+     227,
+     0
+    ]
+   ],
+   "page": 227,
+   "method": "context",
+   "occ": 96,
+   "printedTextMatches": true
+  },
+  {
+   "term": "drag force",
+   "key": "/m58303--term-00005",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "",
+   "contextAfter": "opposesthemotionoftheobjectsincethe",
+   "candidates": [
+    [
+     40,
+     227,
+     616
+    ],
+    [
+     11,
+     227,
+     697
+    ],
+    [
+     9,
+     227,
+     504
+    ],
+    [
+     5,
+     228,
+     358
+    ]
+   ],
+   "page": 227,
+   "method": "context",
+   "occ": 616,
+   "printedTextMatches": true
+  },
+  {
+   "term": "normal force",
+   "key": "/m58303--term-00006",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "wediscussedthe",
+   "contextAfter": "whichisacontactforcethatactsnormalt",
+   "candidates": [
+    [
+     54,
+     228,
+     880
+    ],
+    [
+     6,
+     228,
+     1040
+    ]
+   ],
+   "page": 228,
+   "method": "context",
+   "occ": 880,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elevator",
+   "key": "/m58303--term-00007",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "bathroomscaleifyoustoodonitduringan",
+   "contextAfter": "ridewillyouseeavaluegreaterthanyour",
+   "candidates": [
+    [
+     80,
+     228,
+     1225
+    ],
+    [
+     18,
+     228,
+     1691
+    ],
+    [
+     18,
+     228,
+     1502
+    ],
+    [
+     18,
+     228,
+     1426
+    ]
+   ],
+   "page": 228,
+   "method": "context",
+   "occ": 1225,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Atwood machine",
+   "key": "/m58303--term-00008",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "",
+   "contextAfter": "whichconsistsofaroperunningoverapul",
+   "candidates": [
+    [
+     40,
+     231,
+     84
+    ],
+    [
+     3,
+     231,
+     1218
+    ],
+    [
+     2,
+     231,
+     2061
+    ],
+    [
+     2,
+     231,
+     1063
+    ]
+   ],
+   "page": 231,
+   "method": "context",
+   "occ": 84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "kinematics",
+   "key": "/m58303--term-00009",
+   "moduleRange": [
+    224,
+    234
+   ],
+   "contextBefore": "eforcesproduceaccelerationsatopicof",
+   "contextAfter": "andhencetherelevanceofearlierchapte",
+   "candidates": [
+    [
+     77,
+     231,
+     1554
+    ],
+    [
+     16,
+     234,
+     928
+    ],
+    [
+     8,
+     224,
+     178
+    ],
+    [
+     7,
+     231,
+     1263
+    ]
+   ],
+   "page": 231,
+   "method": "context",
+   "occ": 1554,
+   "printedTextMatches": true
+  },
+  {
+   "term": "friction",
+   "key": "/m58304--term-00001",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "thebasicdefinitionof",
+   "contextAfter": "isrelativelysimpletostate",
+   "candidates": [
+    [
+     45,
+     236,
+     637
+    ],
+    [
+     16,
+     236,
+     670
+    ],
+    [
+     14,
+     236,
+     609
+    ],
+    [
+     13,
+     236,
+     678
+    ]
+   ],
+   "page": 236,
+   "method": "context",
+   "occ": 637,
+   "printedTextMatches": true
+  },
+  {
+   "term": "static friction",
+   "key": "/m58304--term-00002",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "rthenthefrictionbetweenthemiscalled",
+   "contextAfter": "iftwosystemsareincontactandmovingre",
+   "candidates": [
+    [
+     80,
+     236,
+     1349
+    ],
+    [
+     14,
+     236,
+     1165
+    ],
+    [
+     12,
+     244,
+     456
+    ],
+    [
+     12,
+     237,
+     971
+    ]
+   ],
+   "page": 236,
+   "method": "context",
+   "occ": 1349,
+   "printedTextMatches": true
+  },
+  {
+   "term": "kinetic friction",
+   "key": "/m58304--term-00003",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "rthenthefrictionbetweenthemiscalled",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     236,
+     1450
+    ],
+    [
+     40,
+     236,
+     1046
+    ],
+    [
+     16,
+     236,
+     1243
+    ],
+    [
+     9,
+     241,
+     1075
+    ]
+   ]
+  },
+  {
+   "term": "coefficient of static friction",
+   "key": "/m58304--term-00004",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "and",
+   "candidates": [
+    [
+     8,
+     237,
+     496
+    ],
+    [
+     6,
+     239,
+     456
+    ],
+    [
+     5,
+     241,
+     1546
+    ],
+    [
+     4,
+     237,
+     1575
+    ]
+   ]
+  },
+  {
+   "term": "coefficient of kinetic friction",
+   "key": "/m58304--term-00005",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "",
+   "candidates": [
+    [
+     5,
+     237,
+     864
+    ],
+    [
+     3,
+     244,
+     1219
+    ],
+    [
+     3,
+     244,
+     1066
+    ],
+    [
+     3,
+     242,
+     1211
+    ]
+   ]
+  },
+  {
+   "term": "artificial joint",
+   "key": "/m58304--term-00006",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "edorarthriticjointcanbereplacedbyan",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     238,
+     1119
+    ]
+   ],
+   "page": 238,
+   "method": "context",
+   "occ": 1119,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inclined plane",
+   "key": "/m58304--term-00007",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "eralizetheslopingsurfaceandcallitan",
+   "contextAfter": "butthenpretendthatthesurfaceisflatl",
+   "candidates": [
+    [
+     80,
+     240,
+     766
+    ],
+    [
+     12,
+     241,
+     613
+    ],
+    [
+     10,
+     241,
+     794
+    ],
+    [
+     7,
+     241,
+     918
+    ]
+   ],
+   "page": 240,
+   "method": "context",
+   "occ": 766,
+   "printedTextMatches": true
+  },
+  {
+   "term": "shear stress",
+   "key": "/m58304--term-00008",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "anbemeasuredandisfoundtoberelatedto",
+   "contextAfter": "whichisdiscussedin",
+   "candidates": [
+    [
+     58,
+     242,
+     663
+    ],
+    [
+     6,
+     242,
+     813
+    ],
+    [
+     5,
+     242,
+     736
+    ]
+   ],
+   "page": 242,
+   "method": "context",
+   "occ": 663,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centripetal acceleration",
+   "key": "/m58305--term-00001",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "centrallydirectedaccelerationcalled",
+   "contextAfter": "isgivenbytheformula",
+   "candidates": [
+    [
+     59,
+     246,
+     516
+    ],
+    [
+     15,
+     246,
+     1418
+    ],
+    [
+     8,
+     246,
+     1285
+    ],
+    [
+     8,
+     246,
+     93
+    ]
+   ],
+   "page": 246,
+   "method": "context",
+   "occ": 516,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centripetal force",
+   "key": "/m58305--term-00002",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "usinguniformcircularmotioniscalleda",
+   "contextAfter": "thedirectionofacentripetalforceisto",
+   "candidates": [
+    [
+     80,
+     246,
+     1187
+    ],
+    [
+     21,
+     246,
+     1661
+    ],
+    [
+     20,
+     249,
+     630
+    ],
+    [
+     19,
+     246,
+     2040
+    ]
+   ],
+   "page": 246,
+   "method": "context",
+   "occ": 1187,
+   "printedTextMatches": true
+  },
+  {
+   "term": "banked curve",
+   "key": "/m58305--term-00003",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "letusnowconsider",
+   "contextAfter": "",
+   "candidates": [
+    [
+     16,
+     247,
+     2064
+    ],
+    [
+     3,
+     248,
+     2407
+    ],
+    [
+     3,
+     248,
+     165
+    ],
+    [
+     3,
+     248,
+     11
+    ]
+   ],
+   "page": 247,
+   "method": "context",
+   "occ": 2064,
+   "printedTextMatches": true
+  },
+  {
+   "term": "ideal banking",
+   "key": "/m58305--term-00004",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "for",
+   "contextAfter": "thenetexternalforceequalsthehorizon",
+   "candidates": [
+    [
+     43,
+     248,
+     273
+    ]
+   ],
+   "page": 248,
+   "method": "context",
+   "occ": 273,
+   "printedTextMatches": true
+  },
+  {
+   "term": "noninertial frame of reference",
+   "key": "/m58305--term-00005",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "thecarisa",
+   "contextAfter": "becauseitisacceleratedtothesidethef",
+   "candidates": [
+    [
+     49,
+     250,
+     530
+    ],
+    [
+     9,
+     250,
+     1481
+    ]
+   ],
+   "page": 250,
+   "method": "context",
+   "occ": 530,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inertial force",
+   "key": "/m58305--term-00006",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "etotheleftsensedbycarpassengersisan",
+   "contextAfter": "havingnophysicaloriginitisduepurely",
+   "candidates": [
+    [
+     80,
+     250,
+     630
+    ],
+    [
+     9,
+     251,
+     824
+    ],
+    [
+     8,
+     249,
+     732
+    ],
+    [
+     7,
+     252,
+     1262
+    ]
+   ],
+   "page": 250,
+   "method": "context",
+   "occ": 630,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centrifugal force",
+   "key": "/m58305--term-00007",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "throwyouoffthisisoftenreferredtoasa",
+   "contextAfter": "nottobeconfusedwithcentripetalforce",
+   "candidates": [
+    [
+     80,
+     250,
+     1576
+    ],
+    [
+     15,
+     250,
+     1843
+    ],
+    [
+     15,
+     250,
+     1755
+    ],
+    [
+     6,
+     250,
+     2293
+    ]
+   ],
+   "page": 250,
+   "method": "context",
+   "occ": 1576,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centrifuge",
+   "key": "/m58305--term-00008",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "a",
+   "contextAfter": "spinsasampleveryrapidlyasmentionede",
+   "candidates": [
+    [
+     41,
+     251,
+     1
+    ],
+    [
+     5,
+     250,
+     2702
+    ],
+    [
+     5,
+     246,
+     1129
+    ],
+    [
+     3,
+     250,
+     2542
+    ]
+   ],
+   "page": 251,
+   "method": "context",
+   "occ": 1,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Coriolis force",
+   "key": "/m58305--term-00009",
+   "moduleRange": [
+    246,
+    253
+   ],
+   "contextBefore": "ightbyusinganinertialforcecalledthe",
+   "contextAfter": "whichcausestheballtocurvetotheright",
+   "candidates": [
+    [
+     80,
+     251,
+     846
+    ],
+    [
+     18,
+     252,
+     1170
+    ],
+    [
+     14,
+     251,
+     1453
+    ],
+    [
+     13,
+     252,
+     1692
+    ]
+   ],
+   "page": 251,
+   "method": "context",
+   "occ": 846,
+   "printedTextMatches": true
+  },
+  {
+   "term": "drag force",
+   "key": "/m58306--term-00001",
+   "moduleRange": [
+    253,
+    263
+   ],
+   "contextBefore": "likefrictionthe",
+   "contextAfter": "alwaysopposesthemotionofanobjectunl",
+   "candidates": [
+    [
+     55,
+     253,
+     625
+    ],
+    [
+     33,
+     259,
+     261
+    ],
+    [
+     20,
+     253,
+     600
+    ],
+    [
+     18,
+     259,
+     342
+    ]
+   ],
+   "page": 253,
+   "method": "context",
+   "occ": 625,
+   "printedTextMatches": true
+  },
+  {
+   "term": "drag coefficient",
+   "key": "/m58306--term-00002",
+   "moduleRange": [
+    253,
+    263
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "",
+   "candidates": [
+    [
+     5,
+     253,
+     1638
+    ],
+    [
+     5,
+     253,
+     1109
+    ],
+    [
+     3,
+     260,
+     1094
+    ],
+    [
+     3,
+     256,
+     1198
+    ]
+   ]
+  },
+  {
+   "term": "wind tunnel",
+   "key": "/m58306--term-00003",
+   "moduleRange": [
+    253,
+    263
+   ],
+   "contextBefore": "inedempiricallyusuallywiththeuseofa",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     253,
+     1950
+    ],
+    [
+     2,
+     254,
+     42
+    ]
+   ],
+   "page": 253,
+   "method": "context",
+   "occ": 1950,
+   "printedTextMatches": true
+  },
+  {
+   "term": "terminal velocity",
+   "key": "/m58306--term-00004",
+   "moduleRange": [
+    253,
+    263
+   ],
+   "contextBefore": "tandwesaythatthepersonhasreachedhis",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     255,
+     78
+    ],
+    [
+     7,
+     256,
+     2421
+    ],
+    [
+     6,
+     256,
+     298
+    ],
+    [
+     5,
+     257,
+     255
+    ]
+   ],
+   "page": 255,
+   "method": "context",
+   "occ": 78,
+   "printedTextMatches": true
+  },
+  {
+   "term": "work",
+   "key": "/m58719--term-00001",
+   "moduleRange": [
+    277,
+    285
+   ],
+   "contextBefore": "inphysics",
+   "contextAfter": "isdoneonanobjectwhenenergyistransfe",
+   "candidates": [
+    [
+     49,
+     278,
+     134
+    ],
+    [
+     16,
+     279,
+     1185
+    ],
+    [
+     12,
+     281,
+     1178
+    ],
+    [
+     12,
+     281,
+     582
+    ]
+   ],
+   "page": 278,
+   "method": "context",
+   "occ": 134,
+   "printedTextMatches": true
+  },
+  {
+   "term": "joule",
+   "key": "/m58719--term-00002",
+   "moduleRange": [
+    277,
+    285
+   ],
+   "contextBefore": "thiscombinationiscalleda",
+   "contextAfter": "forhistoricalreasonsthatwewillmenti",
+   "candidates": [
+    [
+     64,
+     278,
+     2506
+    ],
+    [
+     8,
+     279,
+     1400
+    ],
+    [
+     7,
+     285,
+     2004
+    ]
+   ],
+   "page": 278,
+   "method": "context",
+   "occ": 2506,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Hooke’s law",
+   "key": "/m58719--term-00003",
+   "moduleRange": [
+    277,
+    285
+   ],
+   "contextBefore": "erfectlyelasticspringwhichsatisfies",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     283,
+     205
+    ]
+   ],
+   "page": 283,
+   "method": "context",
+   "occ": 205,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bungee cord",
+   "key": "/m58719--term-00004",
+   "moduleRange": [
+    277,
+    285
+   ],
+   "contextBefore": "a",
+   "contextAfter": "isessentiallyaverylongrubberbandtha",
+   "candidates": []
+  },
+  {
+   "term": "kinetic energy",
+   "key": "/m58308--term-00001",
+   "moduleRange": [
+    285,
+    287
+   ],
+   "contextBefore": "onduringtheeighteenthcenturythename",
+   "contextAfter": "wasgiventoenergyofmotion",
+   "candidates": [
+    [
+     64,
+     285,
+     847
+    ],
+    [
+     11,
+     287,
+     2235
+    ],
+    [
+     11,
+     287,
+     795
+    ],
+    [
+     11,
+     285,
+     2149
+    ]
+   ],
+   "page": 285,
+   "method": "context",
+   "occ": 847,
+   "printedTextMatches": true
+  },
+  {
+   "term": "net work",
+   "key": "/m58309--term-00001",
+   "moduleRange": [
+    287,
+    291
+   ],
+   "contextBefore": "yalltheforcesactingonaparticleorthe",
+   "contextAfter": "toseewhateffectithasontheparticlesm",
+   "candidates": [
+    [
+     80,
+     288,
+     602
+    ],
+    [
+     21,
+     288,
+     1284
+    ],
+    [
+     16,
+     288,
+     672
+    ],
+    [
+     12,
+     288,
+     1546
+    ]
+   ],
+   "page": 288,
+   "method": "context",
+   "occ": 602,
+   "printedTextMatches": true
+  },
+  {
+   "term": "work-energy theorem",
+   "key": "/m58309--term-00002",
+   "moduleRange": [
+    287,
+    291
+   ],
+   "contextBefore": "nergythisimportantresultiscalledthe",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     288,
+     1500
+    ],
+    [
+     14,
+     288,
+     1526
+    ],
+    [
+     10,
+     290,
+     1799
+    ],
+    [
+     10,
+     290,
+     1328
+    ]
+   ],
+   "page": 288,
+   "method": "context",
+   "occ": 1500,
+   "printedTextMatches": true
+  },
+  {
+   "term": "loop-the-loop",
+   "key": "/m58309--term-00003",
+   "moduleRange": [
+    287,
+    291
+   ],
+   "contextBefore": "",
+   "contextAfter": "ofradius",
+   "candidates": [
+    [
+     8,
+     289,
+     1693
+    ],
+    [
+     2,
+     290,
+     571
+    ],
+    [
+     2,
+     289,
+     1881
+    ],
+    [
+     2,
+     289,
+     1643
+    ]
+   ],
+   "page": 289,
+   "method": "context",
+   "occ": 1693,
+   "printedTextMatches": true
+  },
+  {
+   "term": "average power",
+   "key": "/m58310--term-00001",
+   "moduleRange": [
+    291,
+    301
+   ],
+   "contextBefore": "nvaryasafunctionoftimewefirstdefine",
+   "contextAfter": "astheworkdoneduringatimeintervaldiv",
+   "candidates": [
+    [
+     80,
+     292,
+     805
+    ],
+    [
+     23,
+     294,
+     21
+    ],
+    [
+     16,
+     292,
+     998
+    ],
+    [
+     12,
+     292,
+     1084
+    ]
+   ],
+   "page": 292,
+   "method": "context",
+   "occ": 805,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous power",
+   "key": "/m58310--term-00002",
+   "moduleRange": [
+    291,
+    301
+   ],
+   "contextBefore": "thenwecandefinethe",
+   "contextAfter": "frequentlyreferredtoasjustplain",
+   "candidates": [
+    [
+     49,
+     292,
+     890
+    ],
+    [
+     6,
+     292,
+     1120
+    ],
+    [
+     5,
+     301,
+     712
+    ],
+    [
+     5,
+     294,
+     203
+    ]
+   ],
+   "page": 292,
+   "method": "context",
+   "occ": 890,
+   "printedTextMatches": true
+  },
+  {
+   "term": "power",
+   "key": "/m58310--term-00003",
+   "moduleRange": [
+    291,
+    301
+   ],
+   "contextBefore": "frequentlyreferredtoasjustplain",
+   "contextAfter": "",
+   "candidates": [
+    [
+     31,
+     292,
+     944
+    ],
+    [
+     31,
+     292,
+     939
+    ],
+    [
+     30,
+     292,
+     949
+    ],
+    [
+     5,
+     296,
+     887
+    ]
+   ]
+  },
+  {
+   "term": "potential energy",
+   "key": "/m58312--term-00001",
+   "moduleRange": [
+    305,
+    313
+   ],
+   "contextBefore": "emthanitskineticenergywhichiscalled",
+   "contextAfter": "weconsidervariouspropertiesandtypes",
+   "candidates": [
+    [
+     80,
+     306,
+     635
+    ],
+    [
+     16,
+     311,
+     1269
+    ],
+    [
+     14,
+     307,
+     256
+    ],
+    [
+     13,
+     308,
+     686
+    ]
+   ],
+   "page": 306,
+   "method": "context",
+   "occ": 635,
+   "printedTextMatches": true
+  },
+  {
+   "term": "potential energy difference",
+   "key": "/m58312--term-00002",
+   "moduleRange": [
+    305,
+    313
+   ],
+   "contextBefore": "thisformulaexplicitlystatesa",
+   "contextAfter": "notjustanabsolutepotentialenergythe",
+   "candidates": [
+    [
+     68,
+     306,
+     1750
+    ],
+    [
+     19,
+     307,
+     1566
+    ],
+    [
+     18,
+     306,
+     1931
+    ],
+    [
+     8,
+     310,
+     51
+    ]
+   ],
+   "page": 306,
+   "method": "context",
+   "occ": 1750,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gravitational potential energy",
+   "key": "/m58312--term-00003",
+   "moduleRange": [
+    305,
+    313
+   ],
+   "contextBefore": "youcanseefromthisthatthe",
+   "contextAfter": "functionnearearthssurfaceis",
+   "candidates": [
+    [
+     51,
+     308,
+     1815
+    ],
+    [
+     20,
+     308,
+     794
+    ],
+    [
+     20,
+     306,
+     255
+    ],
+    [
+     13,
+     308,
+     2348
+    ]
+   ],
+   "page": 308,
+   "method": "context",
+   "occ": 1815,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic potential energy",
+   "key": "/m58312--term-00004",
+   "moduleRange": [
+    305,
+    313
+   ],
+   "contextBefore": "thereforewecandefinethedifferenceof",
+   "contextAfter": "foraspringforceasthenegativeofthewo",
+   "candidates": [
+    [
+     80,
+     309,
+     1277
+    ],
+    [
+     14,
+     310,
+     1099
+    ],
+    [
+     12,
+     309,
+     926
+    ],
+    [
+     9,
+     309,
+     1854
+    ]
+   ],
+   "page": 309,
+   "method": "context",
+   "occ": 1277,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bungee jumper",
+   "key": "/m58312--term-00005",
+   "moduleRange": [
+    305,
+    313
+   ],
+   "contextBefore": "a",
+   "contextAfter": "transformsgravitationalpotentialene",
+   "candidates": [
+    [
+     41,
+     310,
+     2176
+    ]
+   ],
+   "page": 310,
+   "method": "context",
+   "occ": 2176,
+   "printedTextMatches": true
+  },
+  {
+   "term": "conservative force",
+   "key": "/m58313--term-00001",
+   "moduleRange": [
+    313,
+    315
+   ],
+   "contextBefore": "ltoeachotherthisischaracteristicofa",
+   "contextAfter": "wedealtwithconservativeforcesinthep",
+   "candidates": [
+    [
+     80,
+     313,
+     696
+    ],
+    [
+     24,
+     313,
+     724
+    ],
+    [
+     19,
+     313,
+     1489
+    ],
+    [
+     18,
+     313,
+     195
+    ]
+   ],
+   "page": 313,
+   "method": "context",
+   "occ": 696,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Non-conservative forces",
+   "key": "/m58313--term-00002",
+   "moduleRange": [
+    313,
+    315
+   ],
+   "contextBefore": "whenthefootballplayercatchestheball",
+   "contextAfter": "andtheworkthattheydoarepathdependen",
+   "candidates": [
+    [
+     80,
+     313,
+     1066
+    ],
+    [
+     8,
+     315,
+     1263
+    ],
+    [
+     6,
+     314,
+     1552
+    ],
+    [
+     5,
+     313,
+     17
+    ]
+   ],
+   "page": 313,
+   "method": "context",
+   "occ": 1066,
+   "printedTextMatches": true
+  },
+  {
+   "term": "exact differential",
+   "key": "/m58313--term-00003",
+   "moduleRange": [
+    313,
+    315
+   ],
+   "contextBefore": "isan",
+   "contextAfter": "thewaytheinfinitesimalnetworkwasequ",
+   "candidates": [
+    [
+     44,
+     313,
+     2281
+    ],
+    [
+     7,
+     314,
+     144
+    ],
+    [
+     6,
+     314,
+     294
+    ],
+    [
+     5,
+     315,
+     691
+    ]
+   ],
+   "page": 313,
+   "method": "context",
+   "occ": 2281,
+   "printedTextMatches": true
+  },
+  {
+   "term": "conserved quantity",
+   "key": "/m58314--term-00001",
+   "moduleRange": [
+    315,
+    320
+   ],
+   "contextBefore": "stroywaterhoweverinscientificusagea",
+   "contextAfter": "forasystemstaysconstantchangesbyade",
+   "candidates": [
+    [
+     80,
+     316,
+     1217
+    ],
+    [
+     7,
+     316,
+     722
+    ],
+    [
+     6,
+     316,
+     1357
+    ]
+   ],
+   "page": 316,
+   "method": "context",
+   "occ": 1217,
+   "printedTextMatches": true
+  },
+  {
+   "term": "mechanical energy",
+   "key": "/m58314--term-00002",
+   "moduleRange": [
+    315,
+    320
+   ],
+   "contextBefore": "tobethe",
+   "contextAfter": "oftheparticle",
+   "candidates": [
+    [
+     20,
+     316,
+     2028
+    ],
+    [
+     11,
+     316,
+     2891
+    ],
+    [
+     11,
+     316,
+     2080
+    ],
+    [
+     10,
+     319,
+     185
+    ]
+   ],
+   "page": 316,
+   "method": "context",
+   "occ": 2028,
+   "printedTextMatches": true
+  },
+  {
+   "term": "energy conservation",
+   "key": "/m58314--term-00003",
+   "moduleRange": [
+    315,
+    320
+   ],
+   "contextBefore": "thisstatementexpressestheconceptof",
+   "contextAfter": "foraclassicalparticleaslongastherei",
+   "candidates": [
+    [
+     74,
+     316,
+     2306
+    ],
+    [
+     18,
+     316,
+     3007
+    ],
+    [
+     12,
+     317,
+     1798
+    ],
+    [
+     6,
+     320,
+     850
+    ]
+   ],
+   "page": 316,
+   "method": "context",
+   "occ": 2306,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bar graphs of total energy",
+   "key": "/m58314--term-00004",
+   "moduleRange": [
+    315,
+    320
+   ],
+   "contextBefore": "",
+   "contextAfter": "initiallytheparticlehasallpotential",
+   "candidates": [
+    [
+     40,
+     318,
+     267
+    ]
+   ],
+   "page": 318,
+   "method": "context",
+   "occ": 267,
+   "printedTextMatches": true
+  },
+  {
+   "term": "potential energy diagram",
+   "key": "/m58315--term-00001",
+   "moduleRange": [
+    320,
+    324
+   ],
+   "contextBefore": "lenergyasafunctionofpositioncalleda",
+   "contextAfter": "thisismosteasilyaccomplishedforaone",
+   "candidates": [
+    [
+     80,
+     321,
+     344
+    ],
+    [
+     8,
+     322,
+     196
+    ],
+    [
+     7,
+     321,
+     2082
+    ],
+    [
+     6,
+     322,
+     1633
+    ]
+   ],
+   "page": 321,
+   "method": "context",
+   "occ": 344,
+   "printedTextMatches": true
+  },
+  {
+   "term": "turning point",
+   "key": "/m58315--term-00002",
+   "moduleRange": [
+    320,
+    324
+   ],
+   "contextBefore": "ata",
+   "contextAfter": "ofwhichtherearetwofortheelasticspri",
+   "candidates": [
+    [
+     43,
+     322,
+     512
+    ],
+    [
+     4,
+     322,
+     623
+    ],
+    [
+     4,
+     321,
+     1825
+    ]
+   ],
+   "page": 322,
+   "method": "context",
+   "occ": 512,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equilibrium point",
+   "key": "/m58315--term-00003",
+   "moduleRange": [
+    320,
+    324
+   ],
+   "contextBefore": "theaccelerationareallzerosothisisan",
+   "contextAfter": "thenegativeoftheslopeoneithersideof",
+   "candidates": [
+    [
+     80,
+     322,
+     1178
+    ],
+    [
+     11,
+     322,
+     2823
+    ],
+    [
+     10,
+     323,
+     298
+    ],
+    [
+     9,
+     322,
+     2508
+    ]
+   ],
+   "page": 322,
+   "method": "context",
+   "occ": 1178,
+   "printedTextMatches": true
+  },
+  {
+   "term": "thermal energy",
+   "key": "/m58661--term-00001",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "nergyfromtheserandommotionsiscalled",
+   "contextAfter": "becauseitisrelatedtothetemperatureo",
+   "candidates": [
+    [
+     80,
+     325,
+     934
+    ],
+    [
+     11,
+     327,
+     1340
+    ],
+    [
+     11,
+     326,
+     2152
+    ],
+    [
+     10,
+     327,
+     1797
+    ]
+   ],
+   "page": 325,
+   "method": "context",
+   "occ": 934,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Electrical energy",
+   "key": "/m58661--term-00002",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "",
+   "contextAfter": "isacommonformthatisconvertedtomanyo",
+   "candidates": [
+    [
+     40,
+     325,
+     1030
+    ],
+    [
+     4,
+     325,
+     1367
+    ],
+    [
+     3,
+     327,
+     3495
+    ],
+    [
+     3,
+     326,
+     963
+    ]
+   ],
+   "page": 325,
+   "method": "context",
+   "occ": 1030,
+   "printedTextMatches": true
+  },
+  {
+   "term": "chemical energy",
+   "key": "/m58661--term-00003",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "fuelssuchasgasolineandfoodhave",
+   "contextAfter": "whichispotentialenergyarisingfromth",
+   "candidates": [
+    [
+     70,
+     325,
+     1164
+    ],
+    [
+     10,
+     326,
+     419
+    ],
+    [
+     10,
+     325,
+     1234
+    ],
+    [
+     7,
+     326,
+     722
+    ]
+   ],
+   "page": 325,
+   "method": "context",
+   "occ": 1164,
+   "printedTextMatches": true
+  },
+  {
+   "term": "radiant energy",
+   "key": "/m58661--term-00004",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "onekindofelectromagneticradiationor",
+   "contextAfter": "whichalsoincludesradioinfraredultra",
+   "candidates": [
+    [
+     80,
+     325,
+     1502
+    ],
+    [
+     20,
+     327,
+     1769
+    ],
+    [
+     4,
+     326,
+     117
+    ]
+   ],
+   "page": 325,
+   "method": "context",
+   "occ": 1502,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Nuclear energy",
+   "key": "/m58661--term-00005",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "",
+   "contextAfter": "comesfromreactionsandprocessesthatc",
+   "candidates": [
+    [
+     40,
+     326,
+     0
+    ],
+    [
+     3,
+     327,
+     1414
+    ],
+    [
+     3,
+     327,
+     154
+    ],
+    [
+     3,
+     326,
+     2508
+    ]
+   ],
+   "page": 326,
+   "method": "context",
+   "occ": 0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "renewable",
+   "key": "/m58661--term-00006",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "betweentwomajortypesofenergysources",
+   "contextAfter": "and",
+   "candidates": [
+    [
+     43,
+     326,
+     1405
+    ],
+    [
+     28,
+     326,
+     1420
+    ],
+    [
+     14,
+     328,
+     609
+    ],
+    [
+     14,
+     327,
+     798
+    ]
+   ],
+   "page": 326,
+   "method": "context",
+   "occ": 1405,
+   "printedTextMatches": true
+  },
+  {
+   "term": "non-renewable",
+   "key": "/m58661--term-00007",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "and",
+   "contextAfter": "andfurtherdivideseachtypeintoafewmo",
+   "candidates": [
+    [
+     43,
+     326,
+     1417
+    ],
+    [
+     6,
+     327,
+     285
+    ],
+    [
+     5,
+     329,
+     2109
+    ],
+    [
+     5,
+     326,
+     1787
+    ]
+   ],
+   "page": 326,
+   "method": "context",
+   "occ": 1417,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fossil fuels",
+   "key": "/m58661--term-00008",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "portantnonrenewableenergysourcesare",
+   "contextAfter": "suchascoalpetroleumandnaturalgasthe",
+   "candidates": [
+    [
+     80,
+     326,
+     1901
+    ],
+    [
+     10,
+     327,
+     66
+    ],
+    [
+     8,
+     326,
+     2857
+    ],
+    [
+     7,
+     326,
+     2019
+    ]
+   ],
+   "page": 326,
+   "method": "context",
+   "occ": 1901,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Hydropower",
+   "key": "/m58661--term-00009",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "",
+   "contextAfter": "isproducedbyconvertingthegravitatio",
+   "candidates": [
+    [
+     40,
+     327,
+     870
+    ],
+    [
+     4,
+     327,
+     823
+    ]
+   ],
+   "page": 327,
+   "method": "context",
+   "occ": 870,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Wind power",
+   "key": "/m58661--term-00010",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "",
+   "contextAfter": "alsoconvertskineticenergyintoworkwh",
+   "candidates": [
+    [
+     40,
+     327,
+     1093
+    ],
+    [
+     2,
+     327,
+     833
+    ]
+   ],
+   "page": 327,
+   "method": "context",
+   "occ": 1093,
+   "printedTextMatches": true
+  },
+  {
+   "term": "geothermal",
+   "key": "/m58661--term-00011",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "nergyitwilltakeaverylongtimeforthis",
+   "contextAfter": "energytoescapeintospacesopeoplegene",
+   "candidates": [
+    [
+     80,
+     327,
+     1457
+    ],
+    [
+     10,
+     329,
+     2086
+    ],
+    [
+     9,
+     327,
+     842
+    ]
+   ],
+   "page": 327,
+   "method": "context",
+   "occ": 1457,
+   "printedTextMatches": true
+  },
+  {
+   "term": "solar power",
+   "key": "/m58661--term-00012",
+   "moduleRange": [
+    324,
+    334
+   ],
+   "contextBefore": "thesourceof",
+   "contextAfter": "isenergycarriedbytheelectromagnetic",
+   "candidates": [
+    [
+     51,
+     327,
+     1593
+    ],
+    [
+     9,
+     329,
+     2099
+    ],
+    [
+     7,
+     327,
+     860
+    ],
+    [
+     5,
+     327,
+     2101
+    ]
+   ],
+   "page": 327,
+   "method": "context",
+   "occ": 1593,
+   "printedTextMatches": true
+  },
+  {
+   "term": "momentum",
+   "key": "/m58318--term-00001",
+   "page": 340,
+   "method": "named term",
+   "nativeY": 510.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "impulse",
+   "key": "/m58319--term-00001",
+   "page": 341,
+   "method": "named term",
+   "nativeY": 339.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Barringer Crater",
+   "key": "/m58319--term-00002",
+   "page": 342,
+   "method": "named term",
+   "nativeY": 643.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "seatbelt",
+   "key": "/m58319--term-00003",
+   "page": 344,
+   "method": "named term",
+   "nativeY": 363.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "airbag",
+   "key": "/m58319--term-00004",
+   "page": 344,
+   "method": "named term",
+   "nativeY": 363.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "impulse-momentum theorem",
+   "key": "/m58319--term-00005",
+   "page": 345,
+   "method": "named term",
+   "nativeY": 408.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "iPhone",
+   "key": "/m58319--term-00006",
+   "page": 346,
+   "method": "named term",
+   "nativeY": 534.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "closed system",
+   "key": "/m58320--term-00001",
+   "page": 351,
+   "method": "named term",
+   "nativeY": 667.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Law of Conservation of Momentum",
+   "key": "/m58320--term-00002",
+   "page": 351,
+   "method": "named term",
+   "nativeY": 525.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "system",
+   "key": "/m58320--term-00003",
+   "page": 352,
+   "method": "named term",
+   "nativeY": 767.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Philae",
+   "key": "/m58320--term-00004",
+   "page": 355,
+   "method": "named term",
+   "nativeY": 540.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "explosion",
+   "key": "/m58321--term-00001",
+   "page": 357,
+   "method": "named term",
+   "nativeY": 741.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inelastic",
+   "key": "/m58321--term-00002",
+   "page": 357,
+   "method": "named term",
+   "nativeY": 471.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "perfectly inelastic",
+   "key": "/m58321--term-00003",
+   "page": 357,
+   "method": "named term",
+   "nativeY": 409.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic",
+   "key": "/m58321--term-00004",
+   "page": 357,
+   "method": "named term",
+   "nativeY": 150.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "deuteron",
+   "key": "/m58321--term-00005",
+   "page": 358,
+   "method": "named term",
+   "nativeY": 435.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Rutherford",
+   "key": "/m58321--term-00006",
+   "page": 361,
+   "method": "named term",
+   "nativeY": 284.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Geiger",
+   "key": "/m58321--term-00007",
+   "page": 361,
+   "method": "named term",
+   "nativeY": 270.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Marsden",
+   "key": "/m58321--term-00008",
+   "page": 361,
+   "method": "named term",
+   "nativeY": 257.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "external force",
+   "key": "/m58323--term-00001",
+   "page": 367,
+   "method": "named term",
+   "nativeY": 555.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "internal force",
+   "key": "/m58323--term-00002",
+   "page": 367,
+   "method": "named term",
+   "nativeY": 339.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "center of mass",
+   "key": "/m58323--term-00003",
+   "page": 369,
+   "method": "named term",
+   "nativeY": 390.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "linear mass density",
+   "key": "/m58323--term-00004",
+   "page": 372,
+   "method": "named term",
+   "nativeY": 153.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rocket equation",
+   "key": "/m58324--term-00001",
+   "page": 377,
+   "method": "named term",
+   "nativeY": 246.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rigid body",
+   "key": "/m58325--term-00001",
+   "page": 393,
+   "method": "named term",
+   "nativeY": 254.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular position",
+   "key": "/m58326--term-00001",
+   "page": 394,
+   "method": "named term",
+   "nativeY": 212.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular velocity",
+   "key": "/m58326--term-00002",
+   "page": 394,
+   "method": "named term",
+   "nativeY": 344.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous angular velocity",
+   "key": "/m58326--term-00003",
+   "page": 395,
+   "method": "named term",
+   "nativeY": 792.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "right-hand rule",
+   "key": "/m58326--term-00004",
+   "page": 395,
+   "method": "named term",
+   "nativeY": 312.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular acceleration",
+   "key": "/m58326--term-00005",
+   "page": 396,
+   "method": "named term",
+   "nativeY": 417.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "instantaneous angular acceleration",
+   "key": "/m58326--term-00006",
+   "page": 396,
+   "method": "named term",
+   "nativeY": 377.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "kinematics of rotational motion",
+   "key": "/m58327--term-00001",
+   "page": 400,
+   "method": "named term",
+   "nativeY": 774.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "centripetal acceleration",
+   "key": "/m58328--term-00001",
+   "page": 404,
+   "method": "named term",
+   "nativeY": 178.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tangential acceleration",
+   "key": "/m58328--term-00002",
+   "page": 404,
+   "method": "named term",
+   "nativeY": 613.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "total linear acceleration",
+   "key": "/m58328--term-00003",
+   "page": 404,
+   "method": "named term",
+   "nativeY": 475.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rotational kinetic energy",
+   "key": "/m58329--term-00001",
+   "page": 407,
+   "method": "named term",
+   "nativeY": 654.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "moment of inertia",
+   "key": "/m58329--term-00002",
+   "page": 408,
+   "method": "named term",
+   "nativeY": 709.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "flywheel",
+   "key": "/m58329--term-00003",
+   "page": 408,
+   "method": "named term",
+   "nativeY": 633.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "helicopter",
+   "key": "/m58329--term-00004",
+   "page": 410,
+   "method": "named term",
+   "nativeY": 284.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "boomerang",
+   "key": "/m58329--term-00005",
+   "page": 411,
+   "method": "named term",
+   "nativeY": 646.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "linear mass density",
+   "key": "/m58330--term-00001",
+   "page": 413,
+   "method": "named term",
+   "nativeY": 543.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "parallel axis",
+   "key": "/m58330--term-00002",
+   "page": 414,
+   "method": "named term",
+   "nativeY": 687.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "parallel-axis theorem",
+   "key": "/m58330--term-00003",
+   "page": 414,
+   "method": "named term",
+   "nativeY": 673.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "surface mass density",
+   "key": "/m58330--term-00004",
+   "page": 414,
+   "method": "named term",
+   "nativeY": 624.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "torque",
+   "key": "/m58331--term-00001",
+   "page": 418,
+   "method": "named term",
+   "nativeY": 747.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "lever arm",
+   "key": "/m58331--term-00002",
+   "page": 419,
+   "method": "named term",
+   "nativeY": 564.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton’s second law for rotation",
+   "key": "/m58332--term-00001",
+   "page": 422,
+   "method": "named term",
+   "nativeY": 261.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rotational dynamics",
+   "key": "/m58332--term-00002",
+   "page": 422,
+   "method": "named term",
+   "nativeY": 220.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rotational work",
+   "key": "/m58333--term-00001",
+   "page": 425,
+   "method": "named term",
+   "nativeY": 652.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rolling motion",
+   "key": "/m58335--term-00001",
+   "page": 446,
+   "method": "named term",
+   "nativeY": 408.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular momentum",
+   "key": "/m58336--term-00001",
+   "page": 452,
+   "method": "named term",
+   "nativeY": 155.9,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pulsar",
+   "key": "/m58336--term-00002",
+   "page": 471,
+   "method": "named term",
+   "nativeY": 525.15,
+   "printedTextMatches": true
+  },
+  {
+   "term": "law of conservation of angular momentum",
+   "key": "/m58337--term-00001",
+   "page": 459,
+   "method": "named term",
+   "nativeY": 365.46,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Molniya orbit",
+   "key": "/m58337--term-00002",
+   "page": 472,
+   "method": "named term",
+   "nativeY": 750.01,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gyroscope",
+   "key": "/m58338--term-00001",
+   "page": 463,
+   "method": "named term",
+   "nativeY": 591.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "precession",
+   "key": "/m58338--term-00002",
+   "page": 463,
+   "method": "named term",
+   "nativeY": 426.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equilibrium",
+   "key": "/m58340--term-00001",
+   "page": 478,
+   "method": "named term",
+   "nativeY": 561.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "static equilibrium",
+   "key": "/m58340--term-00002",
+   "page": 478,
+   "method": "named term",
+   "nativeY": 494.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pivot point",
+   "key": "/m58340--term-00003",
+   "page": 479,
+   "method": "named term",
+   "nativeY": 91.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "center of gravity",
+   "key": "/m58340--term-00004",
+   "page": 480,
+   "method": "named term",
+   "nativeY": 388.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gravitational torque",
+   "key": "/m58340--term-00005",
+   "page": 480,
+   "method": "named term",
+   "nativeY": 433.06,
+   "printedTextMatches": true
+  },
+  {
+   "term": "deformation",
+   "key": "/m58342--term-00001",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 300.39,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tensile stress",
+   "key": "/m58342--term-00002",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 135.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "compressive stress",
+   "key": "/m58342--term-00003",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 108.38,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bulk stress",
+   "key": "/m58342--term-00004",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 81.52,
+   "printedTextMatches": true
+  },
+  {
+   "term": "volume stress",
+   "key": "/m58342--term-00005",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 68.09,
+   "printedTextMatches": true
+  },
+  {
+   "term": "shear stress",
+   "key": "/m58342--term-00006",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 630.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "strain",
+   "key": "/m58342--term-00007",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 421.39,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tensile strain",
+   "key": "/m58342--term-00008",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 367.67,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bulk strain",
+   "key": "/m58342--term-00009",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 354.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "volume strain",
+   "key": "/m58342--term-00010",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 354.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "shear",
+   "key": "/m58342--term-00011",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 340.81,
+   "printedTextMatches": true
+  },
+  {
+   "term": "strain",
+   "key": "/m58342--term-00012",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 340.81,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic",
+   "key": "/m58342--term-00013",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 256.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "modulus",
+   "key": "/m58342--term-00014",
+   "page": 494,
+   "method": "named term",
+   "nativeY": 256.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Young’s modulus",
+   "key": "/m58342--term-00015",
+   "page": 495,
+   "method": "named term",
+   "nativeY": 706.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bulk modulus",
+   "key": "/m58342--term-00016",
+   "page": 495,
+   "method": "named term",
+   "nativeY": 693.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "shear modulus",
+   "key": "/m58342--term-00017",
+   "page": 495,
+   "method": "named term",
+   "nativeY": 679.86,
+   "printedTextMatches": true
+  },
+  {
+   "term": "I-beams",
+   "key": "/m58342--term-00018",
+   "page": 498,
+   "method": "named term",
+   "nativeY": 615.08,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pressure",
+   "key": "/m58342--term-00019",
+   "page": 498,
+   "method": "named term",
+   "nativeY": 382.82,
+   "printedTextMatches": true
+  },
+  {
+   "term": "normal pressure",
+   "key": "/m58342--term-00020",
+   "page": 498,
+   "method": "named term",
+   "nativeY": 83.89,
+   "printedTextMatches": true
+  },
+  {
+   "term": "compressibility",
+   "key": "/m58342--term-00021",
+   "page": 499,
+   "method": "named term",
+   "nativeY": 554.89,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic",
+   "key": "/m58343--term-00001",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 463.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic limit",
+   "key": "/m58343--term-00002",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 177.97,
+   "printedTextMatches": true
+  },
+  {
+   "term": "proportionality",
+   "key": "/m58343--term-00003",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 545.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "limit",
+   "key": "/m58343--term-00004",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 545.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "plastic behavior",
+   "key": "/m58343--term-00005",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 420.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "stress-strain diagram",
+   "key": "/m58343--term-00006",
+   "page": 501,
+   "method": "named term",
+   "nativeY": 215.26,
+   "printedTextMatches": true
+  },
+  {
+   "term": "ultimate stress",
+   "key": "/m58343--term-00007",
+   "page": 502,
+   "method": "named term",
+   "nativeY": 185.28,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Ptolemy",
+   "key": "/m58345--term-00001",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 285.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Copernicus",
+   "key": "/m58345--term-00002",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 134.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Brahe",
+   "key": "/m58345--term-00003",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Kepler",
+   "key": "/m58345--term-00004",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Galileo",
+   "key": "/m58345--term-00005",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 737.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Newton",
+   "key": "/m58345--term-00006",
+   "page": 516,
+   "method": "named term",
+   "nativeY": 288.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Cavendish",
+   "key": "/m58345--term-00007",
+   "page": 517,
+   "method": "named term",
+   "nativeY": 182.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "universal gravitational constant",
+   "key": "/m58345--term-00008",
+   "page": 517,
+   "method": "named term",
+   "nativeY": 453.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Milky Way",
+   "key": "/m58345--term-00009",
+   "page": 519,
+   "method": "named term",
+   "nativeY": 642.16,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Andromeda galaxy",
+   "key": "/m58345--term-00010",
+   "page": 519,
+   "method": "named term",
+   "nativeY": 615.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "International Space Station",
+   "key": "/m58346--term-00001",
+   "page": 521,
+   "method": "named term",
+   "nativeY": 294.79,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gravitational field",
+   "key": "/m58346--term-00002",
+   "page": 521,
+   "method": "named term",
+   "nativeY": 431.74,
+   "printedTextMatches": true
+  },
+  {
+   "term": "apparent weight",
+   "key": "/m58346--term-00003",
+   "page": 522,
+   "method": "named term",
+   "nativeY": 424.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "escape velocity",
+   "key": "/m58347--term-00001",
+   "page": 526,
+   "method": "named term",
+   "nativeY": 186.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gravitationally bound",
+   "key": "/m58347--term-00002",
+   "page": 527,
+   "method": "named term",
+   "nativeY": 93.04,
+   "printedTextMatches": true
+  },
+  {
+   "term": "orbital speed",
+   "key": "/m58348--term-00001",
+   "page": 529,
+   "method": "named term",
+   "nativeY": 331.58,
+   "printedTextMatches": true
+  },
+  {
+   "term": "orbital period",
+   "key": "/m58348--term-00002",
+   "page": 529,
+   "method": "named term",
+   "nativeY": 331.58,
+   "printedTextMatches": true
+  },
+  {
+   "term": "International Space Station",
+   "key": "/m58348--term-00003",
+   "page": 530,
+   "method": "named term",
+   "nativeY": 68.54,
+   "printedTextMatches": true
+  },
+  {
+   "term": "geosynchronous",
+   "key": "/m58348--term-00004",
+   "page": 554,
+   "method": "named term",
+   "nativeY": 458.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Kepler’s first law",
+   "key": "/m58350--term-00001",
+   "page": 534,
+   "method": "named term",
+   "nativeY": 383.86,
+   "printedTextMatches": true
+  },
+  {
+   "term": "perihelion",
+   "key": "/m58350--term-00002",
+   "page": 534,
+   "method": "named term",
+   "nativeY": 285.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "aphelion",
+   "key": "/m58350--term-00003",
+   "page": 534,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Hohmann transfer",
+   "key": "/m58350--term-00004",
+   "page": 535,
+   "method": "named term",
+   "nativeY": 342.66,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Kepler’s second law",
+   "key": "/m58350--term-00005",
+   "page": 536,
+   "method": "named term",
+   "nativeY": 367.03,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Kepler’s third law",
+   "key": "/m58350--term-00006",
+   "page": 537,
+   "method": "named term",
+   "nativeY": 427.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Halley’s comet",
+   "key": "/m58350--term-00007",
+   "page": 538,
+   "method": "named term",
+   "nativeY": 655.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Halley",
+   "key": "/m58350--term-00008",
+   "page": 538,
+   "method": "named term",
+   "nativeY": 149.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tidal force",
+   "key": "/m58351--term-00001",
+   "page": 539,
+   "method": "named term",
+   "nativeY": 533.33,
+   "printedTextMatches": true
+  },
+  {
+   "term": "spring tide",
+   "key": "/m58351--term-00002",
+   "page": 540,
+   "method": "named term",
+   "nativeY": 547.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "neap tide",
+   "key": "/m58351--term-00003",
+   "page": 540,
+   "method": "named term",
+   "nativeY": 480.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Io",
+   "key": "/m58351--term-00004",
+   "page": 542,
+   "method": "named term",
+   "nativeY": 240.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Einstein",
+   "key": "/m58352--term-00001",
+   "page": 543,
+   "method": "named term",
+   "nativeY": 124.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "action-at-a-distance force",
+   "key": "/m58352--term-00002",
+   "page": 543,
+   "method": "named term",
+   "nativeY": 347.19,
+   "printedTextMatches": true
+  },
+  {
+   "term": "theory of general relativity",
+   "key": "/m58352--term-00003",
+   "page": 543,
+   "method": "named term",
+   "nativeY": 126.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "space-time",
+   "key": "/m58352--term-00004",
+   "page": 543,
+   "method": "named term",
+   "nativeY": 99.2,
+   "printedTextMatches": true
+  },
+  {
+   "term": "principle of equivalence",
+   "key": "/m58352--term-00005",
+   "page": 544,
+   "method": "named term",
+   "nativeY": 591.73,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Non-Euclidean geometry",
+   "key": "/m58352--term-00006",
+   "page": 544,
+   "method": "named term",
+   "nativeY": 249.89,
+   "printedTextMatches": true
+  },
+  {
+   "term": "black hole",
+   "key": "/m58352--term-00007",
+   "page": 544,
+   "method": "named term",
+   "nativeY": 127.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "event horizon",
+   "key": "/m58352--term-00008",
+   "page": 544,
+   "method": "named term",
+   "nativeY": 86.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Wheeler",
+   "key": "/m58352--term-00009",
+   "page": 544,
+   "method": "named term",
+   "nativeY": 59.98,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Schwarzschild",
+   "key": "/m58352--term-00010",
+   "page": 545,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Schwarzschild radius",
+   "key": "/m58352--term-00011",
+   "page": 545,
+   "method": "named term",
+   "nativeY": 77.22,
+   "printedTextMatches": true
+  },
+  {
+   "term": "neutron star",
+   "key": "/m58352--term-00012",
+   "page": 545,
+   "method": "named term",
+   "nativeY": 73.79,
+   "printedTextMatches": true
+  },
+  {
+   "term": "dark matter",
+   "key": "/m58352--term-00013",
+   "page": 548,
+   "method": "named term",
+   "nativeY": 643.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "phases of matter",
+   "key": "/m58353--term-00001",
+   "page": 560,
+   "method": "named term",
+   "nativeY": 452.98,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Liquids",
+   "key": "/m58353--term-00002",
+   "page": 560,
+   "method": "named term",
+   "nativeY": 645.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fluids",
+   "key": "/m58353--term-00003",
+   "page": 560,
+   "method": "named term",
+   "nativeY": 645.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "solids",
+   "key": "/m58353--term-00004",
+   "page": 560,
+   "method": "named term",
+   "nativeY": 632.02,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Gases",
+   "key": "/m58353--term-00005",
+   "page": 560,
+   "method": "named term",
+   "nativeY": 520.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "plasma",
+   "key": "/m58353--term-00006",
+   "page": 561,
+   "method": "named term",
+   "nativeY": 710.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "density",
+   "key": "/m58353--term-00007",
+   "page": 561,
+   "method": "named term",
+   "nativeY": 393.62,
+   "printedTextMatches": true
+  },
+  {
+   "term": "homogeneous substance",
+   "key": "/m58353--term-00008",
+   "page": 561,
+   "method": "named term",
+   "nativeY": 243.28,
+   "printedTextMatches": true
+  },
+  {
+   "term": "heterogeneous substance",
+   "key": "/m58353--term-00009",
+   "page": 561,
+   "method": "named term",
+   "nativeY": 176.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "specific gravity",
+   "key": "/m58353--term-00010",
+   "page": 562,
+   "method": "named term",
+   "nativeY": 126.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pressure",
+   "key": "/m58353--term-00011",
+   "page": 563,
+   "method": "named term",
+   "nativeY": 412.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "atmospheric pressure",
+   "key": "/m58353--term-00012",
+   "page": 564,
+   "method": "named term",
+   "nativeY": 687.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "static fluid",
+   "key": "/m58353--term-00013",
+   "page": 565,
+   "method": "named term",
+   "nativeY": 508.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "gauge pressure",
+   "key": "/m58354--term-00001",
+   "page": 568,
+   "method": "named term",
+   "nativeY": 234.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "absolute pressure",
+   "key": "/m58354--term-00002",
+   "page": 568,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "atmospheric pressure",
+   "key": "/m58354--term-00003",
+   "page": 568,
+   "method": "named term",
+   "nativeY": 737.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "manometer",
+   "key": "/m58354--term-00004",
+   "page": 568,
+   "method": "named term",
+   "nativeY": 74.08,
+   "printedTextMatches": true
+  },
+  {
+   "term": "barometer",
+   "key": "/m58354--term-00005",
+   "page": 569,
+   "method": "named term",
+   "nativeY": 469.37,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Torricelli",
+   "key": "/m58354--term-00006",
+   "page": 569,
+   "method": "named term",
+   "nativeY": 415.65,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pascal",
+   "key": "/m58354--term-00007",
+   "page": 570,
+   "method": "named term",
+   "nativeY": 168.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "torr,",
+   "key": "/m58354--term-00008",
+   "page": 571,
+   "method": "named term",
+   "nativeY": 364.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "hydrostatic equilibrium",
+   "key": "/m58355--term-00001",
+   "page": 572,
+   "method": "named term",
+   "nativeY": 508.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "hydraulics",
+   "key": "/m58355--term-00002",
+   "page": 572,
+   "method": "named term",
+   "nativeY": 450.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Pascal’s principle",
+   "key": "/m58355--term-00003",
+   "page": 572,
+   "method": "named term",
+   "nativeY": 264.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "hydraulic jack",
+   "key": "/m58355--term-00004",
+   "page": 573,
+   "method": "named term",
+   "nativeY": 558.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "buoyant force",
+   "key": "/m58356--term-00001",
+   "page": 575,
+   "method": "named term",
+   "nativeY": 418.26,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Archimedes’ principle",
+   "key": "/m58356--term-00002",
+   "page": 575,
+   "method": "named term",
+   "nativeY": 174.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Archimedes",
+   "key": "/m58356--term-00003",
+   "page": 575,
+   "method": "named term",
+   "nativeY": 71.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "ideal fluid",
+   "key": "/m58357--term-00001",
+   "page": 578,
+   "method": "named term",
+   "nativeY": 505.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "viscosity",
+   "key": "/m58357--term-00002",
+   "page": 578,
+   "method": "named term",
+   "nativeY": 478.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "laminar flow",
+   "key": "/m58357--term-00003",
+   "page": 578,
+   "method": "named term",
+   "nativeY": 520.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "turbulent flow",
+   "key": "/m58357--term-00004",
+   "page": 578,
+   "method": "named term",
+   "nativeY": 399.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "flow rate",
+   "key": "/m58357--term-00005",
+   "page": 578,
+   "method": "named term",
+   "nativeY": 280.74,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equation of continuity",
+   "key": "/m58357--term-00006",
+   "page": 579,
+   "method": "named term",
+   "nativeY": 602.62,
+   "printedTextMatches": true
+  },
+  {
+   "term": "mass flow rate",
+   "key": "/m58357--term-00007",
+   "page": 580,
+   "method": "named term",
+   "nativeY": 128.49,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Bernoulli’s equation",
+   "key": "/m58358--term-00001",
+   "page": 581,
+   "method": "named term",
+   "nativeY": 384.86,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Bernoulli",
+   "key": "/m58358--term-00002",
+   "page": 581,
+   "method": "named term",
+   "nativeY": 371.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Bernoulli’s principle",
+   "key": "/m58358--term-00003",
+   "page": 583,
+   "method": "named term",
+   "nativeY": 639.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "entrainment",
+   "key": "/m58358--term-00004",
+   "page": 583,
+   "method": "named term",
+   "nativeY": 380.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Prandtl tube",
+   "key": "/m58358--term-00005",
+   "page": 584,
+   "method": "named term",
+   "nativeY": 68.5,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Venturi",
+   "key": "/m58358--term-00006",
+   "page": 594,
+   "method": "named term",
+   "nativeY": 369.85,
+   "printedTextMatches": true
+  },
+  {
+   "term": "turbulence",
+   "key": "/m58359--term-00001",
+   "page": 586,
+   "method": "named term",
+   "nativeY": 509.08,
+   "printedTextMatches": true
+  },
+  {
+   "term": "coefficient of viscosity",
+   "key": "/m58359--term-00002",
+   "page": 587,
+   "method": "named term",
+   "nativeY": 697.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Poiseuille’s law for resistance",
+   "key": "/m58359--term-00003",
+   "page": 588,
+   "method": "named term",
+   "nativeY": 144.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Poiseuille",
+   "key": "/m58359--term-00004",
+   "page": 588,
+   "method": "named term",
+   "nativeY": 131.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Poiseuille’s law",
+   "key": "/m58359--term-00005",
+   "page": 588,
+   "method": "named term",
+   "nativeY": 247.6,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Reynolds number",
+   "key": "/m58359--term-00006",
+   "page": 590,
+   "method": "named term",
+   "nativeY": 478.54,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tuned-mass damper",
+   "key": "/m58360--term-00001",
+   "page": 605,
+   "method": "named term",
+   "nativeY": 299.2,
+   "printedTextMatches": true
+  },
+  {
+   "term": "periodic motion",
+   "key": "/m58361--term-00001",
+   "page": 606,
+   "method": "named term",
+   "nativeY": 435.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "period (T)",
+   "key": "/m58361--term-00002",
+   "page": 606,
+   "method": "named term",
+   "nativeY": 316.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "oscillation",
+   "key": "/m58361--term-00003",
+   "page": 606,
+   "method": "named term",
+   "nativeY": 547.02,
+   "printedTextMatches": true
+  },
+  {
+   "term": "frequency (f)",
+   "key": "/m58361--term-00004",
+   "page": 606,
+   "method": "named term",
+   "nativeY": 293.33,
+   "printedTextMatches": true
+  },
+  {
+   "term": "simple harmonic motion (SHM)",
+   "key": "/m58361--term-00005",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 730.03,
+   "printedTextMatches": true
+  },
+  {
+   "term": "simple harmonic oscillator",
+   "key": "/m58361--term-00006",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 703.17,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Hooke’s law",
+   "key": "/m58361--term-00007",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 523.92,
+   "printedTextMatches": true
+  },
+  {
+   "term": "amplitude (A)",
+   "key": "/m58361--term-00008",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 412.48,
+   "printedTextMatches": true
+  },
+  {
+   "term": "force constant (k)",
+   "key": "/m58361--term-00009",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 653.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "equilibrium position",
+   "key": "/m58361--term-00010",
+   "page": 607,
+   "method": "named term",
+   "nativeY": 426.58,
+   "printedTextMatches": true
+  },
+  {
+   "term": "phase shift",
+   "key": "/m58361--term-00011",
+   "page": 609,
+   "method": "named term",
+   "nativeY": 500.91,
+   "printedTextMatches": true
+  },
+  {
+   "term": "simple harmonic oscillator",
+   "key": "/m58362--term-00001",
+   "page": 613,
+   "method": "named term",
+   "nativeY": 536.19,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic potential energy",
+   "key": "/m58362--term-00002",
+   "page": 613,
+   "method": "named term",
+   "nativeY": 303.61,
+   "printedTextMatches": true
+  },
+  {
+   "term": "restoring force",
+   "key": "/m58362--term-00003",
+   "page": 614,
+   "method": "named term",
+   "nativeY": 328.44,
+   "printedTextMatches": true
+  },
+  {
+   "term": "stable equilibrium point",
+   "key": "/m58362--term-00004",
+   "page": 615,
+   "method": "named term",
+   "nativeY": 449.11,
+   "printedTextMatches": true
+  },
+  {
+   "term": "turning points",
+   "key": "/m58362--term-00005",
+   "page": 615,
+   "method": "named term",
+   "nativeY": 435.68,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Stability",
+   "key": "/m58362--term-00006",
+   "page": 615,
+   "method": "named term",
+   "nativeY": 404.82,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Lennard-Jones 6-12 potential",
+   "key": "/m58362--term-00007",
+   "page": 616,
+   "method": "named term",
+   "nativeY": 737.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "uniform circular motion",
+   "key": "/m58363--term-00001",
+   "page": 618,
+   "method": "named term",
+   "nativeY": 572.98,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tangential velocity",
+   "key": "/m58363--term-00002",
+   "page": 619,
+   "method": "named term",
+   "nativeY": 630.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "simple pendulum",
+   "key": "/m58364--term-00001",
+   "page": 620,
+   "method": "named term",
+   "nativeY": 453.44,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pendulum bob",
+   "key": "/m58364--term-00002",
+   "page": 620,
+   "method": "named term",
+   "nativeY": 440.01,
+   "printedTextMatches": true
+  },
+  {
+   "term": "physical pendulum",
+   "key": "/m58364--term-00003",
+   "page": 621,
+   "method": "named term",
+   "nativeY": 114.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "torsional pendulum",
+   "key": "/m58364--term-00004",
+   "page": 622,
+   "method": "named term",
+   "nativeY": 138.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "torsion constant",
+   "key": "/m58364--term-00005",
+   "page": 623,
+   "method": "named term",
+   "nativeY": 700.73,
+   "printedTextMatches": true
+  },
+  {
+   "term": "damped harmonic motion",
+   "key": "/m58365--term-00001",
+   "page": 624,
+   "method": "named term",
+   "nativeY": 491.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "natural angular frequency",
+   "key": "/m58365--term-00002",
+   "page": 625,
+   "method": "named term",
+   "nativeY": 464.09,
+   "printedTextMatches": true
+  },
+  {
+   "term": "underdamped",
+   "key": "/m58365--term-00003",
+   "page": 625,
+   "method": "named term",
+   "nativeY": 602.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "critically damped",
+   "key": "/m58365--term-00004",
+   "page": 625,
+   "method": "named term",
+   "nativeY": 520.57,
+   "printedTextMatches": true
+  },
+  {
+   "term": "overdamped",
+   "key": "/m58365--term-00005",
+   "page": 625,
+   "method": "named term",
+   "nativeY": 439.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "periodic driving force",
+   "key": "/m58366--term-00001",
+   "page": 626,
+   "method": "named term",
+   "nativeY": 424.7,
+   "printedTextMatches": true
+  },
+  {
+   "term": "resonance",
+   "key": "/m58366--term-00002",
+   "page": 626,
+   "method": "named term",
+   "nativeY": 630.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wave",
+   "key": "/m58368--term-00001",
+   "page": 640,
+   "method": "named term",
+   "nativeY": 399.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "mechanical wave",
+   "key": "/m58368--term-00002",
+   "page": 640,
+   "method": "named term",
+   "nativeY": 342.01,
+   "printedTextMatches": true
+  },
+  {
+   "term": "medium",
+   "key": "/m58368--term-00003",
+   "page": 640,
+   "method": "named term",
+   "nativeY": 328.58,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Electromagnetic waves",
+   "key": "/m58368--term-00004",
+   "page": 640,
+   "method": "named term",
+   "nativeY": 438.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Matter waves",
+   "key": "/m58368--term-00005",
+   "page": 640,
+   "method": "named term",
+   "nativeY": 272.97,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wavelength",
+   "key": "/m58368--term-00006",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 478.39,
+   "printedTextMatches": true
+  },
+  {
+   "term": "amplitude",
+   "key": "/m58368--term-00007",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 326.67,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wave velocity",
+   "key": "/m58368--term-00008",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 519.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wave speed",
+   "key": "/m58368--term-00009",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 492.2,
+   "printedTextMatches": true
+  },
+  {
+   "term": "transverse wave",
+   "key": "/m58368--term-00010",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 291.87,
+   "printedTextMatches": true
+  },
+  {
+   "term": "longitudinal wave",
+   "key": "/m58368--term-00011",
+   "page": 641,
+   "method": "named term",
+   "nativeY": 251.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wave function",
+   "key": "/m58369--term-00001",
+   "page": 645,
+   "method": "named term",
+   "nativeY": 481.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pulse",
+   "key": "/m58369--term-00002",
+   "page": 645,
+   "method": "named term",
+   "nativeY": 416.15,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wave number",
+   "key": "/m58369--term-00003",
+   "page": 646,
+   "method": "named term",
+   "nativeY": 308.41,
+   "printedTextMatches": true
+  },
+  {
+   "term": "angular frequency",
+   "key": "/m58369--term-00004",
+   "page": 646,
+   "method": "named term",
+   "nativeY": 240.23,
+   "printedTextMatches": true
+  },
+  {
+   "term": "phase of the wave",
+   "key": "/m58369--term-00005",
+   "page": 646,
+   "method": "named term",
+   "nativeY": 520.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "linear wave equation",
+   "key": "/m58369--term-00006",
+   "page": 648,
+   "method": "named term",
+   "nativeY": 90.89,
+   "printedTextMatches": true
+  },
+  {
+   "term": "principle of superposition.",
+   "key": "/m58369--term-00007",
+   "page": 649,
+   "method": "named term",
+   "nativeY": 710.71,
+   "printedTextMatches": true
+  },
+  {
+   "term": "power of a mechanical wave",
+   "key": "/m58371--term-00001",
+   "page": 655,
+   "method": "named term",
+   "nativeY": 196.18,
+   "printedTextMatches": true
+  },
+  {
+   "term": "intensity (I)",
+   "key": "/m58371--term-00002",
+   "page": 656,
+   "method": "named term",
+   "nativeY": 302.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fixed boundary condition",
+   "key": "/m58372--term-00001",
+   "page": 658,
+   "method": "named term",
+   "nativeY": 551.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "free boundary condition",
+   "key": "/m58372--term-00002",
+   "page": 658,
+   "method": "named term",
+   "nativeY": 524.59,
+   "printedTextMatches": true
+  },
+  {
+   "term": "interference",
+   "key": "/m58372--term-00003",
+   "page": 659,
+   "method": "named term",
+   "nativeY": 127.6,
+   "printedTextMatches": true
+  },
+  {
+   "term": "superposition",
+   "key": "/m58372--term-00004",
+   "page": 659,
+   "method": "named term",
+   "nativeY": 83.32,
+   "printedTextMatches": true
+  },
+  {
+   "term": "constructive interference",
+   "key": "/m58372--term-00005",
+   "page": 661,
+   "method": "named term",
+   "nativeY": 385.89,
+   "printedTextMatches": true
+  },
+  {
+   "term": "destructive interference",
+   "key": "/m58372--term-00006",
+   "page": 661,
+   "method": "named term",
+   "nativeY": 314.75,
+   "printedTextMatches": true
+  },
+  {
+   "term": "phase shift",
+   "key": "/m58372--term-00007",
+   "page": 662,
+   "method": "named term",
+   "nativeY": 236.35,
+   "printedTextMatches": true
+  },
+  {
+   "term": "standing wave",
+   "key": "/m58373--term-00001",
+   "page": 664,
+   "method": "named term",
+   "nativeY": 494.84,
+   "printedTextMatches": true
+  },
+  {
+   "term": "resonance",
+   "key": "/m58373--term-00002",
+   "page": 664,
+   "method": "named term",
+   "nativeY": 477.42,
+   "printedTextMatches": true
+  },
+  {
+   "term": "node",
+   "key": "/m58373--term-00003",
+   "page": 665,
+   "method": "named term",
+   "nativeY": 582.05,
+   "printedTextMatches": true
+  },
+  {
+   "term": "antinode",
+   "key": "/m58373--term-00004",
+   "page": 665,
+   "method": "named term",
+   "nativeY": 586.8,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fundamental frequency",
+   "key": "/m58373--term-00005",
+   "page": 666,
+   "method": "named term",
+   "nativeY": 441.83,
+   "printedTextMatches": true
+  },
+  {
+   "term": "overtone",
+   "key": "/m58373--term-00006",
+   "page": 666,
+   "method": "named term",
+   "nativeY": 236.91,
+   "printedTextMatches": true
+  },
+  {
+   "term": "normal mode",
+   "key": "/m58373--term-00007",
+   "page": 667,
+   "method": "named term",
+   "nativeY": 724.14,
+   "printedTextMatches": true
+  },
+  {
+   "term": "resonance",
+   "key": "/m58373--term-00008",
+   "page": 670,
+   "method": "named term",
+   "nativeY": 568.43,
+   "printedTextMatches": true
+  },
+  {
+   "term": "sound",
+   "key": "/m58375--term-00001",
+   "page": 688,
+   "method": "named term",
+   "nativeY": 558.99,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Hearing",
+   "key": "/m58375--term-00002",
+   "page": 688,
+   "method": "named term",
+   "nativeY": 532.13,
+   "printedTextMatches": true
+  },
+  {
+   "term": "compressions",
+   "key": "/m58375--term-00003",
+   "page": 688,
+   "method": "named term",
+   "nativeY": 357.72,
+   "printedTextMatches": true
+  },
+  {
+   "term": "rarefactions",
+   "key": "/m58375--term-00004",
+   "page": 688,
+   "method": "named term",
+   "nativeY": 344.29,
+   "printedTextMatches": true
+  },
+  {
+   "term": "wavelength",
+   "key": "/m58376--term-00001",
+   "page": 690,
+   "method": "named term",
+   "nativeY": 593.47,
+   "printedTextMatches": true
+  },
+  {
+   "term": "frequency",
+   "key": "/m58376--term-00002",
+   "page": 690,
+   "method": "named term",
+   "nativeY": 459.17,
+   "printedTextMatches": true
+  },
+  {
+   "term": "elastic property",
+   "key": "/m58376--term-00003",
+   "page": 690,
+   "method": "named term",
+   "nativeY": 286.47,
+   "printedTextMatches": true
+  },
+  {
+   "term": "inertial property",
+   "key": "/m58376--term-00004",
+   "page": 690,
+   "method": "named term",
+   "nativeY": 273.04,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Young’s modulus",
+   "key": "/m58376--term-00005",
+   "page": 691,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "woofer",
+   "key": "/m58376--term-00006",
+   "page": 693,
+   "method": "named term",
+   "nativeY": 466.25,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tweeter",
+   "key": "/m58376--term-00007",
+   "page": 693,
+   "method": "named term",
+   "nativeY": 455.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Seismic waves",
+   "key": "/m58376--term-00008",
+   "page": 694,
+   "method": "named term",
+   "nativeY": 196.44,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bulk modulus",
+   "key": "/m58377--term-00001",
+   "page": 697,
+   "method": "named term",
+   "nativeY": 618.03,
+   "printedTextMatches": true
+  },
+  {
+   "term": "transducer",
+   "key": "/m58377--term-00002",
+   "page": 697,
+   "method": "named term",
+   "nativeY": 495.3,
+   "printedTextMatches": true
+  },
+  {
+   "term": "sound intensity level",
+   "key": "/m58377--term-00003",
+   "page": 697,
+   "method": "named term",
+   "nativeY": 136.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "decibels",
+   "key": "/m58377--term-00004",
+   "page": 697,
+   "method": "named term",
+   "nativeY": 123.02,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Bell",
+   "key": "/m58377--term-00005",
+   "page": 698,
+   "method": "named term",
+   "nativeY": 318.04,
+   "printedTextMatches": true
+  },
+  {
+   "term": "sound pressure level",
+   "key": "/m58377--term-00006",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 573.24,
+   "printedTextMatches": true
+  },
+  {
+   "term": "pitch",
+   "key": "/m58377--term-00007",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 383.12,
+   "printedTextMatches": true
+  },
+  {
+   "term": "notes",
+   "key": "/m58377--term-00008",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 329.4,
+   "printedTextMatches": true
+  },
+  {
+   "term": "loudness",
+   "key": "/m58377--term-00009",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 271.68,
+   "printedTextMatches": true
+  },
+  {
+   "term": "timbre",
+   "key": "/m58377--term-00010",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 97.1,
+   "printedTextMatches": true
+  },
+  {
+   "term": "phon",
+   "key": "/m58377--term-00011",
+   "page": 700,
+   "method": "named term",
+   "nativeY": 751.0,
+   "printedTextMatches": true
+  },
+  {
+   "term": "noise reduction",
+   "key": "/m58378--term-00001",
+   "page": 704,
+   "method": "named term",
+   "nativeY": 685.74,
+   "printedTextMatches": true
+  },
+  {
+   "term": "standing waves",
+   "key": "/m58378--term-00002",
+   "page": 705,
+   "method": "named term",
+   "nativeY": 645.45,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Resonance",
+   "key": "/m58378--term-00003",
+   "page": 705,
+   "method": "named term",
+   "nativeY": 504.52,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tuning fork",
+   "key": "/m58378--term-00004",
+   "page": 705,
+   "method": "named term",
+   "nativeY": 312.51,
+   "printedTextMatches": true
+  },
+  {
+   "term": "fundamental",
+   "key": "/m58378--term-00005",
+   "page": 706,
+   "method": "named term",
+   "nativeY": 584.52,
+   "printedTextMatches": true
+  },
+  {
+   "term": "overtones",
+   "key": "/m58378--term-00006",
+   "page": 706,
+   "method": "named term",
+   "nativeY": 571.09,
+   "printedTextMatches": true
+  },
+  {
+   "term": "harmonics",
+   "key": "/m58378--term-00007",
+   "page": 706,
+   "method": "named term",
+   "nativeY": 544.23,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tubes with symmetrical boundary conditions",
+   "key": "/m58379--term-00001",
+   "page": 708,
+   "method": "named term",
+   "nativeY": 551.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "tubes with anti-symmetrical boundary conditions",
+   "key": "/m58379--term-00002",
+   "page": 708,
+   "method": "named term",
+   "nativeY": 511.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "resonant cavities",
+   "key": "/m58379--term-00003",
+   "page": 708,
+   "method": "named term",
+   "nativeY": 209.64,
+   "printedTextMatches": true
+  },
+  {
+   "term": "beats",
+   "key": "/m58380--term-00001",
+   "page": 711,
+   "method": "named term",
+   "nativeY": 413.27,
+   "printedTextMatches": true
+  },
+  {
+   "term": "beat frequency",
+   "key": "/m58380--term-00002",
+   "page": 711,
+   "method": "named term",
+   "nativeY": 653.74,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Doppler effect",
+   "key": "/m58381--term-00001",
+   "page": 713,
+   "method": "named term",
+   "nativeY": 551.56,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Doppler shift",
+   "key": "/m58381--term-00002",
+   "page": 713,
+   "method": "named term",
+   "nativeY": 211.82,
+   "printedTextMatches": true
+  },
+  {
+   "term": "red shift",
+   "key": "/m58381--term-00003",
+   "page": 717,
+   "method": "named term",
+   "nativeY": 123.16,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Mach number",
+   "key": "/m58382--term-00001",
+   "page": 718,
+   "method": "named term",
+   "nativeY": 269.46,
+   "printedTextMatches": true
+  },
+  {
+   "term": "shock wave",
+   "key": "/m58382--term-00002",
+   "page": 718,
+   "method": "named term",
+   "nativeY": 341.37,
+   "printedTextMatches": true
+  },
+  {
+   "term": "sonic boom",
+   "key": "/m58382--term-00003",
+   "page": 719,
+   "method": "named term",
+   "nativeY": 520.67,
+   "printedTextMatches": true
+  },
+  {
+   "term": "bow wake",
+   "key": "/m58382--term-00004",
+   "page": 719,
+   "method": "named term",
+   "nativeY": 288.37,
+   "printedTextMatches": true
+  },
+  {
+   "term": "Cerenkov radiation",
+   "key": "/m58382--term-00005",
+   "page": 720,
+   "method": "named term",
+   "nativeY": 280.72,
+   "printedTextMatches": true
+  }
+ ],
+ "glossaryDefinitions": [
+  [
+   "m58269",
+   "law"
+  ],
+  [
+   "m58269",
+   "model"
+  ],
+  [
+   "m58269",
+   "order of magnitude"
+  ],
+  [
+   "m58269",
+   "physics"
+  ],
+  [
+   "m58269",
+   "theory"
+  ],
+  [
+   "m58270",
+   "base quantity"
+  ],
+  [
+   "m58270",
+   "base unit"
+  ],
+  [
+   "m58270",
+   "derived quantity"
+  ],
+  [
+   "m58270",
+   "derived units"
+  ],
+  [
+   "m58270",
+   "English units"
+  ],
+  [
+   "m58270",
+   "kilogram"
+  ],
+  [
+   "m58270",
+   "meter"
+  ],
+  [
+   "m58270",
+   "metric system"
+  ],
+  [
+   "m58270",
+   "physical quantity"
+  ],
+  [
+   "m58270",
+   "second"
+  ],
+  [
+   "m58270",
+   "SI units"
+  ],
+  [
+   "m58270",
+   "units"
+  ],
+  [
+   "m58271",
+   "conversion factor"
+  ],
+  [
+   "m58272",
+   "dimension"
+  ],
+  [
+   "m58272",
+   "dimensionally consistent"
+  ],
+  [
+   "m58272",
+   "dimensionless"
+  ],
+  [
+   "m58273",
+   "estimation"
+  ],
+  [
+   "m58274",
+   "accuracy"
+  ],
+  [
+   "m58274",
+   "discrepancy"
+  ],
+  [
+   "m58274",
+   "method of adding percents"
+  ],
+  [
+   "m58274",
+   "percent uncertainty"
+  ],
+  [
+   "m58274",
+   "precision"
+  ],
+  [
+   "m58274",
+   "significant figures"
+  ],
+  [
+   "m58274",
+   "uncertainty"
+  ],
+  [
+   "m58277",
+   "antiparallel vectors"
+  ],
+  [
+   "m58277",
+   "associative"
+  ],
+  [
+   "m58277",
+   "commutative"
+  ],
+  [
+   "m58277",
+   "difference of two vectors"
+  ],
+  [
+   "m58277",
+   "displacement"
+  ],
+  [
+   "m58277",
+   "distributive"
+  ],
+  [
+   "m58277",
+   "magnitude"
+  ],
+  [
+   "m58277",
+   "orthogonal vectors"
+  ],
+  [
+   "m58277",
+   "parallelogram rule"
+  ],
+  [
+   "m58277",
+   "parallel vectors"
+  ],
+  [
+   "m58277",
+   "resultant vector"
+  ],
+  [
+   "m58277",
+   "scalar"
+  ],
+  [
+   "m58277",
+   "scalar equation"
+  ],
+  [
+   "m58277",
+   "scalar quantity"
+  ],
+  [
+   "m58277",
+   "tail-to-head geometric construction"
+  ],
+  [
+   "m58277",
+   "unit vector"
+  ],
+  [
+   "m58277",
+   "vector"
+  ],
+  [
+   "m58277",
+   "vector equation"
+  ],
+  [
+   "m58277",
+   "vector quantity"
+  ],
+  [
+   "m58277",
+   "vector sum"
+  ],
+  [
+   "m58278",
+   "component form of a vector"
+  ],
+  [
+   "m58278",
+   "direction angle"
+  ],
+  [
+   "m58278",
+   "polar coordinate system"
+  ],
+  [
+   "m58278",
+   "polar coordinates"
+  ],
+  [
+   "m58278",
+   "radial coordinate"
+  ],
+  [
+   "m58278",
+   "scalar component"
+  ],
+  [
+   "m58278",
+   "unit vectors of the axes"
+  ],
+  [
+   "m58278",
+   "vector components"
+  ],
+  [
+   "m58279",
+   "equal vectors"
+  ],
+  [
+   "m58279",
+   "null vector"
+  ],
+  [
+   "m58280",
+   "anticommutative property"
+  ],
+  [
+   "m58280",
+   "corkscrew right-hand rule"
+  ],
+  [
+   "m58280",
+   "cross product"
+  ],
+  [
+   "m58280",
+   "dot product"
+  ],
+  [
+   "m58280",
+   "scalar product"
+  ],
+  [
+   "m58280",
+   "vector product"
+  ],
+  [
+   "m58282",
+   "average velocity"
+  ],
+  [
+   "m58282",
+   "displacement"
+  ],
+  [
+   "m58282",
+   "distance traveled"
+  ],
+  [
+   "m58282",
+   "elapsed time"
+  ],
+  [
+   "m58282",
+   "kinematics"
+  ],
+  [
+   "m58282",
+   "position"
+  ],
+  [
+   "m58282",
+   "total displacement"
+  ],
+  [
+   "m58283",
+   "instantaneous velocity"
+  ],
+  [
+   "m58283",
+   "instantaneous speed"
+  ],
+  [
+   "m58283",
+   "average speed"
+  ],
+  [
+   "m58284",
+   "average acceleration"
+  ],
+  [
+   "m58284",
+   "instantaneous acceleration"
+  ],
+  [
+   "m58285",
+   "two-body pursuit problem"
+  ],
+  [
+   "m58286",
+   "acceleration due to gravity"
+  ],
+  [
+   "m58286",
+   "free fall"
+  ],
+  [
+   "m58289",
+   "displacement vector"
+  ],
+  [
+   "m58289",
+   "position vector"
+  ],
+  [
+   "m58289",
+   "velocity vector"
+  ],
+  [
+   "m58290",
+   "acceleration vector"
+  ],
+  [
+   "m58291",
+   "projectile motion"
+  ],
+  [
+   "m58291",
+   "range"
+  ],
+  [
+   "m58291",
+   "time of flight"
+  ],
+  [
+   "m58291",
+   "trajectory"
+  ],
+  [
+   "m58292",
+   "angular frequency"
+  ],
+  [
+   "m58292",
+   "centripetal acceleration"
+  ],
+  [
+   "m58292",
+   "tangential acceleration"
+  ],
+  [
+   "m58292",
+   "total acceleration"
+  ],
+  [
+   "m58293",
+   "reference frame"
+  ],
+  [
+   "m58293",
+   "relative velocity"
+  ],
+  [
+   "m58295",
+   "dynamics"
+  ],
+  [
+   "m58295",
+   "external force"
+  ],
+  [
+   "m58295",
+   "force"
+  ],
+  [
+   "m58295",
+   "free-body diagram"
+  ],
+  [
+   "m58295",
+   "net external force"
+  ],
+  [
+   "m58295",
+   "newton"
+  ],
+  [
+   "m58296",
+   "inertia"
+  ],
+  [
+   "m58296",
+   "inertial reference frame"
+  ],
+  [
+   "m58296",
+   "law of inertia"
+  ],
+  [
+   "m58296",
+   "Newton’s first law of motion"
+  ],
+  [
+   "m58297",
+   "Newton’s second law of motion"
+  ],
+  [
+   "m58298",
+   "free fall"
+  ],
+  [
+   "m58298",
+   "weight"
+  ],
+  [
+   "m58299",
+   "Newton’s third law of motion"
+  ],
+  [
+   "m58299",
+   "thrust"
+  ],
+  [
+   "m58300",
+   "Hooke’s law"
+  ],
+  [
+   "m58300",
+   "normal force"
+  ],
+  [
+   "m58300",
+   "tension"
+  ],
+  [
+   "m58304",
+   "friction"
+  ],
+  [
+   "m58304",
+   "kinetic friction"
+  ],
+  [
+   "m58304",
+   "static friction"
+  ],
+  [
+   "m58305",
+   "banked curve"
+  ],
+  [
+   "m58305",
+   "centripetal force"
+  ],
+  [
+   "m58305",
+   "Coriolis force"
+  ],
+  [
+   "m58305",
+   "ideal banking"
+  ],
+  [
+   "m58305",
+   "inertial force"
+  ],
+  [
+   "m58305",
+   "noninertial frame of reference"
+  ],
+  [
+   "m58306",
+   "drag force"
+  ],
+  [
+   "m58306",
+   "terminal velocity"
+  ],
+  [
+   "m58719",
+   "work"
+  ],
+  [
+   "m58308",
+   "kinetic energy"
+  ],
+  [
+   "m58309",
+   "net work"
+  ],
+  [
+   "m58309",
+   "work-energy theorem"
+  ],
+  [
+   "m58310",
+   "average power"
+  ],
+  [
+   "m58310",
+   "power"
+  ],
+  [
+   "m58312",
+   "potential energy"
+  ],
+  [
+   "m58312",
+   "potential energy difference"
+  ],
+  [
+   "m58313",
+   "conservative force"
+  ],
+  [
+   "m58313",
+   "exact differential"
+  ],
+  [
+   "m58313",
+   "non-conservative force"
+  ],
+  [
+   "m58314",
+   "conserved quantity"
+  ],
+  [
+   "m58314",
+   "energy conservation"
+  ],
+  [
+   "m58314",
+   "mechanical energy"
+  ],
+  [
+   "m58315",
+   "equilibrium point"
+  ],
+  [
+   "m58315",
+   "potential energy diagram"
+  ],
+  [
+   "m58315",
+   "turning point"
+  ],
+  [
+   "m58661",
+   "non-renewable"
+  ],
+  [
+   "m58661",
+   "renewable"
+  ],
+  [
+   "m58318",
+   "momentum"
+  ],
+  [
+   "m58319",
+   "impulse"
+  ],
+  [
+   "m58319",
+   "impulse-momentum theorem"
+  ],
+  [
+   "m58320",
+   "closed system"
+  ],
+  [
+   "m58320",
+   "Law of Conservation of Momentum"
+  ],
+  [
+   "m58320",
+   "system"
+  ],
+  [
+   "m58321",
+   "elastic"
+  ],
+  [
+   "m58321",
+   "explosion"
+  ],
+  [
+   "m58321",
+   "inelastic"
+  ],
+  [
+   "m58321",
+   "perfectly inelastic"
+  ],
+  [
+   "m58323",
+   "center of mass"
+  ],
+  [
+   "m58323",
+   "external force"
+  ],
+  [
+   "m58323",
+   "internal force"
+  ],
+  [
+   "m58323",
+   "linear mass density"
+  ],
+  [
+   "m58324",
+   "rocket equation"
+  ],
+  [
+   "m58326",
+   "angular acceleration"
+  ],
+  [
+   "m58326",
+   "angular position"
+  ],
+  [
+   "m58326",
+   "angular velocity"
+  ],
+  [
+   "m58326",
+   "instantaneous angular acceleration"
+  ],
+  [
+   "m58326",
+   "instantaneous angular velocity"
+  ],
+  [
+   "m58327",
+   "kinematics of rotational motion"
+  ],
+  [
+   "m58328",
+   "total linear acceleration"
+  ],
+  [
+   "m58329",
+   "moment of inertia"
+  ],
+  [
+   "m58329",
+   "rotational kinetic energy"
+  ],
+  [
+   "m58330",
+   "linear mass density"
+  ],
+  [
+   "m58330",
+   "parallel axis"
+  ],
+  [
+   "m58330",
+   "parallel-axis theorem"
+  ],
+  [
+   "m58330",
+   "surface mass density"
+  ],
+  [
+   "m58331",
+   "lever arm"
+  ],
+  [
+   "m58331",
+   "torque"
+  ],
+  [
+   "m58332",
+   "Newton’s second law for rotation"
+  ],
+  [
+   "m58332",
+   "rotational dynamics"
+  ],
+  [
+   "m58333",
+   "rotational work"
+  ],
+  [
+   "m58335",
+   "rolling motion"
+  ],
+  [
+   "m58336",
+   "angular momentum"
+  ],
+  [
+   "m58337",
+   "law of conservation of angular momentum"
+  ],
+  [
+   "m58338",
+   "precession"
+  ],
+  [
+   "m58340",
+   "center of gravity"
+  ],
+  [
+   "m58340",
+   "equilibrium"
+  ],
+  [
+   "m58340",
+   "first equilibrium condition"
+  ],
+  [
+   "m58340",
+   "gravitational torque"
+  ],
+  [
+   "m58340",
+   "second equilibrium condition"
+  ],
+  [
+   "m58340",
+   "static equilibrium"
+  ],
+  [
+   "m58342",
+   "bulk modulus"
+  ],
+  [
+   "m58342",
+   "bulk strain"
+  ],
+  [
+   "m58342",
+   "bulk stress"
+  ],
+  [
+   "m58342",
+   "compressibility"
+  ],
+  [
+   "m58342",
+   "compressive strain"
+  ],
+  [
+   "m58342",
+   "compressive stress"
+  ],
+  [
+   "m58342",
+   "elastic modulus"
+  ],
+  [
+   "m58342",
+   "normal pressure"
+  ],
+  [
+   "m58342",
+   "pascal (Pa)"
+  ],
+  [
+   "m58342",
+   "pressure"
+  ],
+  [
+   "m58342",
+   "shear modulus"
+  ],
+  [
+   "m58342",
+   "shear strain"
+  ],
+  [
+   "m58342",
+   "shear stress"
+  ],
+  [
+   "m58342",
+   "strain"
+  ],
+  [
+   "m58342",
+   "stress"
+  ],
+  [
+   "m58342",
+   "tensile strain"
+  ],
+  [
+   "m58342",
+   "tensile stress"
+  ],
+  [
+   "m58342",
+   "Young’s modulus"
+  ],
+  [
+   "m58343",
+   "breaking stress (ultimate stress)"
+  ],
+  [
+   "m58343",
+   "elastic"
+  ],
+  [
+   "m58343",
+   "elastic limit"
+  ],
+  [
+   "m58343",
+   "linearity limit (proportionality limit)"
+  ],
+  [
+   "m58343",
+   "plastic behavior"
+  ],
+  [
+   "m58343",
+   "stress-strain diagram"
+  ],
+  [
+   "m58345",
+   "Newton’s law of gravitation"
+  ],
+  [
+   "m58345",
+   "universal gravitational constant"
+  ],
+  [
+   "m58346",
+   "apparent weight"
+  ],
+  [
+   "m58346",
+   "gravitational field"
+  ],
+  [
+   "m58347",
+   "escape velocity"
+  ],
+  [
+   "m58347",
+   "gravitationally bound"
+  ],
+  [
+   "m58348",
+   "orbital period"
+  ],
+  [
+   "m58348",
+   "orbital speed"
+  ],
+  [
+   "m58350",
+   "aphelion"
+  ],
+  [
+   "m58350",
+   "Kepler’s first law"
+  ],
+  [
+   "m58350",
+   "Kepler’s second law"
+  ],
+  [
+   "m58350",
+   "Kepler’s third law"
+  ],
+  [
+   "m58350",
+   "perihelion"
+  ],
+  [
+   "m58351",
+   "neap tide"
+  ],
+  [
+   "m58351",
+   "spring tide"
+  ],
+  [
+   "m58351",
+   "tidal force"
+  ],
+  [
+   "m58352",
+   "action-at-a-distance force"
+  ],
+  [
+   "m58352",
+   "black hole"
+  ],
+  [
+   "m58352",
+   "event horizon"
+  ],
+  [
+   "m58352",
+   "neutron star"
+  ],
+  [
+   "m58352",
+   "non-Euclidean geometry"
+  ],
+  [
+   "m58352",
+   "principle of equivalence"
+  ],
+  [
+   "m58352",
+   "Schwarzschild radius"
+  ],
+  [
+   "m58352",
+   "space-time"
+  ],
+  [
+   "m58352",
+   "theory of general relativity"
+  ],
+  [
+   "m58353",
+   "density"
+  ],
+  [
+   "m58353",
+   "fluids"
+  ],
+  [
+   "m58353",
+   "pressure"
+  ],
+  [
+   "m58353",
+   "specific gravity"
+  ],
+  [
+   "m58354",
+   "absolute pressure"
+  ],
+  [
+   "m58354",
+   "gauge pressure"
+  ],
+  [
+   "m58355",
+   "hydraulic jack"
+  ],
+  [
+   "m58355",
+   "hydrostatic equilibrium"
+  ],
+  [
+   "m58355",
+   "Pascal’s principle"
+  ],
+  [
+   "m58356",
+   "Archimedes’ principle"
+  ],
+  [
+   "m58356",
+   "buoyant force"
+  ],
+  [
+   "m58357",
+   "flow rate"
+  ],
+  [
+   "m58357",
+   "ideal fluid"
+  ],
+  [
+   "m58357",
+   "laminar flow"
+  ],
+  [
+   "m58357",
+   "turbulent flow"
+  ],
+  [
+   "m58357",
+   "viscosity"
+  ],
+  [
+   "m58358",
+   "Bernoulli’s equation"
+  ],
+  [
+   "m58358",
+   "Bernoulli’s principle"
+  ],
+  [
+   "m58359",
+   "Poiseuille’s law"
+  ],
+  [
+   "m58359",
+   "Poiseuille’s law for resistance"
+  ],
+  [
+   "m58359",
+   "Reynolds number"
+  ],
+  [
+   "m58359",
+   "turbulence"
+  ],
+  [
+   "m58361",
+   "amplitude (A)"
+  ],
+  [
+   "m58361",
+   "equilibrium position"
+  ],
+  [
+   "m58361",
+   "force constant (k)"
+  ],
+  [
+   "m58361",
+   "frequency (f)"
+  ],
+  [
+   "m58361",
+   "oscillation"
+  ],
+  [
+   "m58361",
+   "periodic motion"
+  ],
+  [
+   "m58361",
+   "period (T)"
+  ],
+  [
+   "m58361",
+   "phase shift"
+  ],
+  [
+   "m58361",
+   "simple harmonic motion (SHM)"
+  ],
+  [
+   "m58361",
+   "simple harmonic oscillator"
+  ],
+  [
+   "m58362",
+   "elastic potential energy"
+  ],
+  [
+   "m58362",
+   "restoring force"
+  ],
+  [
+   "m58362",
+   "stable equilibrium point"
+  ],
+  [
+   "m58364",
+   "physical pendulum"
+  ],
+  [
+   "m58364",
+   "simple pendulum"
+  ],
+  [
+   "m58364",
+   "torsional pendulum"
+  ],
+  [
+   "m58365",
+   "critically damped"
+  ],
+  [
+   "m58365",
+   "natural angular frequency"
+  ],
+  [
+   "m58365",
+   "overdamped"
+  ],
+  [
+   "m58365",
+   "underdamped"
+  ],
+  [
+   "m58366",
+   "resonance"
+  ],
+  [
+   "m58368",
+   "longitudinal wave"
+  ],
+  [
+   "m58368",
+   "mechanical wave"
+  ],
+  [
+   "m58368",
+   "transverse wave"
+  ],
+  [
+   "m58368",
+   "wave"
+  ],
+  [
+   "m58368",
+   "wave velocity"
+  ],
+  [
+   "m58368",
+   "wave speed"
+  ],
+  [
+   "m58368",
+   "wavelength"
+  ],
+  [
+   "m58369",
+   "linear wave equation"
+  ],
+  [
+   "m58369",
+   "pulse"
+  ],
+  [
+   "m58369",
+   "wave function"
+  ],
+  [
+   "m58369",
+   "wave number"
+  ],
+  [
+   "m58371",
+   "intensity (I)"
+  ],
+  [
+   "m58372",
+   "constructive interference"
+  ],
+  [
+   "m58372",
+   "destructive interference"
+  ],
+  [
+   "m58372",
+   "fixed boundary condition"
+  ],
+  [
+   "m58372",
+   "free boundary condition"
+  ],
+  [
+   "m58372",
+   "interference"
+  ],
+  [
+   "m58372",
+   "superposition"
+  ],
+  [
+   "m58373",
+   "antinode"
+  ],
+  [
+   "m58373",
+   "fundamental frequency"
+  ],
+  [
+   "m58373",
+   "node"
+  ],
+  [
+   "m58373",
+   "normal mode"
+  ],
+  [
+   "m58373",
+   "overtone"
+  ],
+  [
+   "m58373",
+   "standing wave"
+  ],
+  [
+   "m58375",
+   "hearing"
+  ],
+  [
+   "m58375",
+   "sound"
+  ],
+  [
+   "m58377",
+   "loudness"
+  ],
+  [
+   "m58377",
+   "notes"
+  ],
+  [
+   "m58377",
+   "phon"
+  ],
+  [
+   "m58377",
+   "pitch"
+  ],
+  [
+   "m58377",
+   "sound intensity level"
+  ],
+  [
+   "m58377",
+   "sound pressure level"
+  ],
+  [
+   "m58377",
+   "timbre"
+  ],
+  [
+   "m58377",
+   "transducer"
+  ],
+  [
+   "m58378",
+   "fundamental"
+  ],
+  [
+   "m58378",
+   "harmonics"
+  ],
+  [
+   "m58378",
+   "overtones"
+  ],
+  [
+   "m58380",
+   "beat frequency"
+  ],
+  [
+   "m58380",
+   "beats"
+  ],
+  [
+   "m58381",
+   "Doppler effect"
+  ],
+  [
+   "m58381",
+   "Doppler shift"
+  ],
+  [
+   "m58382",
+   "bow wake"
+  ],
+  [
+   "m58382",
+   "shock wave"
+  ],
+  [
+   "m58382",
+   "sonic boom"
+  ]
+ ],
+ "unresolved": [
+  {
+   "term": "kinetic friction",
+   "key": "/m58304--term-00003",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "rthenthefrictionbetweenthemiscalled",
+   "contextAfter": "",
+   "candidates": [
+    [
+     40,
+     236,
+     1450
+    ],
+    [
+     40,
+     236,
+     1046
+    ],
+    [
+     16,
+     236,
+     1243
+    ],
+    [
+     9,
+     241,
+     1075
+    ]
+   ]
+  },
+  {
+   "term": "coefficient of static friction",
+   "key": "/m58304--term-00004",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "and",
+   "candidates": [
+    [
+     8,
+     237,
+     496
+    ],
+    [
+     6,
+     239,
+     456
+    ],
+    [
+     5,
+     241,
+     1546
+    ],
+    [
+     4,
+     237,
+     1575
+    ]
+   ]
+  },
+  {
+   "term": "coefficient of kinetic friction",
+   "key": "/m58304--term-00005",
+   "moduleRange": [
+    236,
+    246
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "",
+   "candidates": [
+    [
+     5,
+     237,
+     864
+    ],
+    [
+     3,
+     244,
+     1219
+    ],
+    [
+     3,
+     244,
+     1066
+    ],
+    [
+     3,
+     242,
+     1211
+    ]
+   ]
+  },
+  {
+   "term": "drag coefficient",
+   "key": "/m58306--term-00002",
+   "moduleRange": [
+    253,
+    263
+   ],
+   "contextBefore": "isthe",
+   "contextAfter": "",
+   "candidates": [
+    [
+     5,
+     253,
+     1638
+    ],
+    [
+     5,
+     253,
+     1109
+    ],
+    [
+     3,
+     260,
+     1094
+    ],
+    [
+     3,
+     256,
+     1198
+    ]
+   ]
+  },
+  {
+   "term": "bungee cord",
+   "key": "/m58719--term-00004",
+   "moduleRange": [
+    277,
+    285
+   ],
+   "contextBefore": "a",
+   "contextAfter": "isessentiallyaverylongrubberbandtha",
+   "candidates": []
+  },
+  {
+   "term": "power",
+   "key": "/m58310--term-00003",
+   "moduleRange": [
+    291,
+    301
+   ],
+   "contextBefore": "frequentlyreferredtoasjustplain",
+   "contextAfter": "",
+   "candidates": [
+    [
+     31,
+     292,
+     944
+    ],
+    [
+     31,
+     292,
+     939
+    ],
+    [
+     30,
+     292,
+     949
+    ],
+    [
+     5,
+     296,
+     887
+    ]
+   ]
+  }
+ ]
+}

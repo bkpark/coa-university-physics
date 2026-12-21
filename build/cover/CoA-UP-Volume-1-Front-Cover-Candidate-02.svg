@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.5in" height="11in" viewBox="0 0 612 792" role="img" aria-labelledby="title desc">
+  <title id="title">University Physics, Volume 1 — College of Alameda Edition, Version 1.0</title>
+  <desc id="desc">Warm ivory lettering on violet-indigo. A single tilted elliptical orbit carries a small ivory point. Original text by Samuel J. Ling, Jeff Sanny and William Moebs, OpenStax, Rice University.</desc>
+  <rect id="field" width="612" height="792" fill="#25213F"/>
+  <g id="edition" fill="#F5EFDF" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <text x="52" y="64" letter-spacing=".35">College of Alameda Edition</text>
+    <text x="560" y="64" text-anchor="end">Version 1.0</text>
+  </g>
+  <g id="book-title" fill="#FBF3E3" font-family="Baskerville Old Face, Georgia, serif">
+    <text x="47" y="198" font-size="100" letter-spacing="-2.9">University</text>
+    <text x="47" y="286" font-size="100" letter-spacing="-2.9">Physics</text>
+  </g>
+  <text id="volume" x="53" y="336" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#F5EFDF">Volume 1</text>
+  <g id="orbit" transform="translate(332 493) rotate(-26)">
+    <ellipse cx="0" cy="0" rx="226" ry="76" fill="none" stroke="#C3B5A7" stroke-width="1.6"/>
+    <circle cx="195.721741" cy="-38" r="5.6" fill="#F8E7C7"/>
+  </g>
+  <g id="credits" fill="#F5EFDF">
+    <text x="52" y="676" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CCCB">Based on the OpenStax textbook by</text>
+    <text x="52" y="698" font-family="Segoe UI, Arial, sans-serif" font-size="15">Samuel J. Ling · Jeff Sanny · William Moebs</text>
+    <text x="52" y="719" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CCCB">Original textbook published by OpenStax at Rice University</text>
+  </g>
+</svg>

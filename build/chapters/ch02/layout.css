@@ -1,0 +1,131 @@
+@page { size: Letter; margin: 37pt 44pt 39pt; }
+@media print {
+  body { font-size: 10.5pt; line-height: 1.28; }
+  /* MathJax's clipped assistive copy can still enlarge Chromium's print viewport.
+     Constrain its box, while preserving all underlying MathML and visible SVG ink. */
+  mjx-assistive-mml { contain: strict !important; max-width: 1px !important; max-height: 1px !important; }
+  main, #chapter-2 { width: 524pt; max-width: none; }
+  #chapter-2, #chapter-2 .chapter-review { break-before: auto; }
+  #chapter-2 .layout-page { display: flow-root; break-after: page; }
+  #chapter-2 .layout-page:last-child { break-after: auto; }
+  .column-row { display: flex; align-items: flex-start; column-gap: 21pt; }
+  .print-column { display: flow-root; width: 251.5pt; flex: none; min-width: 0; }
+  .full-band { display: flow-root; }
+  .opener-columns { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 21pt; align-items: start; }
+  .opener-prose > :first-child { margin-top: 0; }
+  h1 { margin: 0 0 4pt; }
+  .unit { margin: 0 0 9pt; }
+  h2 { font-size: 16pt; margin: 13pt 0 5pt; }
+  h3 { margin: 9pt 0 4pt; }
+  h4 { margin: 8pt 0 3pt; }
+  p,.para { margin: 4pt 0; orphans: 2; widows: 2; }
+  .module { margin: 0; }
+  figure { margin: 5pt 0; break-inside: avoid; }
+  /* The artwork has its own print width. The figure reserves its enclosing
+     column, including any established inset inside an example or exercise. */
+  #chapter-2 figure:not(.pilot-side-caption) { display: block; float: none; width: auto; }
+  #chapter-2 figure:not(.pilot-side-caption) > .media { display: block; text-align: center; line-height: 0; }
+  #chapter-2 figure:not(.pilot-side-caption) figcaption { text-align: left; }
+  #chapter-2 img { vertical-align: middle; max-width: 100%; max-height: none; height: auto; }
+  .picture { text-align: center; display: block; margin: 6pt 0; break-inside: avoid; }
+  figcaption { margin: 4pt 0 0; font-size: 9pt; line-height: 1.25; }
+  .side-caption { display: grid; grid-template-columns: var(--art-width) minmax(0,1fr); gap: 12pt; align-items: start; }
+  .side-caption figcaption { margin: 0; text-align: left; }
+  .side-caption[data-number="12"] { column-gap: 8pt; }
+  figcaption .print-quantity { white-space: nowrap; }
+  .equation { margin: 5pt 0; }
+  .note,.objectives,.example { margin: 7pt 0; padding-left: 7pt; padding-right: 4pt; }
+  .note.equation-callout { padding: 0; }
+  .exercise { display: block; margin: 5pt 0; }
+  .exercise-number { float: left; width: 23pt; }
+  .exercise-body { margin-left: 24pt; }
+  table { margin: 6pt 0; }
+  .interactive-link { overflow-wrap: anywhere; }
+  .definition { margin: 4pt 0; }
+  .glossary-alphabetical { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 21pt; align-items: start; }
+  .chapter-link-marker { font-size: 7.5pt; }
+  .interactive-launch a, .interactive-original-launch { text-decoration: underline; }
+  .coa-interactive-preview { margin-top: 6pt; break-inside: avoid; }
+  .coa-interactive-preview > a { display: block; width: 196.5pt; max-width: 100%; line-height: 0; }
+  #chapter-2 .coa-interactive-preview img { display: block; width: 100%; height: auto; }
+  .coa-interactive-preview .preview-credit { margin: 4pt 0 0; font: 7.5pt/1.25 Arial, sans-serif; }
+  .chapter-end-links a { overflow-wrap: anywhere; }
+  .chapter-review .section > h3 { color: #30556b; }
+  .chapter-review tr { break-inside: avoid; }
+  .precession-row { position:relative; display:flow-root; }
+  .precession-row > .para { width:251.5pt; }
+  .precession-reserve { float:right; width:251.5pt; }
+  .precession-plane { position:absolute; top:0; right:0; width:251.5pt; display:flow-root; }
+  #chapter-2 .precession-plane > figure { float:right; width:100%; }
+  #chapter-2 .coa-interactive-preview > a { width:173pt; }
+  .preview-caption { font-size:9pt;line-height:1.25;margin:4pt 0; }
+}
+
+@media print {
+  .worked-float-anchor { position: relative; height: 0; }
+  .worked-float-plane { position: absolute; width: 251.5pt; display: flow-root; }
+  #chapter-2 .worked-float-plane > figure { float: right; width: 100%; margin: 0; clear: both; }
+  .worked-float-space { width: 100%; float: right; clear: both; }
+  .worked-float-space + * { clear: both; }
+}
+
+@media print {
+ .chapter-end-links {column-count:1}
+ .chapter-end-links a {overflow-wrap:anywhere}
+ .instructor-key-table table {width:100%;table-layout:fixed}
+ .module > .table-wrap.wide th, .module > .table-wrap.wide td {padding:2pt 5pt}
+ .full-band .side-caption {max-width:100%}
+}
+
+@media print {
+  .problem-table-float {float:left;clear:both;width:100%;margin:4pt 0}
+  .problem-table-float td,.problem-table-float th {padding:2pt 4pt}
+  .problem-table-float + .picture {clear:both}
+  .problem:has(.problem-table-float) {display:flow-root}
+  .chapter-end-links > .para {break-inside:avoid}
+}
+
+@media print {
+  .print-column:has(> .float-reservation) :is(.note,.example,.objectives){clear:both}
+}
+
+@media print {
+  #chapter-2 figure[data-problem-figure] figcaption {text-align:center}
+  .review-span-anchor {position:relative;height:0; margin:0; padding:0}
+  .review-span-plane {position:absolute;display:flow-root}
+  .review-span-plane > .table-wrap.wide th, .review-span-plane > .table-wrap.wide td {padding:2pt 5pt}
+  .review-span-plane > .table-wrap, .review-span-plane > figure {margin:0}
+  .review-bottom-slot, .review-band-slot {display:flow-root; clear:both; width:100%}
+}
+
+@media print {
+  .table-wrap[data-table-number] { display: flow-root; margin: 4pt 0; }
+  .table-wrap[data-table-number] table { width: 100%; margin: 0; }
+  .table-wrap[data-table-number] caption h4 { display: inline; font: inherit; }
+  .table-wrap[data-table-number] caption { text-align: left; margin: 0 0 4pt; }
+  .table-wrap[data-table-number] th, .table-wrap[data-table-number] td { padding: 2pt 4pt; }
+}
+
+@media print {
+  .table-wrap .table-source { margin: 3pt 0 0; font-size: 9pt; line-height: 1.25; }
+  .table-source a { text-decoration: underline; }
+}
+
+.coa-interactive-preview { margin-top:5pt; break-inside:avoid; }
+.coa-interactive-preview > a { display:block; width:173pt; max-width:100%; line-height:0; }
+#chapter-2 .coa-interactive-preview img { display:block; width:100%; height:auto; }
+.coa-interactive-preview .preview-credit { margin:4pt 0 0; font:7.5pt/1.25 Arial,sans-serif; }
+
+#chapter-2 .coa-interactive-preview > a:has(img[src*="Normal-Modes"]) {width:210pt;}
+
+@media print {
+  #chapter-2 .controls-preview .coa-interactive-preview > a { width: 238pt; max-width: 100%; margin-inline: auto; }
+  #chapter-2 .controls-preview .coa-interactive-preview > a:has(img[src*="Normal-Modes"]) { width: 454pt; }
+  .derivation-bridge { margin: 4pt 0; }
+}
+
+/* A single intact callout can follow the check question in the worked example's facing column. */
+#chapter-2 .vector-preview-box {margin-block:6pt; padding-block:5pt}
+.vector-preview-box .coa-interactive-preview {margin:4pt 0 0}
+#chapter-2 .vector-preview-box .coa-interactive-preview > a {width:100%}
+#chapter-2 .vector-preview-box .preview-credit {margin:3pt 0 0;font:8pt/1.2 Arial,sans-serif}

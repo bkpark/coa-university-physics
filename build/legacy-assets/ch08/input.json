@@ -1,0 +1,874 @@
+{
+  "n": 8,
+  "title": "8 Potential Energy and Conservation of Energy",
+  "range": [
+    450,
+    496
+  ],
+  "images": [
+    {
+      "anchor": "m58311--fs-id1165038011145",
+      "label": "Figure 8.1",
+      "sig": "ad62efb527fad2442f9202bc5663ee621c41e888d99955e23ae5605f10ac4d39",
+      "width": 481.0,
+      "height": 222.17,
+      "page": 450,
+      "src": "input/media/CNX_UPhysics_08_00_CO.jpg"
+    },
+    {
+      "anchor": "m58312--fs-id1165035906458",
+      "label": "Figure 8.2",
+      "sig": "8d5b5f2350966eb09b752712d31a394f65c5b056f7e80fbd9d1ca3d841df6f0e",
+      "width": 481.0,
+      "height": 192.84,
+      "page": 451,
+      "src": "input/media/CNX_UPhysics_08_01_football.jpg"
+    },
+    {
+      "anchor": "m58312--fs-id1165039085986",
+      "label": "Figure 8.3",
+      "sig": "038e063a52156edd27bc8d2c3f0d44f0007dfbf765c2602ca2b385d04ab9b62d",
+      "width": 461.93,
+      "height": 99.72,
+      "page": 454,
+      "src": "input/media/CNX_UPhysics_08_01_GrBlueHill.jpg"
+    },
+    {
+      "anchor": "m58312--fs-id1165039475145",
+      "label": "Figure 8.4",
+      "sig": "f1a0114d1b572dbd914d8ac118ad209b10e9ced9c28cd873e47d16a547817771",
+      "width": 163.51,
+      "height": 203.1,
+      "page": 456,
+      "src": "input/media/CNX_UPhysics_08_01_VertM-S_new.jpg"
+    },
+    {
+      "anchor": "m58312--fs-id1165036147313",
+      "label": "Figure 8.5",
+      "sig": "e414e5b5351f786338eb36077525f8ae0bd285b9f09eeb8a29140800e758e334",
+      "width": 481.0,
+      "height": 349.75,
+      "page": 457,
+      "src": "input/media/CNX_UPhysics_08_01_Bungee.jpg"
+    },
+    {
+      "anchor": "m58313--fs-id1165039066258",
+      "label": "Figure 8.6",
+      "sig": "83eac8ed406d17b392094108c2870dff39d100cb7c4ad076ad500fa225879a66",
+      "width": 357.82,
+      "height": 244.9,
+      "page": 461,
+      "src": "input/media/CNX_UPhysics_08_02_Grinding.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165037878024",
+      "label": "Figure 8.7",
+      "sig": "ebd700d13e92aa06ee5fdfeccb917dc637049353e9411e9ffd0495ebb38b46d5",
+      "width": 255.16,
+      "height": 219.97,
+      "page": 465,
+      "src": "input/media/CNX_UPhysics_08_03_SimpPend.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165038341146",
+      "label": "Figure 8.8",
+      "sig": "accf67ba6afea46d615a576f0e1e53da827ece9224b7facb04402864147a86cd",
+      "width": 461.93,
+      "height": 158.38,
+      "page": 467,
+      "src": "input/media/CNX_UPhysics_08_03_EnergyBars.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165037987067",
+      "label": "Figure 8.9",
+      "sig": "9a895f04c3efdc84c048b87737290ea16d46e0c485eda14f572e7ec4c17f2881",
+      "width": 461.93,
+      "height": 367.35,
+      "page": 468,
+      "src": "input/media/CNX_UPhysics_08_03_Helicopter.jpg"
+    },
+    {
+      "anchor": "m58315--fs-id1165037189518",
+      "label": "Figure 8.10",
+      "sig": "64da23484888b97d6087ad5ade43817895e1e4af78f96bd1f8c4442ae3844a37",
+      "width": 382.75,
+      "height": 222.17,
+      "page": 471,
+      "src": "input/media/CNX_UPhysics_08_04_PEgrav.jpg"
+    },
+    {
+      "anchor": "m58315--fs-id1165038045277",
+      "label": "Figure 8.11",
+      "sig": "cdb464ebcc31783a2f2270b008ee94f414f5a0eecc82d3a014a1f10b12578018",
+      "width": 481.0,
+      "height": 195.77,
+      "page": 472,
+      "src": "input/media/CNX_UPhysics_08_04_PEspring.jpg"
+    },
+    {
+      "anchor": "m58315--fs-id1165038354080",
+      "label": "Figure 8.12",
+      "sig": "54f830fa9018f8a0b96ed7d893d1637e54f319041d76c2a15a5ec79bcd2d682c",
+      "width": 461.93,
+      "height": 338.02,
+      "page": 473,
+      "src": "input/media/CNX_UPhysics_08_04_PE2blWell.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036996696",
+      "label": "Figure 8.13",
+      "sig": "3b21cb7dd58fa9a0a15dae9989540e4b0612bdf725ab17cf6afdad110c7b4fb1",
+      "width": 481.0,
+      "height": 367.35,
+      "page": 476,
+      "src": "input/media/CNX_UPhysics_08_05_EnerForms.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036765787",
+      "label": "Figure 8.14",
+      "sig": "109280cab0d6b2027ddadc1a56bcb2a2fe7b56d4b9bf99608e72c0c6be1bb25a",
+      "width": 481.0,
+      "height": 261.76,
+      "page": 477,
+      "src": "input/media/CNX_UPhysics_08_05_EnergyRes.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036775974",
+      "label": "Figure 8.15",
+      "sig": "3078c65eeee20fcbbcf61eb0580c24235afc21deae30df8f3cf82b88fd3d1fc9",
+      "width": 481.0,
+      "height": 274.23,
+      "page": 478,
+      "src": "input/media/CNX_UPhysics_08_05_SolarCell.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165037181917",
+      "label": "Unnumbered — Exercise 11",
+      "sig": "3752274bb1b67c2d4737d2e98e02b95c40290320a0b43b9f39bd6ae950ce9050",
+      "width": 343.88,
+      "height": 190.64,
+      "page": 483,
+      "src": "input/media/CNX_UPhysics_08_03_Q2_img.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165036784408",
+      "label": "Unnumbered — Exercise 14",
+      "sig": "9a1423cfd42348c34f5cf27ef95b2b118282ad08f3124fbbf67fee03ef98abdf",
+      "width": 340.95,
+      "height": 139.31,
+      "page": 484,
+      "src": "input/media/CNX_UPhysics_08_03_Q5_img.jpg"
+    },
+    {
+      "anchor": "m58313--fs-id1165035721594",
+      "label": "Unnumbered — Exercise 30",
+      "sig": "fe60efa9fba280a1bba04da998c943de818d42a364492a59cbfa62fe368e3a11",
+      "width": 342.42,
+      "height": 117.32,
+      "page": 486,
+      "src": "input/media/CNX_UPhysics_08_02_P10_img-CoA.svg"
+    },
+    {
+      "anchor": "m58314--fs-id1165038299425",
+      "label": "Unnumbered — Exercise 38",
+      "sig": "1fc2a5f88b9a1502319cb796b4c2a5b151394943e6d6ae3bc993faab3223c10f",
+      "width": 342.42,
+      "height": 114.38,
+      "page": 487,
+      "src": "input/media/CNX_UPhysics_08_02_P11_img.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165038016434",
+      "label": "Unnumbered — Exercise 42",
+      "sig": "999b24559f60026890b83dea57a206ea3d503049860577450b8c04693cdee773",
+      "width": 277.89,
+      "height": 159.11,
+      "page": 487,
+      "src": "input/media/CNX_UPhysics_08_03_P8_img.jpg"
+    },
+    {
+      "anchor": "m58314--fs-id1165038340684",
+      "label": "Unnumbered — Exercise 43",
+      "sig": "218ccb3bf1d817a872b1e34507851fcf3e09623bfee3f801bcc03d95c8306fb0",
+      "width": 258.83,
+      "height": 240.5,
+      "page": 488,
+      "src": "input/media/CNX_UPhysics_08_03_P9_img.jpg"
+    },
+    {
+      "anchor": "m58315--fs-id1165037228618",
+      "label": "Unnumbered — Exercise 49",
+      "sig": "35b65e3f81e66e794591f53abe566323a32757f97ca7e1e568cccc3c28901339",
+      "width": 340.95,
+      "height": 152.51,
+      "page": 489,
+      "src": "input/media/CNX_UPhysics_08_04_P5_img.jpg"
+    },
+    {
+      "anchor": "m58315--fs-id1165038396710",
+      "label": "Unnumbered — Exercise 50",
+      "sig": "eb222a2400edbbc48f0c56c3eb734ed0399f1321be1bbc25ddcf989e50c51537",
+      "width": 342.42,
+      "height": 211.17,
+      "page": 489,
+      "src": "input/media/CNX_UPhysics_08_04_P6_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036767534",
+      "label": "Unnumbered — Exercise 60",
+      "sig": "58ec01f5fb7d4a380cae4c00dfb438a4fd809ce654c2f7a6e807c6944bf36c91",
+      "width": 340.95,
+      "height": 112.18,
+      "page": 490,
+      "src": "input/media/CNX_UPhysics_08_02_P9_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036898957",
+      "label": "Unnumbered — Exercise 64",
+      "sig": "2e689263b7ed89a18366a4bc25fffcbb933f3b441f74c1fb7a34fb72f80f68db",
+      "width": 337.29,
+      "height": 149.58,
+      "page": 491,
+      "src": "input/media/CNX_UPhysics_08_03_P21_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165038280923",
+      "label": "Unnumbered — Exercise 68",
+      "sig": "6f4b2adf0cb64014fd05b1a6c967e2a60bfd8f078e07d64d2746b9a641161d0c",
+      "width": 294.76,
+      "height": 163.51,
+      "page": 492,
+      "src": "input/media/CNX_UPhysics_08_03_P25_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165038058952",
+      "label": "Unnumbered — Exercise 71",
+      "sig": "5b97c693a7c003104affdd877db2f57e2b1d94f4aea4e0ce5266fbfd98df0ac0",
+      "width": 277.89,
+      "height": 160.58,
+      "page": 492,
+      "src": "input/media/CNX_UPhysics_08_03_P13_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036766916",
+      "label": "Unnumbered — Exercise 72",
+      "sig": "6adac2bc269ac6bccb4979e81b598b75612f2174ee1b1597e02c19e5edd313c4",
+      "width": 280.83,
+      "height": 302.82,
+      "page": 493,
+      "src": "input/media/CNX_UPhysics_08_03_P14_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165038183118",
+      "label": "Unnumbered — Exercise 74",
+      "sig": "ba0780422a182cd4faefb9aac5a1fab449a5eece707d6ea096b514fb3f3bb1f8",
+      "width": 337.29,
+      "height": 129.78,
+      "page": 493,
+      "src": "input/media/CNX_UPhysics_08_03_P16_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165038308083",
+      "label": "Unnumbered — Exercise 75",
+      "sig": "f838797c1e8e7a6042feb187b864169fcb26e047038fed8975ad8249ad94e7ca",
+      "width": 282.29,
+      "height": 166.44,
+      "page": 494,
+      "src": "input/media/CNX_UPhysics_08_03_P17_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165037883879",
+      "label": "Unnumbered — Exercise 76",
+      "sig": "98b526a2326f4ba3f29db3e8a9455a2ec4c9bf9c08af0b42e21b175dc719f0d1",
+      "width": 334.35,
+      "height": 194.31,
+      "page": 494,
+      "src": "input/media/CNX_UPhysics_08_03_P18_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165036784229",
+      "label": "Unnumbered — Exercise 77",
+      "sig": "c28704795ea8ee79f70266699b549977c54e17a7c1e6fa94d1d8fa0cec1de75f",
+      "width": 335.82,
+      "height": 119.52,
+      "page": 494,
+      "src": "input/media/CNX_UPhysics_08_03_P19_img.jpg"
+    },
+    {
+      "anchor": "m58661--fs-id1165038044861",
+      "label": "Unnumbered — Exercise 83",
+      "sig": "7def21b424c0812d5c7dcf61509c294b320949c11972e13bf5f32fb50fa1fe0e",
+      "width": 342.42,
+      "height": 276.43,
+      "page": 495,
+      "src": "input/media/CNX_UPhysics_08_03_P30_img.jpg"
+    }
+  ],
+  "math": 328,
+  "exercises": [
+    [
+      "m58312--fs-id1165035695796",
+      "8.1"
+    ],
+    [
+      "m58312--fs-id1165035926252",
+      "8.2"
+    ],
+    [
+      "m58312--fs-id1165039472655",
+      "8.3"
+    ],
+    [
+      "m58312--fs-id1165039237492",
+      "8.4"
+    ],
+    [
+      "m58313--fs-id1165039413211",
+      "8.5"
+    ],
+    [
+      "m58313--fs-id1165039396976",
+      "8.6"
+    ],
+    [
+      "m58314--fs-id1165037011360",
+      "8.7"
+    ],
+    [
+      "m58314--fs-id1165038308408",
+      "8.8"
+    ],
+    [
+      "m58314--fs-id1165038339785",
+      "8.9"
+    ],
+    [
+      "m58315--fs-id1165037217195",
+      "8.10"
+    ],
+    [
+      "m58315--fs-id1165036771290",
+      "8.11"
+    ],
+    [
+      "m58312--fs-id1165039088707",
+      "1"
+    ],
+    [
+      "m58312--fs-id1165035863734",
+      "2"
+    ],
+    [
+      "m58312--fs-id1165035664421",
+      "3"
+    ],
+    [
+      "m58312--fs-id1165035609975",
+      "4"
+    ],
+    [
+      "m58312--fs-id1165035640115",
+      "5"
+    ],
+    [
+      "m58312--fs-id1165035951008",
+      "6"
+    ],
+    [
+      "m58313--fs-id1165039277023",
+      "7"
+    ],
+    [
+      "m58313--fs-id1165036143666",
+      "8"
+    ],
+    [
+      "m58313--fs-id1165039518294",
+      "9"
+    ],
+    [
+      "m58314--fs-id1165037917646",
+      "10"
+    ],
+    [
+      "m58314--fs-id1165037202426",
+      "11"
+    ],
+    [
+      "m58314--fs-id1165037061668",
+      "12"
+    ],
+    [
+      "m58314--fs-id1165037215522",
+      "13"
+    ],
+    [
+      "m58314--fs-id1165037088601",
+      "14"
+    ],
+    [
+      "m58314--fs-id1165036993708",
+      "15"
+    ],
+    [
+      "m58314--fs-id1165036735924",
+      "16"
+    ],
+    [
+      "m58314--fs-id1165037058344",
+      "17"
+    ],
+    [
+      "m58314--fs-id1165037024607",
+      "18"
+    ],
+    [
+      "m58312--fs-id1165035974202",
+      "19"
+    ],
+    [
+      "m58312--fs-id1165039195103",
+      "20"
+    ],
+    [
+      "m58312--fs-id1165035678778",
+      "21"
+    ],
+    [
+      "m58312--fs-id1165038995791",
+      "22"
+    ],
+    [
+      "m58312--fs-id1165039000504",
+      "23"
+    ],
+    [
+      "m58313--fs-id1165039288028",
+      "24"
+    ],
+    [
+      "m58313--fs-id1165035772880",
+      "25"
+    ],
+    [
+      "m58313--fs-id1165039450002",
+      "26"
+    ],
+    [
+      "m58313--fs-id1165035907249",
+      "27"
+    ],
+    [
+      "m58313--fs-id1165035870692",
+      "28"
+    ],
+    [
+      "m58313--fs-id1165039248659",
+      "29"
+    ],
+    [
+      "m58313--fs-id1165039094222",
+      "30"
+    ],
+    [
+      "m58314--fs-id1165037017982",
+      "31"
+    ],
+    [
+      "m58314--fs-id1165036966040",
+      "32"
+    ],
+    [
+      "m58314--fs-id1165038348620",
+      "33"
+    ],
+    [
+      "m58314--fs-id1165036987342",
+      "34"
+    ],
+    [
+      "m58314--fs-id1165037015452",
+      "35"
+    ],
+    [
+      "m58314--fs-id1165036751450",
+      "36"
+    ],
+    [
+      "m58314--fs-id1165037260938",
+      "37"
+    ],
+    [
+      "m58314--fs-id1165038307740",
+      "38"
+    ],
+    [
+      "m58314--fs-id1165036992728",
+      "39"
+    ],
+    [
+      "m58314--fs-id1165037000139",
+      "40"
+    ],
+    [
+      "m58314--fs-id1165038377462",
+      "41"
+    ],
+    [
+      "m58314--fs-id1165037925102",
+      "42"
+    ],
+    [
+      "m58314--fs-id1165037923487",
+      "43"
+    ],
+    [
+      "m58314--fs-id1165036893205",
+      "44"
+    ],
+    [
+      "m58315--fs-id1165037161695",
+      "45"
+    ],
+    [
+      "m58315--fs-id1165038046554",
+      "46"
+    ],
+    [
+      "m58315--fs-id1165036833978",
+      "47"
+    ],
+    [
+      "m58315--fs-id1165038273127",
+      "48"
+    ],
+    [
+      "m58315--fs-id1165037089798",
+      "49"
+    ],
+    [
+      "m58315--fs-id1165036976395",
+      "50"
+    ],
+    [
+      "m58315--fs-id1165037046686",
+      "51"
+    ],
+    [
+      "m58661--fs-id1165038341944",
+      "52"
+    ],
+    [
+      "m58661--fs-id1165037976761",
+      "53"
+    ],
+    [
+      "m58661--fs-id1165037224601",
+      "54"
+    ],
+    [
+      "m58661--fs-id1165037985090",
+      "55"
+    ],
+    [
+      "m58661--fs-id1165036785074",
+      "56"
+    ],
+    [
+      "m58661--fs-id1165038248213",
+      "57"
+    ],
+    [
+      "m58661--fs-id1165038033631",
+      "58"
+    ],
+    [
+      "m58661--fs-id1165037090321",
+      "59"
+    ],
+    [
+      "m58661--fs-id1165038370525",
+      "60"
+    ],
+    [
+      "m58661--fs-id1165037997720",
+      "61"
+    ],
+    [
+      "m58661--fs-id1165038337648",
+      "62"
+    ],
+    [
+      "m58661--fs-id1165036846980",
+      "63"
+    ],
+    [
+      "m58661--fs-id1165037217195",
+      "64"
+    ],
+    [
+      "m58661--fs-id1165038384337",
+      "65"
+    ],
+    [
+      "m58661--fs-id1165038172780",
+      "66"
+    ],
+    [
+      "m58661--fs-id1165038232682",
+      "67"
+    ],
+    [
+      "m58661--fs-id1165037857365",
+      "68"
+    ],
+    [
+      "m58661--fs-id1165038052646",
+      "69"
+    ],
+    [
+      "m58661--fs-id1165038011534",
+      "70"
+    ],
+    [
+      "m58661--fs-id1165038107242",
+      "71"
+    ],
+    [
+      "m58661--fs-id1165038341907",
+      "72"
+    ],
+    [
+      "m58661--fs-id1165037156646",
+      "73"
+    ],
+    [
+      "m58661--fs-id1165037262240",
+      "74"
+    ],
+    [
+      "m58661--fs-id1165036880529",
+      "75"
+    ],
+    [
+      "m58661--fs-id1165037156443",
+      "76"
+    ],
+    [
+      "m58661--fs-id1165038034408",
+      "77"
+    ],
+    [
+      "m58661--fs-id1165036982306",
+      "78"
+    ],
+    [
+      "m58661--fs-id1165036854692",
+      "79"
+    ],
+    [
+      "m58661--fs-id1165037928536",
+      "80"
+    ],
+    [
+      "m58661--fs-id1165036783994",
+      "81"
+    ],
+    [
+      "m58661--fs-id1165037171597",
+      "82"
+    ],
+    [
+      "m58661--fs-id1165036884270",
+      "83"
+    ],
+    [
+      "m58661--fs-id1165037029550",
+      "84"
+    ],
+    [
+      "m58661--fs-id1165036770551",
+      "85"
+    ],
+    [
+      "m58661--fs-id1165036986368",
+      "86"
+    ],
+    [
+      "m58661--fs-id1165036765524",
+      "87"
+    ],
+    [
+      "m58661--fs-id1165036892024",
+      "88"
+    ],
+    [
+      "m58661--fs-id1165036990622",
+      "89"
+    ]
+  ],
+  "figures": 15,
+  "sha256": "e1278d4092aa1f86892b1414828e9ba56a6c014bf9f105577fdf0493ed1c56eb",
+  "incoming": [
+    "m58311",
+    "chapter-8",
+    "m58312",
+    "m58312--CNX_UPhysics_08_01_football",
+    "m58312--fs-id1165039502282",
+    "m58312--fs-id1165039502050",
+    "m58312--fs-id1165035686790",
+    "m58312--fs-id1165039099001",
+    "m58312--fs-id1165035695796",
+    "m58312--fs-id1165035676115",
+    "m58312--CNX_UPhysics_08_01_GrBlueHill",
+    "m58312--fs-id1165039441699",
+    "m58312--fs-id1165039398969",
+    "m58312--fs-id1165035926252",
+    "m58312--fs-id1165035743019",
+    "m58312--fs-id1165035980783",
+    "m58312--CNX_UPhysics_08_01_VertM-S",
+    "m58312--fs-id1165039472655",
+    "m58312--eip-335",
+    "m58312--fs-id1165039237492",
+    "m58312--fs-id1165036086155",
+    "m58313",
+    "m58313--fs-id1165035715443",
+    "m58313--fs-id1165035926247",
+    "m58313--fs-id1165035683736",
+    "m58313--fs-id1165035977729",
+    "m58313--fs-id1165036157389",
+    "m58313--fs-id1165039413211",
+    "m58314",
+    "m58313--fs-id1165039396976",
+    "m58314--fs-id1165036994785",
+    "m58314--fs-id1165036887138",
+    "m58314--CNX_UPhysics_08_03_SimpPend",
+    "m58314--fs-id1165037984959",
+    "m58314--CNX_UPhysics_08_03_EnergyBars",
+    "m58314--fs-id1165037011360",
+    "m58314--CNX_UPhysics_08_03_Helicopter",
+    "m58314--fs-id1165037899384",
+    "m58314--fs-id1165038308408",
+    "m58314--fs-id1165037186948",
+    "m58315",
+    "m58314--fs-id1165038339785",
+    "m58315--CNX_UPhysics_08_04_PEgrav",
+    "m58315--CNX_UPhysics_08_04_PEspring",
+    "m58315--fs-id1165037228509",
+    "m58315--CNX_UPhysics_08_04_PE2blWell",
+    "m58315--fs-id1165037217195",
+    "m58315--fs-id1165038177239",
+    "m58315--fs-id1165036771290",
+    "m58661",
+    "m58661--CNX_UPhysics_08_05_EnerForms",
+    "m58661--CNX_UPhysics_08_05_EnergyRes",
+    "m58661--CNX_UPhysics_08_05_SolarCell",
+    "m58312--fs-id1165039088707",
+    "m58312--fs-id1165035640115",
+    "m58312--fs-id1165035664421",
+    "m58313--fs-id1165039277023",
+    "m58314--fs-id1165037202426",
+    "m58314--fs-id1165037215522",
+    "m58313--fs-id1165039518294",
+    "m58314--fs-id1165037058344",
+    "m58312--fs-id1165035974202",
+    "m58314--fs-id1165036993708",
+    "m58312--fs-id1165035678778",
+    "m58312--fs-id1165039000504",
+    "m58313--fs-id1165035907249",
+    "m58313--fs-id1165035772880",
+    "m58313--fs-id1165039248659",
+    "m58314--fs-id1165037017982",
+    "m58314--fs-id1165037260938",
+    "m58314--fs-id1165037015452",
+    "m58314--fs-id1165038348620",
+    "m58314--fs-id1165037923487",
+    "m58314--fs-id1165038377462",
+    "m58314--fs-id1165036992728",
+    "m58315--fs-id1165037089798",
+    "m58315--fs-id1165036833978",
+    "m58315--fs-id1165037161695",
+    "m58315--fs-id1165037046686",
+    "m58661--fs-id1165037985090",
+    "m58661--fs-id1165037090321",
+    "m58661--fs-id1165037997720",
+    "m58661--fs-id1165037976761",
+    "m58661--fs-id1165038248213",
+    "m58661--fs-id1165036846980",
+    "m58661--fs-id1165038232682",
+    "m58661--fs-id1165038384337",
+    "m58661--fs-id1165038052646",
+    "m58661--fs-id1165038107242",
+    "m58661--fs-id1165037156646",
+    "m58661--fs-id1165036880529",
+    "m58661--fs-id1165038034408",
+    "m58661--fs-id1165036783994",
+    "m58661--fs-id1165036854692",
+    "m58661--fs-id1165036884270",
+    "m58661--fs-id1165036765524",
+    "m58661--fs-id1165036770551",
+    "m58661--fs-id1165036990622"
+  ],
+  "links": [
+    "#m58288",
+    "#m58308--fs-id1165038054728",
+    "#m58309",
+    "#m58311",
+    "#m58312",
+    "#m58312--CNX_UPhysics_08_01_GrBlueHill",
+    "#m58312--CNX_UPhysics_08_01_VertM-S",
+    "#m58312--CNX_UPhysics_08_01_football",
+    "#m58312--eip-335",
+    "#m58312--fs-id1165035676115",
+    "#m58312--fs-id1165035686790",
+    "#m58312--fs-id1165035743019",
+    "#m58312--fs-id1165035980783",
+    "#m58312--fs-id1165036086155",
+    "#m58312--fs-id1165039099001",
+    "#m58312--fs-id1165039398969",
+    "#m58312--fs-id1165039441699",
+    "#m58312--fs-id1165039502050",
+    "#m58312--fs-id1165039502282",
+    "#m58313--fs-id1165035683736",
+    "#m58313--fs-id1165035715443",
+    "#m58313--fs-id1165035926247",
+    "#m58313--fs-id1165035977729",
+    "#m58313--fs-id1165036157389",
+    "#m58314--CNX_UPhysics_08_03_EnergyBars",
+    "#m58314--CNX_UPhysics_08_03_Helicopter",
+    "#m58314--CNX_UPhysics_08_03_SimpPend",
+    "#m58314--fs-id1165036887138",
+    "#m58314--fs-id1165036994785",
+    "#m58314--fs-id1165037181917",
+    "#m58314--fs-id1165037186948",
+    "#m58314--fs-id1165037899384",
+    "#m58314--fs-id1165037984959",
+    "#m58315--CNX_UPhysics_08_04_PE2blWell",
+    "#m58315--CNX_UPhysics_08_04_PEgrav",
+    "#m58315--CNX_UPhysics_08_04_PEspring",
+    "#m58315--fs-id1165037228509",
+    "#m58315--fs-id1165038177239",
+    "#m58317",
+    "#m58325",
+    "#m58334",
+    "#m58360",
+    "#m58661--CNX_UPhysics_08_05_EnerForms",
+    "#m58661--CNX_UPhysics_08_05_EnergyRes",
+    "#m58661--CNX_UPhysics_08_05_SolarCell",
+    "#m58661--fs-id1165036766916",
+    "#m58661--fs-id1165036898957",
+    "#m58719",
+    "#m58719--fs-id1165035740928",
+    "#m58719--fs-id1165039209368",
+    "#m58719--fs-id1165039284876",
+    "https://phet.colorado.edu/sims/html/energy-skate-park/latest/energy-skate-park_en.html",
+    "https://www.youtube.com/watch?v=5EImc2acjPo",
+    "https://www.youtube.com/watch?v=5XmzSjqIPHs",
+    "https://www.youtube.com/watch?v=8cfeTZNcA3g",
+    "https://www.youtube.com/watch?v=9V7zbWNznbs",
+    "https://www.youtube.com/watch?v=AElKOeadjJw",
+    "https://www.youtube.com/watch?v=AM5EYO5wWMA",
+    "https://www.youtube.com/watch?v=hvjAr6cHUVM",
+    "https://www.youtube.com/watch?v=tWzbCk18wTw"
+  ]
+}

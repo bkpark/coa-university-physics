@@ -1,0 +1,16 @@
+{
+  "pages": 823,
+  "bookmarks": 3531,
+  "answerReturns": 1079,
+  "dpi": 144,
+  "visualDifferences": [],
+  "semanticDifferences": [],
+  "referenceSHA256": "8682633e5bbefea8b0e965ac6dce71656f758bbcea8ab2c15432fae87476ae75",
+  "builtSHA256": "f48faf8aa00076a3bd2913692c91e7b3618f6456c8e471335f280809e81cd503",
+  "namedDestinations": 13987,
+  "annotations": 3850,
+  "mathAttachments": 7817,
+  "altTexts": 9709,
+  "environment": "Independent HTTPS clone on the original Windows machine, separate output and Python virtual environment; public pinned Chrome for Testing, Node, npm and Python dependencies. Worked without a previous chapter or volume PDF as input.",
+  "pinnedCNXMLModules": 124
+}

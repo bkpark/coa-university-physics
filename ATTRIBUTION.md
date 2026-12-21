@@ -15,3 +15,7 @@ The [simulation register](media/simulation-credits.csv) identifies the 21 screen
 This repository grants no additional rights in separately owned artwork, names, logos or trademarks.
 
 The replacement images supersede the Stuart Redler stilt-walker photograph (12.1), the ESA/David Ducros illustration (13.33), and the Bob Mical swing photograph (15.24). The approved images, captions, accessible descriptions and source records are in [the figure overrides](source/figures/README.md).
+
+Figure 13.31 includes the UCLA Galactic Center Group’s 1995–2015 stellar-orbit plot. Andrea Ghez and her UCLA research team created the images from W. M. Keck Telescope data. UCLA describes educational and professional reuse of its group images. [UCLA image credits and reuse guidance](https://galacticcenter.astro.ucla.edu/images.html)
+
+Figure 14.35 adapts “abstract column of smoke” by Creativity103.com, licensed under CC BY 3.0. [Creator’s photograph](https://creativity103.com/collections/Smoke/slides/abstract_smoke_column.html) · [Creator’s terms](https://www.creativity103.com/about.htm) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
